@@ -1,7 +1,9 @@
-Yıl sonu aile ziyaretleri yaklaştığında insan benzer bir şaşkınlık yaşar: günlük hayatta gayet sakin kalabilirken, aile sofrasında bir anda gerilir.
+Gün içinde onca işi soğukkanlılıkla yönetirken aile sofrasında neden bir anda geriliriz?
 
-Bu gerilim olgunlaşmamış olmaktan kaynaklanmaz. Aile içi ilişkiler eski rolleri çok hızlı hatırlatır. Her yorumu düzeltmek ya da herkesi aynı akşam ikna etmek gerekmez.
+Bunun olgunlaşmamakla ilgisi yoktur. Aile içi ilişkiler zihnimize yıllar önceki rolleri bir anda hatırlatır. İyi niyetle sorulan bir soru bile bir anda on beş yaşımızdaki savunmayı uyandırabilir.
 
-Bazen tek bir nazik sınır cümlesi bütün akşamın havasını korumaya yeter.
+Her yorumu o akşam düzeltmek ya da herkesi ikna etmek zorunda kalmadığımızda, masada kalıp akşamı korumamız mümkün olur.
 
-#psikoloji #ailesınırları #yetişkinolmak #iletişim #aileilişkileri
+Aile sınırları ve bireysel psikolojik danışma yazılarını onourimpram.com'dan okuyabilirsiniz.
+
+#psikoloji #ailesınırları #sınırlar #iletişim #aileilişkileri

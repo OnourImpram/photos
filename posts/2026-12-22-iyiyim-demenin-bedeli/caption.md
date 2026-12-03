@@ -1,7 +1,9 @@
-"İyiyim" cümlesi bazen gerçekten iyi olmaktan önce, uzun bir açıklama yapacak hâli kalmamış insanın kısa çıkış kapısıdır.
+"İyiyim" yanıtı bazen gerçekten iyi olmaktan önce, uzun bir açıklama yapacak hâlimiz kalmadığında çıkar ağzımızdan.
 
-İşini ve sorumluluklarını aksatmadan sürdüren yetişkin dışarıdan güçlü görünür. Düzenin yürümesi, insanın iç yükünü paylaşmaya ihtiyaç duymadığı anlamına gelmez. Güvendiğimiz bir kişiye gerçeği söylemek bile ilk yükü hafifletir.
+Gün içinde işimizi ve sorumluluklarımızı aksatmadan sürdürdüğümüzde dışarıdan güçlü görünürüz. Düzenin yürümesi ise içimizde biriken yükü paylaşmaya ihtiyacımız olmadığını göstermez.
 
-Bireysel psikolojik danışma çerçevesi ve ön görüşme formu profildeki bağlantıda yer alıyor.
+Herkese tek tek anlatmak zorunda kalmadan, yalnız güvendiğimiz bir yakınımıza gerçeği söylemek bile ilk baskıyı hafifletir.
+
+Bireysel psikolojik danışma hakkında bilgi almak için onourimpram.com'dan ön görüşme formunu doldurabilirsiniz.
 
 #psikoloji #duygusalyorgunluk #bireyseldanışma #psikolojikdanışma #ruhsağlığı

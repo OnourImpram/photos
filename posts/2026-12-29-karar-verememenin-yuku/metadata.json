@@ -21,17 +21,17 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 566699,
-      "git_blob_sha": "a1e63612174c8a3686ba03101d03cc57af8f63b0",
-      "alt_text": "Beklemek de sessiz bir seçimdir sayfasında erteleme sürerken zamanın nasıl karar yerine geçtiği anlatılıyor."
+      "size_bytes": 576137,
+      "git_blob_sha": "673447504cfe3a3331d25df79a07369d66249a34",
+      "alt_text": "Beklemek de sessiz bir seçimdir sayfasında erteleme sürerken günler geçtikçe adım atmamanın nasıl karar yerine geçtiği anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 539102,
-      "git_blob_sha": "969eccf95ca6605d20dd956da4ae59304a94a029",
+      "size_bytes": 542817,
+      "git_blob_sha": "c28392bbc47723a11c7c78ccb4f639f5a31a778f",
       "alt_text": "Kesin güvence neden çıkmaz başlığı altında belirsizliğe tahammül ve bilgi toplama sınırı üç katmanda işleniyor."
     },
     {
@@ -39,17 +39,17 @@
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 478023,
-      "git_blob_sha": "6cd98c043dabdff8fe941aa2df53c8de823c2045",
-      "alt_text": "Seçim yaparken ayrışan tutum defterinde risk sıfırlama ile yetişkin seçimi yan yana veriliyor."
+      "size_bytes": 495324,
+      "git_blob_sha": "ccc8e2cf67ce2de21c63ebf1368f2f01683ac7a4",
+      "alt_text": "Seçim yaparken ayrışan tutum defterinde risk sıfırlama ile olgun seçim yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 540571,
-      "git_blob_sha": "6a168d43eca5cf2fb64ab7063ce1714f0211a3de",
+      "size_bytes": 538818,
+      "git_blob_sha": "77dad94b0cae9a40a18395e6c9369fa4b73e119f",
       "alt_text": "Askıdaki kararı kâğıt üstünde görmek sayfasında geri dönülebilirliği ayıran iki soru ve adım atmayı kolaylaştıran cümle yer alıyor."
     },
     {
@@ -57,9 +57,9 @@
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 531649,
-      "git_blob_sha": "5b5b76595fc2c167daba12dee6dd2394280738bc",
-      "alt_text": "Bekleyen karar bugün hafifler kapanışında yansıma sorusu ve onourimpram.com bilgisi bulunuyor."
+      "size_bytes": 548826,
+      "git_blob_sha": "c5a3666d8ddcced0ed25d87b18b740a7aad816a9",
+      "alt_text": "Bekleyen karar bugün hafifler kapanışında yansıma sorusu ve onourimpram.com okuma daveti bulunuyor."
     }
   ]
 }

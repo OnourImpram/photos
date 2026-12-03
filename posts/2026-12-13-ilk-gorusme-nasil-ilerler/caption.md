@@ -1,7 +1,9 @@
-Psikolojik danışmaya başlamanın en zor kısmı ilk randevuyu istemek olur. İnsan, çerçevesini bilmediği bir odaya girerken doğal olarak tereddüt eder.
+Psikolojik danışmaya başlamanın en zor anı genellikle randevu talebini göndermektir.
 
-İlk görüşme bir sınav ya da tek seferde her sorunu kapatma buluşması değildir. Temponun, sınırların ve ortak çalışma düzeninin konuşulduğu sakin bir başlangıçtır.
+Çerçevesini bilmediğimiz bir odaya adım atarken tereddüt etmemiz çok anlaşılırdır. İçeride nasıl konuşulacağını, kelimelerin düzenli olup olmayacağını önceden kestirmek isteriz.
 
-Çalışma yaklaşımı ve ön görüşme formu profildeki bağlantıda yer alıyor.
+İlk görüşme kendimizi sınava çektiğimiz bir buluşma sayılmaz. Temponun, gizliliğin ve birlikte nasıl yol alacağımızın sakinlikle konuşulduğu ilk duraktır.
+
+Çalışma çerçevemizi onourimpram.com'dan inceleyip ön görüşme formunu doldurabilirsiniz.
 
 #psikolojikdanışma #klinikpsikolog #ilkgörüşme #bireyseldanışma #istanbulpsikolog

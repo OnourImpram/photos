@@ -21,26 +21,26 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 240604,
-      "git_blob_sha": "a27e30a4fe1246cf27902e05afcff2ac5e48fb78",
-      "alt_text": "Gece yarısı gelen çabuk rahatlama sayfasında ekran yanıtlarının ertesi gün aynı kaygıyı çözmediği anlatılıyor."
+      "size_bytes": 244321,
+      "git_blob_sha": "f8dceefbe268463437d55cf9367f8d50b4cce96d",
+      "alt_text": "Gece yarısı gelen çabuk rahatlama sayfasında ekran yanıtlarının ertesi sabah aynı kaygıyı çözmediği anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 231186,
-      "git_blob_sha": "1ac48e92036fab7fd1aa6fce4e89d7aa5515ec86",
-      "alt_text": "Duyulmak yatıştırılmaya benzemez başlığı altında gerçek insan ilişkisi ile uyumlu ekran tepkisi üç katmanda ayrılıyor."
+      "size_bytes": 229430,
+      "git_blob_sha": "9cdb1aefa6d59bfb80de77edf04b8d7dd77bbf70",
+      "alt_text": "Duyulmak yatıştırılmaya benzemez başlığı altında canlı insan ilişkisi ile uyumlu ekran tepkisi üç katmanda ayrılıyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 332020,
-      "git_blob_sha": "d235fe81c5a8c6a753993ffed9ce8c820a84b7ba",
+      "size_bytes": 322000,
+      "git_blob_sha": "68cb60a89f6b48ba83ac0c1f483ce351efd3b2f0",
       "alt_text": "Bilimsel literatür neyi ayırıyor diyagramında Impram ve arkadaşları derlemesinin gözlem ve kanıt sınırı gösteriliyor."
     },
     {
@@ -48,8 +48,8 @@
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 222898,
-      "git_blob_sha": "2c45fee5edbc576cbda55e0fb0166c58d876e412",
+      "size_bytes": 224107,
+      "git_blob_sha": "44594dd35866c29e6622f09e406acd8c1e6522ba",
       "alt_text": "Ekranın karşısında kendi sınırımız sayfasında gerçek bir insanla konuşma ihtiyacını hatırlatan cümle yer alıyor."
     },
     {
@@ -57,9 +57,9 @@
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 214206,
-      "git_blob_sha": "5497e4f71822f6e4c6c6b39a9ee34facc63048ab",
-      "alt_text": "Gerçek temasın yeri ayrıdır kapanışında kitap referansı ve bireysel psikolojik danışma ön görüşme bilgisi bulunuyor."
+      "size_bytes": 218627,
+      "git_blob_sha": "5c442e9265a95d3065db93687d5f278935226223",
+      "alt_text": "Gerçek temasın yeri ayrıdır kapanışında kitap referansı ve onourimpram.com ön görüşme daveti bulunuyor."
     }
   ]
 }

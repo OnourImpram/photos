@@ -1,7 +1,9 @@
-Herkesin yaslandığı kişi olmaya alışan insan kolay kolay şikâyet etmez. Çevresi ona güvendikçe, bir gün onun da yorulabileceği kimsenin aklına gelmez.
+Bir aksilik çıktığında herkesin ilk aradığı telefon bizimkiyse, gece kapı kapandığında kimseyi aramadan uyuyor olabiliriz.
 
-Bazen tek telefon bile ağır gelir. "Ortada büyük bir dert yok, yine de kimseye yetişecek hâlim kalmadı" diye geçer insanın aklından. Çünkü sürekli ayakta durmaya çalışınca, kendi ihtiyacını da göremez olur.
+"Güçlü olan sensin" cümlesi başlangıçta güven verici duyulur. Zamanla ise bize yorulma hakkı tanımayan görünmez bir duvar örer. Yorulduğumuzu fark ettiğimiz anda bile "İdare ederim" deyip geçeriz.
 
-Hep toparlayan tarafta kalmak bizi yorduğunda, bütün yükü tek başımıza taşımak zorunda değiliz. Bireysel psikolojik danışma süreci ve ön görüşme formu profildeki bağlantıda yer alıyor.
+Bir akşam çözüm üretmeden yanımızda oturan birini istemek, taşıdığımız yükü başkasına yıkmaz. Sadece sırtımızdaki ağırlığı paylaşılabilir kılar.
+
+Ön görüşme formunu onourimpram.com'dan doldurup randevu talep edebilirsiniz.
 
 #psikoloji #psikolojikdanışma #bireyseldanışma #sınırlar #ruhsağlığı

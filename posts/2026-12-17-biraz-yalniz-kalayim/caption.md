@@ -1,7 +1,9 @@
-Bir akşam kendi odasına çekilmek isteyen yetişkin bazen suçluluk duyar. Karşı taraf ise o sessizliği soğuma ya da reddedilme işareti diye okuyabilir.
+Bir akşam kendi odamıza çekilmek istediğimizde neden içimizi suçluluk kaplar?
 
-Sağlıklı sınır, gerilim birikmeden nefes almayı ve ardından yeniden buluşmayı kolaylaştıran açık bir çerçevedir. Niyeti kısa bir dönüş saatiyle birlikte söylemek iki tarafı da rahatlatır.
+Çünkü sessizliğimizin karşı tarafta soğuma ya da reddedilme gibi duyulmasından çekiniriz. Öte yandan sebebini açıklamadığımız her geri çekilme karşıdakinde belirsizlik yaratır.
 
-Bireysel psikolojik danışma ve ön görüşme formu profildeki bağlantıda yer alıyor.
+Sağlıklı sınır kapıyı kapatmakla kurulmaz. "Bir saat dinlenip çay için döneceğim" demek kendi alanımızı da aradaki güveni de korur.
+
+Bireysel psikolojik danışma için onourimpram.com'dan ön görüşme formunu doldurabilirsiniz.
 
 #psikoloji #sınırlar #yalnızlık #bağlanma #psikolojikdanışma

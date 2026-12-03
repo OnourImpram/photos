@@ -21,17 +21,17 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 623199,
-      "git_blob_sha": "dde4cb8f5b51417a78e4c44afe802a6914239b3c",
-      "alt_text": "Takvim boşken açılmayan o dosya sayfasında ertelenen işin arka plandaki başarısızlık kaygısı ve bunalma ağırlığı anlatılıyor."
+      "size_bytes": 621247,
+      "git_blob_sha": "9cd45a69a022a13e0c6628cbd6904bfb67a33456",
+      "alt_text": "Takvim boşken açılmayan o dosya sayfasında ertelenen işin başarısızlık kaygısı ve sıkışmışlık ağırlığı anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 534176,
-      "git_blob_sha": "63e8f7e3fddbd209fad8c6625be606b8c4e38575",
+      "size_bytes": 536296,
+      "git_blob_sha": "fc60cce00f2528369883d452b9e55298c5e293d8",
       "alt_text": "Sert özeleştiri kaçınmayı besler başlığı altında kendine yüklenmenin kaçınmayı nasıl güçlendirdiği üç katmanda işleniyor."
     },
     {
@@ -39,27 +39,27 @@
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 676339,
-      "git_blob_sha": "ef0e046cbeb974c8a1c87396052378ec3bf16235",
-      "alt_text": "Araştırma bu konuda ne gösteriyor başlıklı diyagramda Wohl, Pychyl ve Bennett çalışmasının aracı süreci ve sınırı çiziliyor."
+      "size_bytes": 652732,
+      "git_blob_sha": "a1297d623c145979dd4b203cb7c09f758be203f7",
+      "alt_text": "Araştırma bu konuda ne buldu başlıklı diyagramda Wohl, Pychyl ve Bennett çalışmasının aracı süreci ve sınırı çiziliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 541913,
-      "git_blob_sha": "d5691f36ebf6725796f1b50c2b5b2cab4197d61c",
-      "alt_text": "Bütün projeyi unutarak başlamak sayfasında şimdilik yalnız ilk beş dakikayla başlamayı hatırlatan iç ses notu paylaşılıyor."
+      "size_bytes": 544423,
+      "git_blob_sha": "8e8f227e239eb5e2ec545b2178e39e3c54f24afc",
+      "alt_text": "Bütün projeyi unutup beş dakika başlamak sayfasında şimdilik yalnız ilk beş dakikayla başlamayı hatırlatan cümle paylaşılıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 562205,
-      "git_blob_sha": "1cfd1c3d5ceae29043f8fbc46dab425fc1faab77",
-      "alt_text": "Kaçınılan işin içindeki duyguyu görmek kapanışında yansıma sorusu ve bireysel psikolojik danışma bilgisi yer alıyor."
+      "size_bytes": 563585,
+      "git_blob_sha": "ca596ea389c0a02c4d479faa3f4c2f9b1622a70b",
+      "alt_text": "Kaçınılan işin içindeki duyguyu görmek kapanışında yansıma sorusu ve onourimpram.com inceleme daveti yer alıyor."
     }
   ]
 }

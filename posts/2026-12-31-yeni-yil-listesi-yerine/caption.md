@@ -1,7 +1,7 @@
-Yeni yıl listeleri çoğu kez şubata varmadan unutulur. Bu durum iradesizlikten çok, eski yükleri değiştirmeden üstüne yeni hedefler eklemekten kaynaklanır.
+Ocak başında heyecanla yazılan listeler neden şubatı bile göremeden çekmeceye kalkar?
 
-Bu akşam biraz durup yalnızca şu soruya bakabiliriz: "Geride bıraktığım yılda bana iyi gelmediğini açıkça gördüğüm alışkanlık hangisi?"
+Çünkü yıl boyu taşıdığımız yükü hiç hafifletmeden üstüne yirmi yeni kural ekleriz. Bu akşam çayımızı içerken kendimize yalnız şu soruyu sorabiliriz: "Geride bıraktığım yılda bana iyi gelmediğini açıkça gördüğüm alışkanlık hangisi?"
 
-Yeni yıla aceleci kararlar yerine dürüst ve sakin bir yönle başlamak dileğiyle. Bireysel psikolojik danışma süreci hakkında bilgi profildeki bağlantıda.
+Yeni yıla aceleci kararlar yerine sakin ve dürüst bir yönle girmemiz dileğiyle. Bireysel psikolojik danışma için onourimpram.com'dan ön görüşme formunu doldurabilirsiniz.
 
 #yeniyıl #psikoloji #özfarkındalık #bireyseldanışma #psikolojikdanışma

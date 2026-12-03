@@ -1,8 +1,10 @@
-Erteleme her zaman zamanı yönetememekten kaynaklanmaz. Bazen başlanacak görevin uyandırdığı sıkışma hissinden uzak durma çabasıdır.
+Takvim boşken bile açamadığımız o tek dosya neden bu kadar ağırlaşır?
 
-İki ara sınav arasında izlenen 119 öğrenciden ilk sınav öncesi yoğun erteleme yaşayanlarda kendini affedebilmek, olumsuz duyguları yatıştırarak sonraki ertelemenin azalmasıyla birlikte görüldü. Az erteleyenlerde ise bu ilişki anlamlı çıkmadı.
+Çünkü erteleme çoğu zaman vakit yönetememekten önce, görevin uyandırdığı sıkışma hissinden uzak durma çabasıdır. Geciktiğimiz için kendimize kızdıkça ekranın başına dönmek daha da zorlaşır.
 
-Bugün beklettiğimiz tek bir işe beş dakikalık küçük bir adımla başlamayı deneyebiliriz. Psikolojik danışma süreci profildeki bağlantıda.
+Bir araştırma 119 üniversite öğrencisini iki ara sınav arasında izledi. İlk sınav öncesi yoğun erteleyenlerden kendini affedebilenler, olumsuz duyguları yatıştığı için ikinci sınavda daha az erteledi. İlk sınavda az erteleyenlerde ise bu bağlantı anlamlı çıkmadı.
+
+Bugün beklettiğimiz bir dosyayı yalnızca beş dakikalığına açmayı deneyebiliriz. Bireysel psikolojik danışma için onourimpram.com'dan ön görüşme formunu doldurabilirsiniz.
 
 Kaynak:
 Personality and Individual Differences (2010): https://doi.org/10.1016/j.paid.2010.01.029

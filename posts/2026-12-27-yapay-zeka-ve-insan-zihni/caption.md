@@ -1,8 +1,10 @@
-Gece yarısı iç sıkışmasını bir sohbet penceresine yazmak, o an hiç yanıt alamamaktan daha kolay gelebilir. Sistem her zaman sabırlı, hızlı ve kişiye uyumlu görünür.
+Gece yarısı iç sıkışmasını bir sohbet penceresine yazmak neden o an bu kadar kolay gelir?
 
-12 birincil raporu inceleyen eleştirel derleme, yapay zekâ ve sohbet sistemleriyle yaşanan bu deneyimin gerçek insan bağlanmasını ya da klinik bir bağımlılık sendromunu kanıtlamadığını aktarıyor. Kendi kendini seçen katılımcılarla yürütülen ağırlıkla kesitsel bu çalışmalarda nedensellik yönü henüz ortaya konulabilmiş değil. Gerçek insan ilişkisi pürüzsüz olmasa da iyileşmeyi taşıyan zemin odur.
+Çünkü ekran her zaman sabırlı, hızlı ve uyumlu görünür. Fakat ertesi gün aynı kaygı kapıyı çaldığında, tek başına bir ekran yanıtının bizi taşımadığı ortaya çıkar.
 
-Bireysel psikolojik danışma süreci hakkında bilgi profildeki bağlantıda yer alıyor.
+12 birincil raporu inceleyen eleştirel derleme, yapay zekâ ve sohbet sistemleriyle kurulan bu temasın gerçek insan bağlanmasına ya da klinik bir bağımlılık sendromuna karşılık geldiğinin henüz kanıtlanmadığını ortaya koydu. Kendi kendini seçen katılımcılarla yürütülen ağırlıkla kesitsel bu çalışmalarda nedensellik yönü de belirlenemedi. Gerçek insan ilişkisi pürüzsüz olmasa da iyileşmeyi taşıyan zemin odur.
+
+Üretken Yapay Zekâ ve Ruh Sağlığı kitabımda da ele aldığım bu sınır çerçevesinde, ön görüşme formunu onourimpram.com'dan doldurabilirsiniz.
 
 Kaynak:
 Addictive Behaviors Reports (2026): https://doi.org/10.1016/j.abrep.2026.100757

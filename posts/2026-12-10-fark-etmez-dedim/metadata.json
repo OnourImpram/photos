@@ -21,45 +21,45 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 565730,
-      "git_blob_sha": "fe2479ea3da31d4355a9048740098f926033cbc2",
-      "alt_text": "Küçük konularda geri çekilirken başlıklı sayfada ufak tavizlerin birikerek oluşturduğu sessiz kırgınlık üç katmanda işleniyor."
+      "size_bytes": 566412,
+      "git_blob_sha": "91074074b83a7b6b8b0cecfb522c6f6482549bbd",
+      "alt_text": "Küçük konularda geri çekilirken başlıklı sayfada ufak tavizlerin birikerek yakınlığımızın içinde bizi misafir kılması üç katmanda işleniyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 613078,
-      "git_blob_sha": "b0a6e6cf33f47bcaf5b91df05f2fde3fd2c8bfaf",
-      "alt_text": "Esneklik ile kendini silmenin çizgisi sayfasında karşılıklı uyum ile isteğini saklamanın farkı anlatılıyor."
+      "size_bytes": 630373,
+      "git_blob_sha": "259f0cb704c8354e9969f90ff059473716555f0b",
+      "alt_text": "Uyum ile kendimizi silmenin çizgisi sayfasında kendi isteğimizi sakladığımızda karşımızdakinin bizi nasıl tanıyamadığı anlatılıyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 494988,
-      "git_blob_sha": "1138eaf18c8c74fc1d4324b2cc3e69d92f3b4b15",
-      "alt_text": "Aynı anın iki yanında duranlar başlıklı iki sütunlu defterde geri çekilen ve karşıdaki kişinin bakışı yan yana veriliyor."
+      "size_bytes": 490470,
+      "git_blob_sha": "94481c202ec6068c11bd0289536eaa47358fb44c",
+      "alt_text": "Aynı masanın iki ucu başlıklı iki sütunlu defterde içine atan ile farkında olmayanın bakışı yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 552742,
-      "git_blob_sha": "2550c01ac7995b9bc64f0afd8836a28262c9de49",
-      "alt_text": "Gündelik seçimde sesine yer açmak sayfasında Bugün benim içimden biraz yürümek geçiyor ödünç cümlesi yer alıyor."
+      "size_bytes": 539019,
+      "git_blob_sha": "dca7f122cfa6067ac755b41122c692a905a52683",
+      "alt_text": "Ufak seçimde sesimize yer açmak sayfasında Bugün benim canım biraz yürümek istiyor cümlesi yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 545844,
-      "git_blob_sha": "997a0c42a9779117d4482a63cd04a87965998143",
-      "alt_text": "Küçük seçimde duyulmak kapanışında hatırlama sorusu ve onourimpram.com bilgisi bulunuyor."
+      "size_bytes": 559212,
+      "git_blob_sha": "c0e4aa02b21cea781adba0425d616245809b3655",
+      "alt_text": "Küçük seçimde duyulmak kapanışında hatırlama sorusu ve onourimpram.com okuma daveti bulunuyor."
     }
   ]
 }

@@ -21,45 +21,45 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 242198,
-      "git_blob_sha": "384ae54ba6353fc9dcab77f9c1b3fce9dc4fdd84",
-      "alt_text": "İlk aranan kişi olmak başlıklı sayfada bir aksilik çıktığında herkesin aynı kişiyi araması ile gece ışıklar söndüğünde o kişinin kendi sıkıntısıyla baş başa kalması anlatılıyor."
+      "size_bytes": 246979,
+      "git_blob_sha": "c26e633e140c06fc4595ac8cbe5b0da5654d1091",
+      "alt_text": "İlk aranan numara olmak başlıklı sayfada evdeki aksilikte ilk bizim aranmamız ile gece mutfağın ışığını söndürürken kimseyi aramadan uyumamız anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 263028,
-      "git_blob_sha": "d2f153ed461aa1fba163e66710711d46479d87eb",
-      "alt_text": "Bu alışkanlık nasıl yerleşir başlıklı sayfada erken yaşta evin havasını yumuşatma, yardım istemekte zorlanma ve güçlülük görüntüsünün getirdiği yalnızlık üç katmanda işleniyor."
+      "size_bytes": 261871,
+      "git_blob_sha": "da33139c79eac82aefeff3acee3525b8f903c414",
+      "alt_text": "Bu rol içeride nasıl yerleşir başlıklı sayfada çocuklukta evin havasını yumuşatma, yardım istemekte zorlanma ve güçlü görünmenin yalnızlığı üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 165804,
-      "git_blob_sha": "193fb4add7aa7a0e27cbae98fe230578744541a9",
-      "alt_text": "Dışarıdan görünen ve içeride kalan başlığı altında gündüz güvenilen kişi rolü ile akşam nasılsın sorusunu bekleyen insan iki sütunda yan yana veriliyor."
+      "size_bytes": 162270,
+      "git_blob_sha": "7b910f5ad5509e73d4b8c6833d944d342fd72988",
+      "alt_text": "Gündüz görünen, gece kalan başlığı altında gündüz güvenilen dayanak rolü ile gece kendi başımıza bekleyişimiz iki sütunda yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 237198,
-      "git_blob_sha": "336e9f54b5ff59289c48b9be6dfb7102011b5fa6",
-      "alt_text": "Yükü paylaşmak küçük bir cümleyle başlar sayfasında akıl vermeden biraz yanımda oturur musun diyebilmenin içeride biriken yükü nasıl hafiflettiği aktarılıyor."
+      "size_bytes": 216131,
+      "git_blob_sha": "34c425cfded3eebddce8cdca4206c68074509ef7",
+      "alt_text": "Yükü paylaşmak ufak bir cümle ister sayfasında çözüm aramadan biraz yanımda oturur musun diyebilmenin duvarı nasıl indirdiği aktarılıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 246532,
-      "git_blob_sha": "35822c6d8e200b7253129fe87792f3752c248837",
-      "alt_text": "İnsanın omzundaki yük başlıklı kapanış sayfasında bireysel psikolojik danışma süreci ve onourimpram.com ön görüşme formu bilgisi yer alıyor."
+      "size_bytes": 250515,
+      "git_blob_sha": "826ec23bb45c83174145bb77b16e4641f43e8fad",
+      "alt_text": "Hep omzumuzda taşımak zorunda değiliz başlıklı kapanış sayfasında bireysel psikolojik danışma ve onourimpram.com ön görüşme daveti yer alıyor."
     }
   ]
 }

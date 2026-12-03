@@ -21,45 +21,45 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 276558,
-      "git_blob_sha": "88f2854b6ceddc95f74382f261ae225be1bb13ec",
-      "alt_text": "Kapıyı çalmadan önce akıldan geçenler sayfasında ilk görüşmenin tanışma ve çerçeve kurma günü olduğu vurgulanıyor."
+      "size_bytes": 268430,
+      "git_blob_sha": "572113f5d275962d4b2a0f08af45d073e991fc4e",
+      "alt_text": "Kapıyı çalmadan önce geçenler sayfasında ilk görüşmenin tanışma ve nasıl çalışacağımızı kurma günü olduğu vurgulanıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 215219,
-      "git_blob_sha": "f44cb2542a5d49b02da3f0d4613b5efd83a8340d",
-      "alt_text": "İlk buluşmada neler konuşulur sayfasında temel sıkıntı, değişim beklentisi ve gizlilik çerçevesi üç katmanda sıralanıyor."
+      "size_bytes": 221129,
+      "git_blob_sha": "47a0682fc2bbcfd4d982b72fb0679c10bea24c69",
+      "alt_text": "İlk buluşmada neler konuşulur sayfasında temel sıkıntı, değişim beklentisi ve gizlilik sınırları üç katmanda sıralanıyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 166009,
-      "git_blob_sha": "608592be53e12d398d33348e637522f0248986cf",
-      "alt_text": "Görüşmedeki rol paylaşımı başlıklı iki sütunlu defterde başvuran kişi ile klinik psikoloğun rolü yan yana veriliyor."
+      "size_bytes": 157745,
+      "git_blob_sha": "9401057d08cba064e2cc2a4fc371cf6d6b3ca015",
+      "alt_text": "Odadaki ortak sorumluluk başlıklı iki sütunlu defterde başvuran ile klinik psikoloğun ortak rolü yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 223557,
-      "git_blob_sha": "1c2db18e250405984e07a303c546c03fd0ee3335",
-      "alt_text": "Düzenli cümleler kurmak gerekmez sayfasında başlangıç cümlesi önerisi yer alıyor."
+      "size_bytes": 224422,
+      "git_blob_sha": "a71424d97bf521f2b680e80ba610462bc0dbe3fd",
+      "alt_text": "Düzenli cümleler kurmak gerekmez sayfasında ilk kapıyı açarken söylenebilecek başlangıç cümlesi önerisi yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 223385,
-      "git_blob_sha": "fb535b608344eb96bcdfb683643a3347d749b5a0",
-      "alt_text": "İlk adımı kendi hızında atmak kapanışında yüz yüze ve çevrim içi bireysel psikolojik danışma ile ön görüşme bilgisi bulunuyor."
+      "size_bytes": 226796,
+      "git_blob_sha": "281e50b8b78a3f4430471f7b231f84df49646e46",
+      "alt_text": "İlk adımı kendi hızımızda atmak kapanışında yüz yüze ve çevrim içi bireysel psikolojik danışma ile onourimpram.com ön görüşme daveti bulunuyor."
     }
   ]
 }

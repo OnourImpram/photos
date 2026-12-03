@@ -21,17 +21,17 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 584139,
-      "git_blob_sha": "58f71c07a3659d19e57b84e3ed0b48341b816c3c",
-      "alt_text": "Uzun hedef listeleri neden çabuk söner sayfasında eski yük yerindeyken eklenen hedeflerin nasıl baskı kurduğu üç katmanda işleniyor."
+      "size_bytes": 585242,
+      "git_blob_sha": "7243cf0445dc15f15640f1ce3cbbc07a190739ca",
+      "alt_text": "Uzun hedef listeleri neden çabuk söner sayfasında taşıdığımız yük yerindeyken eklenen hedeflerin nasıl baskı kurduğu üç katmanda işleniyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 602719,
-      "git_blob_sha": "d64973969d54e6ea7ec2d7eaf7b74184682b3bf5",
+      "size_bytes": 605778,
+      "git_blob_sha": "ac27a442e891610de208be53d1608e26e1e88dd9",
       "alt_text": "Ekleme yerine çıkarma sorusu başlıklı alıntı sayfasında geride bırakılacak alışkanlığı sorma önerisi yer alıyor."
     },
     {
@@ -39,8 +39,8 @@
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 496147,
-      "git_blob_sha": "924b17f17abb36f66a339169092e5e7122559149",
+      "size_bytes": 498512,
+      "git_blob_sha": "bdf6759492fed550c48fcd9faf1a1d909a69bfd0",
       "alt_text": "Yıl sonunda tutulan muhasebe defterinde baskı defteri ile öğrenme defteri iki sütunda karşılaştırılıyor."
     },
     {
@@ -48,18 +48,18 @@
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 532172,
-      "git_blob_sha": "21a008f2741d1757ab5a10664e5c0cd3099825da",
-      "alt_text": "Yeni yıla taşınacak tek yön sayfasında gerçekten önemli olana yer açacağım kapanış notu paylaşılıyor."
+      "size_bytes": 531959,
+      "git_blob_sha": "faeb2b229de9d3fd3c4de343ac547d87fa95c573",
+      "alt_text": "Yeni yıla taşınacak tek yön sayfasında gerçekten önemli olana yer açacağım kapanış cümlesi paylaşılıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 534478,
-      "git_blob_sha": "3f33baf77bd76910a4cffacb30e638ef978e87b4",
-      "alt_text": "Yeni yıla daha sakin girmek kapanışında bireysel psikolojik danışma ve ön görüşme formu bilgisi bulunuyor."
+      "size_bytes": 536670,
+      "git_blob_sha": "db1976f6ed140d78c27e92f0f80b636bccbde69b",
+      "alt_text": "Yeni yıla daha sakin girmek kapanışında bireysel psikolojik danışma ve onourimpram.com ön görüşme daveti bulunuyor."
     }
   ]
 }

@@ -1,7 +1,9 @@
-Duramayan yetişkinler için asıl yorgunluk yoğun çalışmaktan çok dinlenirken bile kendilerini yargılamaktan gelir. "Boş oturuyorum" duygusu bazen üretkenlik ihtiyacından önce, değer görme kaygısının sesidir.
+Duramayan birçoğumuz için yorgunluk çalışmaktan çok, dinlenirken kendimizi yargılamaktan gelir.
 
-Beden dinlenmek isterken zihin hâlâ kendini kanıtlama yarışında kalır. Ekransız ve hedefsiz yirmi dakika oturmayı denemek, o ilk gerilimin yatışabildiğini gösterir.
+Cumartesi öğleden sonra nihayet koltuğa oturduğumuzda aklımız hâlâ toplanacak bir dolaba, yarım kalan bir işe kayar. "Boş oturuyorum" sızısı çoğu zaman üretme ihtiyacından önce değer görme kaygısından doğar.
 
-Bireysel psikolojik danışma süreci ve ön görüşme bilgisi profildeki bağlantıda.
+Beden soluklanmak isterken zihin kendini kanıtlama yarışını sürdürür. Oysa ekransız ve hedefsiz yirmi dakika oturabilmek bile içimizdeki ilk kıpırtının yatışabildiğini gösterir.
+
+Bireysel psikolojik danışma hakkında bilgi almak ve ön görüşme formunu doldurmak için onourimpram.com'u ziyaret edebilirsiniz.
 
 #psikoloji #dinlenme #suçluluk #yüksekperformans #psikolojikdanışma

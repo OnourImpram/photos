@@ -1,7 +1,9 @@
-"Fark etmez" demek dışarıdan bakıldığında uyumlu bir nezaket gibi görünür. Aynı cümle her gün tekrarlandıkça, kişinin kendi ihtiyaçları ilişkide giderek görünmezleşir.
+"Fark etmez, sen seç" cümlesi başlangıçta uyumlu bir nezaket gibi duyulur.
 
-İstediğini söylemek tartışma açmak anlamına gelmez. Yakınındaki kişiye insanı gerçek tercihleriyle tanıma şansı verir.
+İlk günlerde ufak bir film seçimini ya da akşam yemeğini karşıya bırakmak kolay gelir. Aynı geri çekilme her güne yayıldığında, kendi isteklerimizi evde duyulmaz hâle getiririz.
 
-Bugün ufak bir akşam planında bile fikri açık bırakmamak iyi bir başlangıç olabilir.
+Ne istediğimizi söylemek tartışma açmak sayılmaz. Yakınımızdakilere bizi gerçek tercihlerimizle tanıma imkânı tanır.
+
+Bu akşam çay saatinde bile fikrimizi saklı bırakmamak iyi bir başlangıç olur. İlişkiler ve sınırlar üzerine yazıları onourimpram.com'dan okuyabilirsiniz.
 
 #psikoloji #sınırkoymak #iletişim #özşefkat #psikolojikdanışma

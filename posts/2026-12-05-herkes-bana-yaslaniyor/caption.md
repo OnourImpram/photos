@@ -1,7 +1,7 @@
-Sürekli toparlayan kişi olmanın görünmeyen bir maliyeti vardır. İnsanlar size güvendikçe, sizin de yorulabileceğinizi unutur.
+Herkesin yaslandığı kişi olmaya alışan insan kolay kolay şikâyet etmez. Çevresi ona güvendikçe, bir gün onun da yorulabileceği kimsenin aklına gelmez.
 
-Birçok yetişkinin içinden geçen cümle şudur: "Ortada büyük bir kriz yok, yine de artık kimseye yetişemiyorum."
+Bazen tek telefon bile ağır gelir. "Ortada büyük bir dert yok, yine de kimseye yetişecek hâlim kalmadı" diye geçer insanın aklından. Çünkü sürekli ayakta durmaya çalışınca, kendi ihtiyacını da göremez olur.
 
-Hep güçlü durma yükünü tek başınıza taşımak zorunda değilsiniz. Psikolojik danışma süreci ve ön görüşme formu profildeki bağlantıda.
+Hep toparlayan tarafta kalmak bizi yorduğunda, bütün yükü tek başımıza taşımak zorunda değiliz. Bireysel psikolojik danışma süreci ve ön görüşme formu profildeki bağlantıda yer alıyor.
 
-#psikoloji #bireyseldanışma #psikolojikdanışma #sınırlar #psikoeğitim
+#psikoloji #psikolojikdanışma #bireyseldanışma #sınırlar #ruhsağlığı

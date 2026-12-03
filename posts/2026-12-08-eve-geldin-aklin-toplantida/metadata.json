@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 819278,
-      "git_blob_sha": "8a3210fb48505d74ffea7946048e217c70ad0b11",
-      "alt_text": "Açık botanik fildişi editoryal kapak: Eve geldin, aklın hâlâ toplantıda mı başlığı, dizüstü bilgisayar ve sıcak çay fincanı çizimi."
+      "size_bytes": 636061,
+      "git_blob_sha": "b39ef5f9d259c7b754c3dcc7b2c0dd2c65699ca8",
+      "alt_text": "Açık porselen kâğıt üzerinde dizüstü bilgisayar ve sıcak çay fincanı çizimiyle Eve geldin, aklın hâlâ toplantıda mı kapağı."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 759072,
-      "git_blob_sha": "1fa3fd667e7f498abac6b5cbd5601e3957fbec8f",
-      "alt_text": "İki kartlı karşılaştırma: beden masa başında, zihin ise yarım kalan e-postada dönüp duruyor."
+      "size_bytes": 603548,
+      "git_blob_sha": "a769d2a5f4012eac90786091fcd5767768e78e94",
+      "alt_text": "Bilgisayar kapandı, oturum açık kaldı başlıklı sayfada evdeki beden ile işten kopamayan zihin arasındaki yorgunluk anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 738186,
-      "git_blob_sha": "75d80a3c147b14a3e5223bd2ab4a309b08018b34",
-      "alt_text": "İş bittiğinde zihinsel kopuş: toparlanmanın düşüncenin işten ayrıldığı anda başladığını anlatan kutu."
+      "size_bytes": 553212,
+      "git_blob_sha": "37cd0df567ad61ab3b1d7e54b09bd0fea8597542",
+      "alt_text": "İş bittikten sonra zihin neden durmaz başlığı altında üç katmanda zihinsel mesafe ihtiyacı ve dinlenmenin eşiği işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 795640,
-      "git_blob_sha": "ef9ecc8dd7b3786a5d355ddbfb2dd94375c8a7c8",
-      "alt_text": "86 yayını birleştiren meta-analiz özeti: öz-bildirimlerde daha az tükenme ve akşam işiyle kopuşun düşmesi."
+      "size_bytes": 653842,
+      "git_blob_sha": "0bb2e91e804bb226dc7e01e8ce2f9a3af883f6f8",
+      "alt_text": "Araştırmalar ne gösteriyor başlıklı diyagramda Wendsche ve Lohmann-Haislah meta-analizinin bulgu ve sınırları şema halinde gösteriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 727978,
-      "git_blob_sha": "902614fa01f678494cc5991d9052a6c9694842dd",
-      "alt_text": "Günü kapatmak için somut bir eşik: Bugünün mesaisi burada bitti, kalanı yarın sabahın işi cümlesi."
+      "size_bytes": 527069,
+      "git_blob_sha": "8bd5ad450cdd8f4886eecdd320c4dd71d35e63a3",
+      "alt_text": "Günü kapatmak için somut bir eşik sayfasında masadan kalkarken yarının işini kâğıda bırakmayı öneren kapanış cümlesi yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 749446,
-      "git_blob_sha": "bfadb191313e5183678ba9552964eb8219b2741e",
-      "alt_text": "Bu akşam masadan zihninizi de kaldırın: akşamları açık kalan iş belirsizliğini soran kapanış."
+      "size_bytes": 565786,
+      "git_blob_sha": "4a050ec3179b835665621c0f44b80ff41619cca7",
+      "alt_text": "Masadan kalkarken zihni de bırakmak kapanışında yansıma sorusu ve bireysel psikolojik danışma bilgisi bulunuyor."
     }
   ]
 }

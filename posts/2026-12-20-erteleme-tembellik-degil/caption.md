@@ -1,10 +1,10 @@
-Erteleme her zaman zamanı yönetememekten kaynaklanmaz. Bazen görevin uyandırdığı sıkışma hissinden uzak durma çabasıdır.
+Erteleme her zaman zamanı yönetememekten kaynaklanmaz. Bazen başlanacak görevin uyandırdığı sıkışma hissinden uzak durma çabasıdır.
 
-İki ara sınav arasında takip edilen 119 öğrenciden yoğun erteleme yaşayanlarda, kendini hırpalamayı bırakabilmenin genel olumsuz duygu yoğunluğunu yatıştırmasıyla sonraki ertelemenin düşüşü bir arada kaydedildi.
+İki ara sınav arasında izlenen 119 öğrenciden ilk sınav öncesi yoğun erteleme yaşayanlarda kendini affedebilmek, olumsuz duyguları yatıştırarak sonraki ertelemenin azalmasıyla birlikte görüldü. Az erteleyenlerde ise bu ilişki anlamlı çıkmadı.
 
-Bugün tek bir görevi beş dakikalık küçük bir adıma bölerek başlayabilirsiniz. Psikolojik danışma süreci profildeki bağlantıda.
+Bugün beklettiğimiz tek bir işe beş dakikalık küçük bir adımla başlamayı deneyebiliriz. Psikolojik danışma süreci profildeki bağlantıda.
 
 Kaynak:
 Personality and Individual Differences (2010): https://doi.org/10.1016/j.paid.2010.01.029
 
-#psikoloji #erteleme #özşefkat #duygudüzenleme #psikolojikdanışma
+#psikoloji #erteleme #kendiniaffetme #duygudüzenleme #psikolojikdanışma

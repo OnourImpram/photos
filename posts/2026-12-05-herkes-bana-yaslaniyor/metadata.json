@@ -4,7 +4,7 @@
   "platform": "instagram",
   "format": "carousel",
   "public_repository": "OnourImpram/photos",
-  "scheduled_local": "2026-12-03 20:30",
+  "scheduled_local": "2026-12-04 20:30",
   "caption": "caption.md",
   "slides": [
     {
@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 465988,
-      "git_blob_sha": "69e20c48b3231d6122da889b165959eb30a6c4c4",
-      "alt_text": "Derin gece mavisi editoryal kapak: Herkes bana yaslanıyor, ben kime yaslanıyorum başlığı ve taş kemer kilit taşı çizimi."
+      "size_bytes": 483126,
+      "git_blob_sha": "a1d1a36a32490912bbe2ca65400055fcc05f8d12",
+      "alt_text": "Koyu antrasit zemin üzerinde açık renkli taş kemer ve ortasında adaçayı yeşili kilit taşı çizimiyle Herkes bana yaslanıyor, ben kime yaslanıyorum kapağı."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 293527,
-      "git_blob_sha": "1fd7cb949a904d9fe5e0bcf808fb64e3e223893e",
-      "alt_text": "Güçlü görünmenin alışkanlığı: kriz anlarında aranan kişi olmanın akşam yalnızlığındaki karşılığını anlatan alıntı kartı."
+      "size_bytes": 242198,
+      "git_blob_sha": "384ae54ba6353fc9dcab77f9c1b3fce9dc4fdd84",
+      "alt_text": "İlk aranan kişi olmak başlıklı sayfada bir aksilik çıktığında herkesin aynı kişiyi araması ile gece ışıklar söndüğünde o kişinin kendi sıkıntısıyla baş başa kalması anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 263041,
-      "git_blob_sha": "549e60060e24b382b0f017745cf8ce057dee41d9",
-      "alt_text": "Bu rol üç adımda yerleşir: erken sorumluluk, yardım istemeyi yük sayma ve çevrenin yorulmadığını sanması."
+      "size_bytes": 263028,
+      "git_blob_sha": "d2f153ed461aa1fba163e66710711d46479d87eb",
+      "alt_text": "Bu alışkanlık nasıl yerleşir başlıklı sayfada erken yaşta evin havasını yumuşatma, yardım istemekte zorlanma ve güçlülük görüntüsünün getirdiği yalnızlık üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 260044,
-      "git_blob_sha": "b677ccb5abb8c9d713c1d1687c93c3d448674499",
-      "alt_text": "Aynı kişinin iki yüzü: dışarıdan görünen soğukkanlı yönetici rolü ile içeride kalan yetişkin."
+      "size_bytes": 165804,
+      "git_blob_sha": "193fb4add7aa7a0e27cbae98fe230578744541a9",
+      "alt_text": "Dışarıdan görünen ve içeride kalan başlığı altında gündüz güvenilen kişi rolü ile akşam nasılsın sorusunu bekleyen insan iki sütunda yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 291369,
-      "git_blob_sha": "127f289514b00161eaa99263cbd1a7618b519347",
-      "alt_text": "Yükü paylaşmaya tek cümleyle başlamak: Şu an çözümü bilmiyorum, biraz birlikte düşünelim mi ödünç cümlesi."
+      "size_bytes": 237198,
+      "git_blob_sha": "336e9f54b5ff59289c48b9be6dfb7102011b5fa6",
+      "alt_text": "Yükü paylaşmak küçük bir cümleyle başlar sayfasında akıl vermeden biraz yanımda oturur musun diyebilmenin içeride biriken yükü nasıl hafiflettiği aktarılıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 285150,
-      "git_blob_sha": "b742072ca356e77039b21074ab0c6ff98be995a4",
-      "alt_text": "Sırtınızdaki ağırlığı tek başınıza taşıyamıyorsanız: bireysel psikolojik danışma ve ön görüşme formu bilgi notu."
+      "size_bytes": 246532,
+      "git_blob_sha": "35822c6d8e200b7253129fe87792f3752c248837",
+      "alt_text": "İnsanın omzundaki yük başlıklı kapanış sayfasında bireysel psikolojik danışma süreci ve onourimpram.com ön görüşme formu bilgisi yer alıyor."
     }
   ]
 }

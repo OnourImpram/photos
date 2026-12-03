@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 542311,
-      "git_blob_sha": "60472d19de8ac88e2ff564f8c881c05ad60b170a",
-      "alt_text": "Gece araştırma takımyıldızı kapağı: Yapay zekâ yanıtlıyor, peki neden sakinleşmiyoruz başlığı ve optik prizma ile kâğıt sayfa çizimi."
+      "size_bytes": 408944,
+      "git_blob_sha": "dc1fe4969a7414d46ce10d2f5911aec44d06a664",
+      "alt_text": "Koyu antrasit zemin üzerinde cam prizma, kıvrılmış kâğıt ve mavi ışık kırılımıyla Yapay zekâ yanıtlıyor, peki neden sakinleşmiyoruz kapağı."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 397791,
-      "git_blob_sha": "2c6b01ead6e32ee50dfccba0cadf354c01aedc57",
-      "alt_text": "Gece yarısı gelen hızlı rahatlama: ertesi gün geri dönen kaygı karşısında ekranın yetmemesini anlatan alıntı kartı."
+      "size_bytes": 240604,
+      "git_blob_sha": "a27e30a4fe1246cf27902e05afcff2ac5e48fb78",
+      "alt_text": "Gece yarısı gelen çabuk rahatlama sayfasında ekran yanıtlarının ertesi gün aynı kaygıyı çözmediği anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 385211,
-      "git_blob_sha": "96f48d50e9d9a5d9972b09defa469986211ab909",
-      "alt_text": "Duyulmak ile yatıştırılmak farklıdır: gerçek insan ilişkisinde sınır ve belirsizliği anlatan vurgu kutusu."
+      "size_bytes": 231186,
+      "git_blob_sha": "1ac48e92036fab7fd1aa6fce4e89d7aa5515ec86",
+      "alt_text": "Duyulmak yatıştırılmaya benzemez başlığı altında gerçek insan ilişkisi ile uyumlu ekran tepkisi üç katmanda ayrılıyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 400300,
-      "git_blob_sha": "ee2c309bd5a90b17fd73533737bcb3fcfd8e3273",
-      "alt_text": "12 birincil raporu kapsayan literatür özeti: uyumlu yanıt ve kişiselleştirmenin bağ algısı doğurması ile gerçek insan bağlanması farkı."
+      "size_bytes": 332020,
+      "git_blob_sha": "d235fe81c5a8c6a753993ffed9ce8c820a84b7ba",
+      "alt_text": "Bilimsel literatür neyi ayırıyor diyagramında Impram ve arkadaşları derlemesinin gözlem ve kanıt sınırı gösteriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 380373,
-      "git_blob_sha": "dee385088ef26baac627ee1b4926874048d2201c",
-      "alt_text": "Ekranın karşısında kendi sınırımız: Hızlı bir cevap değil, gerçek bir insanla konuşmaya ihtiyacım var cümlesi."
+      "size_bytes": 222898,
+      "git_blob_sha": "2c45fee5edbc576cbda55e0fb0166c58d876e412",
+      "alt_text": "Ekranın karşısında kendi sınırımız sayfasında gerçek bir insanla konuşma ihtiyacını hatırlatan cümle yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 365514,
-      "git_blob_sha": "4e621b3ad8be0d83953fdd574655823b30fc5cf7",
-      "alt_text": "Gerçek temasın yeri ayrıdır: Üretken Yapay Zekâ ve Ruh Sağlığı kitabı ve onourimpram.com bilgi notu."
+      "size_bytes": 214206,
+      "git_blob_sha": "5497e4f71822f6e4c6c6b39a9ee34facc63048ab",
+      "alt_text": "Gerçek temasın yeri ayrıdır kapanışında kitap referansı ve bireysel psikolojik danışma ön görüşme bilgisi bulunuyor."
     }
   ]
 }

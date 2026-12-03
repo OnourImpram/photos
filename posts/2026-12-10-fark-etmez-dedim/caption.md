@@ -1,7 +1,7 @@
-"Fark etmez" cümlesi dışarıdan nezaket gibi durur. Tekrarlandıkça kişinin kendi ihtiyaçlarını görünmez kılar.
+"Fark etmez" demek dışarıdan bakıldığında uyumlu bir nezaket gibi görünür. Aynı cümle her gün tekrarlandıkça, kişinin kendi ihtiyaçları ilişkide giderek görünmezleşir.
 
-İstediğini dile getirmek tartışma başlatmak anlamına gelmez. Karşınızdakine sizi gerçek sınırlarınızla tanıma imkânı verir.
+İstediğini söylemek tartışma açmak anlamına gelmez. Yakınındaki kişiye insanı gerçek tercihleriyle tanıma şansı verir.
 
-Bugün çok küçük bir seçimde bile fikrinizi söylemeyi deneyebilirsiniz. Bireysel psikolojik danışma süreci hakkında bilgi profildeki bağlantıda.
+Bugün ufak bir akşam planında bile fikri açık bırakmamak iyi bir başlangıç olabilir.
 
 #psikoloji #sınırkoymak #iletişim #özşefkat #psikolojikdanışma

@@ -1,7 +1,7 @@
-Kendi odasına çekilmek ya da bir akşam yalnız kalmak isteyen yetişkin çoğu zaman suçluluk duyar. Karşı taraf ise reddedildiğini düşünebilir.
+Bir akşam kendi odasına çekilmek isteyen yetişkin bazen suçluluk duyar. Karşı taraf ise o sessizliği soğuma ya da reddedilme işareti diye okuyabilir.
 
-Oysa sağlıklı sınır, öfke birikmeden nefes almayı ve ardından yeniden buluşmayı kolaylaştıran açık bir çerçevedir.
+Sağlıklı sınır, gerilim birikmeden nefes almayı ve ardından yeniden buluşmayı kolaylaştıran açık bir çerçevedir. Niyeti kısa bir dönüş saatiyle birlikte söylemek iki tarafı da rahatlatır.
 
-Niyetinizi kısa bir dönüş saatiyle birlikte söylemek iki tarafı da rahatlatır. Bireysel psikolojik danışma ve ön görüşme formu profildeki bağlantıda.
+Bireysel psikolojik danışma ve ön görüşme formu profildeki bağlantıda yer alıyor.
 
 #psikoloji #sınırlar #yalnızlık #bağlanma #psikolojikdanışma

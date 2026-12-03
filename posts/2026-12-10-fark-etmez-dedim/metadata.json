@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 758115,
-      "git_blob_sha": "1527d48b51d30983276bc1f080e5a89f951e5371",
-      "alt_text": "Editoryal diyalog kapağı: Söylenmeyen tercihin sessiz birikimi başlığı, söylenen ve içeride kalan not kartları ile zeytin dallı iki tabak çizimi."
+      "size_bytes": 533473,
+      "git_blob_sha": "e779ed4ab5d0ebaca1189d03c82d87eb4d110a56",
+      "alt_text": "Sıcak kireçtaşı zemin üzerinde söylenen ve içeride kalan diyalog sütunları ile zeytin dallı iki seramik tabak çizimli kapak."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 774002,
-      "git_blob_sha": "f2a389f23afb86c70ec0ab03fa73e8474661060e",
-      "alt_text": "Küçük şeylerde geri çekilmek: kendi hayatında misafir gibi hissetmeyi anlatan alıntı kartı."
+      "size_bytes": 565730,
+      "git_blob_sha": "fe2479ea3da31d4355a9048740098f926033cbc2",
+      "alt_text": "Küçük konularda geri çekilirken başlıklı sayfada ufak tavizlerin birikerek oluşturduğu sessiz kırgınlık üç katmanda işleniyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 745422,
-      "git_blob_sha": "dea8c7d6fb0e046e02bcc8f2126c1fe672eca7f0",
-      "alt_text": "İki kavramın ince farkı: gerçek esneklik ile kendini silme arasındaki farkı gösteren kartlar."
+      "size_bytes": 613078,
+      "git_blob_sha": "b0a6e6cf33f47bcaf5b91df05f2fde3fd2c8bfaf",
+      "alt_text": "Esneklik ile kendini silmenin çizgisi sayfasında karşılıklı uyum ile isteğini saklamanın farkı anlatılıyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 733806,
-      "git_blob_sha": "f9219b8cfd23431bc13e46532c89301f702b693c",
-      "alt_text": "İki tarafın aynı andaki resmi: geri çekilen tarafın yorgunluğu ile karşı tarafın şaşkınlığı."
+      "size_bytes": 494988,
+      "git_blob_sha": "1138eaf18c8c74fc1d4324b2cc3e69d92f3b4b15",
+      "alt_text": "Aynı anın iki yanında duranlar başlıklı iki sütunlu defterde geri çekilen ve karşıdaki kişinin bakışı yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 736027,
-      "git_blob_sha": "366d2edc089302f02ea6f7ca1e02230c1a24fb4f",
-      "alt_text": "Küçük tercihle alan açmak: Bugün benim içimden şunu yapmak geçiyor ödünç cümle kartı."
+      "size_bytes": 552742,
+      "git_blob_sha": "2550c01ac7995b9bc64f0afd8836a28262c9de49",
+      "alt_text": "Gündelik seçimde sesine yer açmak sayfasında Bugün benim içimden biraz yürümek geçiyor ödünç cümlesi yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 745534,
-      "git_blob_sha": "8ecd66bf45c628a182b8ef9b11c99106ce9c9003",
-      "alt_text": "Bugün ilk kez ne istediğinizi söyleyin: ertelenen son seçimi soran yansıtıcı kapanış."
+      "size_bytes": 545844,
+      "git_blob_sha": "997a0c42a9779117d4482a63cd04a87965998143",
+      "alt_text": "Küçük seçimde duyulmak kapanışında hatırlama sorusu ve onourimpram.com bilgisi bulunuyor."
     }
   ]
 }

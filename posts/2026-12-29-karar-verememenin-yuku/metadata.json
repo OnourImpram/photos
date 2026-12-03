@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 824439,
-      "git_blob_sha": "dcde80a4c730c1572a1f2d4934cb964921d90a02",
-      "alt_text": "Editoryal diyalog kapağı: Karar vermeyi neden erteliyoruz başlığı, iki iç ses kartı, pirinç pusula ve zeytin dalı çizimi."
+      "size_bytes": 614035,
+      "git_blob_sha": "d1731949bbb2d9a20a7079ff3660694da24eba0e",
+      "alt_text": "Açık porselen zemin üzerinde kaygı ve koruma sesi sütunlarıyla pusula ve zeytin dalı çizimli diyalog kapağı."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 737531,
-      "git_blob_sha": "d2dab1b78694b89cb13fba25561ac1480e5f8a55",
-      "alt_text": "Beklemek de bir seçimdir: sıfır risk ararken seçmemenin sonuca dönüşmesini anlatan kart."
+      "size_bytes": 566699,
+      "git_blob_sha": "a1e63612174c8a3686ba03101d03cc57af8f63b0",
+      "alt_text": "Beklemek de sessiz bir seçimdir sayfasında erteleme sürerken zamanın nasıl karar yerine geçtiği anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 740155,
-      "git_blob_sha": "8207e6e93ad6d48085e626f5731d58d01ab088bc",
-      "alt_text": "Kesin güvence neden çıkmaz: belirsizliğe tahammülün seçimi askıda tutmasını anlatan kutu."
+      "size_bytes": 539102,
+      "git_blob_sha": "969eccf95ca6605d20dd956da4ae59304a94a029",
+      "alt_text": "Kesin güvence neden çıkmaz başlığı altında belirsizliğe tahammül ve bilgi toplama sınırı üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 735454,
-      "git_blob_sha": "c7383f4f9ef0cb3009bae2e3459f177dded8f32a",
-      "alt_text": "İki zihinsel alışkanlık: risk sıfırlama beklentisi ile eldeki bilgilerle yetişkin seçimi."
+      "size_bytes": 478023,
+      "git_blob_sha": "6cd98c043dabdff8fe941aa2df53c8de823c2045",
+      "alt_text": "Seçim yaparken ayrışan tutum defterinde risk sıfırlama ile yetişkin seçimi yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 745987,
-      "git_blob_sha": "9cba438aa1fed98e238cd87f7f38970b7604a730",
-      "alt_text": "Askıdaki düğümü toprağa indirmek: Yüzde yüz emin olmam gerekmiyor ödünç cümle kartı."
+      "size_bytes": 540571,
+      "git_blob_sha": "6a168d43eca5cf2fb64ab7063ce1714f0211a3de",
+      "alt_text": "Askıdaki kararı kâğıt üstünde görmek sayfasında geri dönülebilirliği ayıran iki soru ve adım atmayı kolaylaştıran cümle yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 748918,
-      "git_blob_sha": "39e7b2f0bd78ceebcb26290afe930ed27a0b9deb",
-      "alt_text": "Bekleyen karar bugün hafifleyebilir: belirsizliği kabul etme cesaretini soran kapanış."
+      "size_bytes": 531649,
+      "git_blob_sha": "5b5b76595fc2c167daba12dee6dd2394280738bc",
+      "alt_text": "Bekleyen karar bugün hafifler kapanışında yansıma sorusu ve onourimpram.com bilgisi bulunuyor."
     }
   ]
 }

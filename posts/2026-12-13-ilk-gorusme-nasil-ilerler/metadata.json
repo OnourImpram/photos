@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 395840,
-      "git_blob_sha": "af450186474b508c88ebecc48a60d46f2099a827",
-      "alt_text": "Derin gece mavisi editoryal kapak: Psikolojik danışmada ilk görüşme nasıl ilerler başlığı, karşılıklı iki ahşap koltuk ve defter çizimi."
+      "size_bytes": 447725,
+      "git_blob_sha": "1ba708346106a97e90699e7c3f745e478fecb22c",
+      "alt_text": "Koyu antrasit zemin üzerinde karşılıklı iki açık meşe koltuk, alçak sehpa ve kapalı keten defter çizimli kapak."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 288055,
-      "git_blob_sha": "fcc036c82f123f95d356ea313a6fc49473db6378",
-      "alt_text": "Başlarken herkesin aklındaki soru: ilk görüşmenin tanıma ve çerçeve kurma günü olduğunu anlatan kutu."
+      "size_bytes": 276558,
+      "git_blob_sha": "88f2854b6ceddc95f74382f261ae225be1bb13ec",
+      "alt_text": "Kapıyı çalmadan önce akıldan geçenler sayfasında ilk görüşmenin tanışma ve çerçeve kurma günü olduğu vurgulanıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 274579,
-      "git_blob_sha": "fe0a2cb0c4ed2b26ebf73574f5c3c52637f3b79b",
-      "alt_text": "İlk görüşmede neler konuşulur: ana düğüm, değişim beklentisi ve gizlilik düzeni listesi."
+      "size_bytes": 215219,
+      "git_blob_sha": "f44cb2542a5d49b02da3f0d4613b5efd83a8340d",
+      "alt_text": "İlk buluşmada neler konuşulur sayfasında temel sıkıntı, değişim beklentisi ve gizlilik çerçevesi üç katmanda sıralanıyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 254170,
-      "git_blob_sha": "1fb50a3e81951b0b7d656274400b8bb343435dbf",
-      "alt_text": "İki rolün net sınırı: başvuran kişi ve klinik psikolog sorumluluklarını gösteren iki sütun."
+      "size_bytes": 166009,
+      "git_blob_sha": "608592be53e12d398d33348e637522f0248986cf",
+      "alt_text": "Görüşmedeki rol paylaşımı başlıklı iki sütunlu defterde başvuran kişi ile klinik psikoloğun rolü yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 295855,
-      "git_blob_sha": "9ab15a5850bac8d867a1a4ddbc9d989bc6b48093",
-      "alt_text": "İlk görüşmenin bırakacağı zemin: Nereden başlayacağımı tam bilmiyorum başlangıç cümlesi."
+      "size_bytes": 223557,
+      "git_blob_sha": "1c2db18e250405984e07a303c546c03fd0ee3335",
+      "alt_text": "Düzenli cümleler kurmak gerekmez sayfasında başlangıç cümlesi önerisi yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 269466,
-      "git_blob_sha": "356c8f2bcd64626b82768800a32027eb91899acf",
-      "alt_text": "Ön görüşme adımı nasıl başlar: İstanbul ve çevrim içi süreç ile onourimpram.com bilgi notu."
+      "size_bytes": 223385,
+      "git_blob_sha": "fb535b608344eb96bcdfb683643a3347d749b5a0",
+      "alt_text": "İlk adımı kendi hızında atmak kapanışında yüz yüze ve çevrim içi bireysel psikolojik danışma ile ön görüşme bilgisi bulunuyor."
     }
   ]
 }

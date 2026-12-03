@@ -1,7 +1,7 @@
-Uzun süren kararsızlık çoğu zaman bilgisizlikten değil, hata yapma ve sonradan pişman olma korkusundan doğar.
+Uzun süren kararsızlık bazen bilgi eksikliğinden önce hata yapma ve sonradan pişman olma korkusundan doğar.
 
-Mükemmel kesinlik bekledikçe zihin aynı sorunun etrafında tur atar. Oysa yetişkinlik, sonucu garanti olan seçimler yapmak yerine verdiğiniz kararın ardından gerektiğinde yön düzeltebilmektir.
+Mükemmel kesinlik bekledikçe zihin aynı sorunun etrafında dönüp durur. Yetişkinlikte seçim yapmak, sonucu önceden garanti altına almaktan ziyade yola çıkınca gerektiğinde yön düzeltebilmektir.
 
-Bugün beklettiğiniz bir kararı geri dönülebilir küçük bir adımla test etmeyi düşünebilirsiniz.
+Bugün beklettiğimiz bir kararda geri dönülebilir küçük bir adımla yola çıkmayı deneyebiliriz.
 
 #psikoloji #kararsızlık #ruminasyon #belirsizlik #özşefkat

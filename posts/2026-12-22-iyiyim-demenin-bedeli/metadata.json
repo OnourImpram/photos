@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 426595,
-      "git_blob_sha": "a5963b3de2df04af4aa96ce3826d1f0f5a9e4813",
-      "alt_text": "Derin gece mavisi editoryal kapak: İyiyim diyorum, peki neden bu kadar yoruluyorum başlığı ve altın çizgiyle onarılmış koyu seramik kâse çizimi."
+      "size_bytes": 194124,
+      "git_blob_sha": "6c110526f7f7d6c69c926bf9329233df6673bbe2",
+      "alt_text": "Koyu antrasit zemin üzerinde yalnızca tipografi ve adaçayı köprü çizgisiyle İyiyim diyorum, peki neden bu kadar yoruluyorum anıtsal kapağı."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 284759,
-      "git_blob_sha": "2b528068f23791cabd94a005d0d1b29affb50374",
-      "alt_text": "Her şey yolunda görünürken: akşam kapıyı kapatınca basit kararların ağırlaşmasını anlatan alıntı kartı."
+      "size_bytes": 250075,
+      "git_blob_sha": "840fbc841ec95e28d074ffd4e2f9437bd8acf481",
+      "alt_text": "Dışarıdan her şey yerli yerinde sayfasında günlük işleri sürdürürken akşam evde büyüyen yorgunluk hissi anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 280163,
-      "git_blob_sha": "a8bb839b24836ec67e39496b88aab252bccebabb",
-      "alt_text": "Otomatik yanıtın arka bedeli: iyiyim kalkanının uzun vadede bedende bitkinlik bırakmasını anlatan kutu."
+      "size_bytes": 230408,
+      "git_blob_sha": "169d645feb9c5e7f4613b6eb363cabc577baffec",
+      "alt_text": "Otomatik yanıtın gizlediği ağırlık başlığı altında iyiyim cümlesinin kısa vadede günü kurtarıp uzun vadede bitkinlik biriktirmesi işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 260921,
-      "git_blob_sha": "1381b1a9814446f185fb2bf4ae13e85e65d0221f",
-      "alt_text": "İki farklı yorgunluk türü: uykuyla geçen fiziksel yorgunluk ve tatille geçmeyen içsel tükenme."
+      "size_bytes": 163323,
+      "git_blob_sha": "bd3e1ea3391030731642a84f2821001e3c4bb0c9",
+      "alt_text": "Yorulan beden ile yorulan zihin defterinde bedensel yorgunluk ile içsel tükenmenin farkı iki sütunda gösteriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 289151,
-      "git_blob_sha": "cfaa178c9c68f0abfccb8c3384154c29a9e4913b",
-      "alt_text": "Kendine karşı dürüst bir ara cümle: İşler yürüyor fakat bu aralar tek başıma taşımakta zorlanıyorum kartı."
+      "size_bytes": 224552,
+      "git_blob_sha": "85f7abe6f8ebb596ee92421ef5f285d1c7a13fea",
+      "alt_text": "Herkese değil tek kişiye dürüst olmak sayfasında tek başıma taşımakta zorlanıyorum cümlesi paylaşılıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 276206,
-      "git_blob_sha": "e8ca8e06f2bccde28d6cfd8a0dcb9e742d165d7d",
-      "alt_text": "Yorgunluğu yalnız omuzlamayın: bireysel psikolojik danışma süreci ve onourimpram.com bağlantısı."
+      "size_bytes": 223438,
+      "git_blob_sha": "4ec6b266b4d8ff41eb476c667006ac242600bb24",
+      "alt_text": "Yorgunluğu tek başına taşımamak kapanışında bireysel psikolojik danışma ve ön görüşme formu bilgisi bulunuyor."
     }
   ]
 }

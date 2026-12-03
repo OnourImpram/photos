@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 472188,
-      "git_blob_sha": "871596179c63e6a34943c3129ab17ee0f9fd7212",
-      "alt_text": "İki sütunlu editoryal diptik kapak: Erteleme tembellik mi duygu yükü mü başlığı, kendini suçlama ve öz-anlayış sütunları ile keten dosya çizimi."
+      "size_bytes": 598448,
+      "git_blob_sha": "2a6069ecd60b259630ff3acad2d5667157e46ea5",
+      "alt_text": "Açık porselen zemin üzerinde kendini suçlama ve kendini affetme sütunları ile keten dosya ve çakıl taşı çizimli bölünmüş kapak."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 747324,
-      "git_blob_sha": "e94b7f7327fccbcb466c3ca206215220d9c6d94f",
-      "alt_text": "Zaman sorunu yerine duygu yükü: takvim boşken bile açılmayan dosyanın kaygıyı tetiklemesini anlatan kart."
+      "size_bytes": 623199,
+      "git_blob_sha": "dde4cb8f5b51417a78e4c44afe802a6914239b3c",
+      "alt_text": "Takvim boşken açılmayan o dosya sayfasında ertelenen işin arka plandaki başarısızlık kaygısı ve bunalma ağırlığı anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 736253,
-      "git_blob_sha": "13e8e2af05a1ca9a9ec2e05ca9fa50c446524987",
-      "alt_text": "Sert özeleştiri döngüyü besler: kendini hırpalamanın kaçınma dürtüsünü canlı tutmasını anlatan kutu."
+      "size_bytes": 534176,
+      "git_blob_sha": "63e8f7e3fddbd209fad8c6625be606b8c4e38575",
+      "alt_text": "Sert özeleştiri kaçınmayı besler başlığı altında kendine yüklenmenin kaçınmayı nasıl güçlendirdiği üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 796516,
-      "git_blob_sha": "ce1471163cd0a0fa198890c8e360a67673ece45f",
-      "alt_text": "119 üniversite öğrencisini izleyen çalışma özeti: çok erteleyenlerde kendini affetmenin ikinci sınavda daha az erteleme ile birlikte görülmesi."
+      "size_bytes": 676339,
+      "git_blob_sha": "ef0e046cbeb974c8a1c87396052378ec3bf16235",
+      "alt_text": "Araştırma bu konuda ne gösteriyor başlıklı diyagramda Wohl, Pychyl ve Bennett çalışmasının aracı süreci ve sınırı çiziliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 728907,
-      "git_blob_sha": "45a6c6283167a156df6ac287566ac2934ad80635",
-      "alt_text": "Hareketi başlatan küçük adım: Kendimi hırpalamayı bırakıyorum, ilk beş dakikadan başlıyorum cümlesi."
+      "size_bytes": 541913,
+      "git_blob_sha": "d5691f36ebf6725796f1b50c2b5b2cab4197d61c",
+      "alt_text": "Bütün projeyi unutarak başlamak sayfasında şimdilik yalnız ilk beş dakikayla başlamayı hatırlatan iç ses notu paylaşılıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 737536,
-      "git_blob_sha": "42b6c645f69a53c1c121e262813d01288e78ea0d",
-      "alt_text": "Bugün kaçındığınız duygu ne: açılmayan işteki rahatsız edici duyguyu soran kapanış."
+      "size_bytes": 562205,
+      "git_blob_sha": "1cfd1c3d5ceae29043f8fbc46dab425fc1faab77",
+      "alt_text": "Kaçınılan işin içindeki duyguyu görmek kapanışında yansıma sorusu ve bireysel psikolojik danışma bilgisi yer alıyor."
     }
   ]
 }

@@ -1,7 +1,7 @@
-Yeni yıl listeleri çoğu zaman şubat ayına bile kalmadan unutulur. Bunun nedeni iradesizliğimiz değil, eski yüklerimizi değiştirmeden üstüne yeni hedefler eklememizdir.
+Yeni yıl listeleri çoğu kez şubata varmadan unutulur. Bu durum iradesizlikten çok, eski yükleri değiştirmeden üstüne yeni hedefler eklemekten kaynaklanır.
 
-Bu akşam kendinize sadece şu soruyu sorabilirsiniz: "Geride bıraktığım yılda bana iyi gelmediğini açıkça gördüğüm tek bir alışkanlık ne?"
+Bu akşam biraz durup yalnızca şu soruya bakabiliriz: "Geride bıraktığım yılda bana iyi gelmediğini açıkça gördüğüm alışkanlık hangisi?"
 
-Yeni yıla aceleci kararlarla değil, biraz daha dürüst ve sakin bir yönle girmek dileğiyle. Psikolojik danışma süreci hakkında bilgi profildeki bağlantıda.
+Yeni yıla aceleci kararlar yerine dürüst ve sakin bir yönle başlamak dileğiyle. Bireysel psikolojik danışma süreci hakkında bilgi profildeki bağlantıda.
 
 #yeniyıl #psikoloji #özfarkındalık #bireyseldanışma #psikolojikdanışma

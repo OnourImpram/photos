@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 810453,
-      "git_blob_sha": "4f4cd01eb09f6aa9b9862aef7f447ccc18db981d",
-      "alt_text": "Editoryal diyalog kapağı: Aynı cümlede iki farklı dünya başlığı, iki bakış notu ve aralık kapıdan sızan ışık çizimi."
+      "size_bytes": 593495,
+      "git_blob_sha": "4136354df3d8f29b6a5e6ce3a3ff83e394510b3a",
+      "alt_text": "Sıcak kireçtaşı zemin üzerinde söylenen ve duyulan sütunlarıyla aralık kapıdan sızan ışık çizimli diyalog kapağı."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 745774,
-      "git_blob_sha": "d56d591ab90161c8891c7c8cfb29aa28e17ca221",
-      "alt_text": "Alan istemek neden tehdit sanılır: sessizliğin eski kaygıyla yorumlanmasını anlatan kart."
+      "size_bytes": 602437,
+      "git_blob_sha": "c98e7461eee925c46a16620f53c0edc49887178e",
+      "alt_text": "Yalnız kalma isteği ne zaman mesafe sanılır sayfasında açıklanmayan geri çekilmenin kaygıyla nasıl dolduğu anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 729744,
-      "git_blob_sha": "4df0b49081116de20413970881de6a4aa954742b",
-      "alt_text": "Yalnızlık ihtiyacı ilişkiyi besler: sağlıklı sınırın yakınlığı nasıl koruduğunu anlatan kutu."
+      "size_bytes": 575321,
+      "git_blob_sha": "8778ba39775488286e1bea60a1a65c8c1f463d92",
+      "alt_text": "Kendi başına durmak bağı nasıl korur başlıklı sayfada sessizlik gereksinimi ve ne zaman buluşulacağını söylemenin bağı koruması üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 737622,
-      "git_blob_sha": "663da56e00d4c527af9b5a82595c326a1377bef7",
-      "alt_text": "İki tarafın haklı ihtiyacı: sessizlik arayan ile bağın yerinde durduğunu duymak isteyen kişi."
+      "size_bytes": 515113,
+      "git_blob_sha": "7f586a34bbe75366806e8a939dba29766a282f60",
+      "alt_text": "Odanın iki yakasındaki ihtiyaç başlıklı defterde sessizlik isteyen ile güvende kalmak isteyen kişinin gereksinimi yer alıyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 756288,
-      "git_blob_sha": "d3db41ee94448e0956df3651c127801b060f7e42",
-      "alt_text": "Kaygıyı yatıştıran çerçeve: Bir saat sonra çay içmeye geleceğim ödünç cümle kartı."
+      "size_bytes": 564207,
+      "git_blob_sha": "4d606371ce5c7b7c2b843dd8001a91d9ec482fda",
+      "alt_text": "Kaygı büyümeden dönüş zamanını söylemek sayfasında bir saat sonra çay için döneceğini paylaşan örnek cümle bulunuyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 703204,
-      "git_blob_sha": "612865f78955b6e957e0809335b5190456e315cd",
-      "alt_text": "Sınır çizgisi sizi de yoruyorsa: bireysel psikolojik danışma ve onourimpram.com bağlantısı."
+      "size_bytes": 542005,
+      "git_blob_sha": "dccb5d687dac62b839c64317046259facaf19fdc",
+      "alt_text": "Yakınlık ile bireysel alan kapanışında bireysel psikolojik danışma ve ön görüşme formu bilgisi veriliyor."
     }
   ]
 }

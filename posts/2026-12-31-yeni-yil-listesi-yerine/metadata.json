@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 455836,
-      "git_blob_sha": "784b20b2b6581398f77ec3160e91c82b57fd79ec",
-      "alt_text": "Derin gece mavisi editoryal kapak: Yeni yıl listesi yapmadan önce tek bir soru başlığı ve açık kâğıt yaprağı üzerinde dolma kalem çizimi."
+      "size_bytes": 521225,
+      "git_blob_sha": "dcbb3dfe495d3cd32c660be430a5c49d7f8e4f86",
+      "alt_text": "Sıcak kireçtaşı zemin üzerinde yalnızca tipografi ve sol köprü çizgisiyle Yeni yıl listesi yapmadan önce tek bir soru anıtsal kapağı."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 287058,
-      "git_blob_sha": "a94fadb2eabeeb61c6c6d7915242ac1e08fce78e",
-      "alt_text": "Uzun hedef listeleri neden şubatta söner: eski yük yerindeyken eklenen hedeflerin baskısını anlatan kart."
+      "size_bytes": 584139,
+      "git_blob_sha": "58f71c07a3659d19e57b84e3ed0b48341b816c3c",
+      "alt_text": "Uzun hedef listeleri neden çabuk söner sayfasında eski yük yerindeyken eklenen hedeflerin nasıl baskı kurduğu üç katmanda işleniyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 280124,
-      "git_blob_sha": "abcba60eaa904ace78c388999750f51e99f68057",
-      "alt_text": "Ekleme değil çıkarma sorusu: neyi başarmalıyım yerine neyi bırakıyorum sorusunu öne çıkaran kutu."
+      "size_bytes": 602719,
+      "git_blob_sha": "d64973969d54e6ea7ec2d7eaf7b74184682b3bf5",
+      "alt_text": "Ekleme yerine çıkarma sorusu başlıklı alıntı sayfasında geride bırakılacak alışkanlığı sorma önerisi yer alıyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 264189,
-      "git_blob_sha": "66441fa2f43c854d129089f32d7ce9751023a9fb",
-      "alt_text": "Yıl sonunun iki farklı defteri: baskı defteri ile nelerin tükettiğini ayırt eden öğrenme defteri."
+      "size_bytes": 496147,
+      "git_blob_sha": "924b17f17abb36f66a339169092e5e7122559149",
+      "alt_text": "Yıl sonunda tutulan muhasebe defterinde baskı defteri ile öğrenme defteri iki sütunda karşılaştırılıyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 280793,
-      "git_blob_sha": "6717e85f5b640227170f4c13d3afa55b843d248c",
-      "alt_text": "Yeni yıla taşınacak cümle: Her yere yetişmek yerine gerçekten önemli olana alan açacağım notu."
+      "size_bytes": 532172,
+      "git_blob_sha": "21a008f2741d1757ab5a10664e5c0cd3099825da",
+      "alt_text": "Yeni yıla taşınacak tek yön sayfasında gerçekten önemli olana yer açacağım kapanış notu paylaşılıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 268695,
-      "git_blob_sha": "b743679367b834ff5e53be0369584ea3d7c12e73",
-      "alt_text": "Yeni yıla daha sakin girmek için: bireysel psikolojik danışma süreci ve onourimpram.com bilgi notu."
+      "size_bytes": 534478,
+      "git_blob_sha": "3f33baf77bd76910a4cffacb30e638ef978e87b4",
+      "alt_text": "Yeni yıla daha sakin girmek kapanışında bireysel psikolojik danışma ve ön görüşme formu bilgisi bulunuyor."
     }
   ]
 }

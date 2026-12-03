@@ -4,7 +4,7 @@
   "platform": "instagram",
   "format": "carousel",
   "public_repository": "OnourImpram/photos",
-  "scheduled_local": "2026-12-31 20:30 Europe/Istanbul",
+  "scheduled_local": "2026-12-31 20:30",
   "caption": "caption.md",
   "slides": [
     {
@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Koyu çam kapak: Yeni yıl listesi yapmadan önce tek bir soru başlığı.",
-      "size_bytes": 561975,
-      "git_blob_sha": "1eb4a0e873a2a6558b3c463a82bf5dcdef0dfefa"
+      "size_bytes": 455836,
+      "git_blob_sha": "784b20b2b6581398f77ec3160e91c82b57fd79ec",
+      "alt_text": "Derin gece mavisi editoryal kapak: Yeni yıl listesi yapmadan önce tek bir soru başlığı ve açık kâğıt yaprağı üzerinde dolma kalem çizimi."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Uzun hedef listeleri neden şubatta söner: eski yük yerindeyken eklenen hedeflerin baskısını anlatan kart.",
-      "size_bytes": 548227,
-      "git_blob_sha": "31a672d91ec07ee78b43d2f4df4ae85d30556e0f"
+      "size_bytes": 287058,
+      "git_blob_sha": "a94fadb2eabeeb61c6c6d7915242ac1e08fce78e",
+      "alt_text": "Uzun hedef listeleri neden şubatta söner: eski yük yerindeyken eklenen hedeflerin baskısını anlatan kart."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Ekleme değil çıkarma sorusu: neyi başarmalıyım yerine neyi bırakıyorum sorusunu öne çıkaran kutu.",
-      "size_bytes": 510239,
-      "git_blob_sha": "5c97d4136a5f30d91922e5792e03021c01785e80"
+      "size_bytes": 280124,
+      "git_blob_sha": "abcba60eaa904ace78c388999750f51e99f68057",
+      "alt_text": "Ekleme değil çıkarma sorusu: neyi başarmalıyım yerine neyi bırakıyorum sorusunu öne çıkaran kutu."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Yıl sonunun iki farklı defteri: baskı defteri ile nelerin tükettiğini ayırt eden öğrenme defteri.",
-      "size_bytes": 484331,
-      "git_blob_sha": "c6063acf6da8103a2a9b2b244efb51bdbb16aa83"
+      "size_bytes": 264189,
+      "git_blob_sha": "66441fa2f43c854d129089f32d7ce9751023a9fb",
+      "alt_text": "Yıl sonunun iki farklı defteri: baskı defteri ile nelerin tükettiğini ayırt eden öğrenme defteri."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Yeni yıla taşınacak cümle: Her yere yetişmek yerine gerçekten önemli olana alan açacağım notu.",
-      "size_bytes": 506176,
-      "git_blob_sha": "d242a2c9e38492dcb4680e9b626185ca4f7dd689"
+      "size_bytes": 280793,
+      "git_blob_sha": "6717e85f5b640227170f4c13d3afa55b843d248c",
+      "alt_text": "Yeni yıla taşınacak cümle: Her yere yetişmek yerine gerçekten önemli olana alan açacağım notu."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Yeni yıla daha sakin girmek için: bireysel psikolojik danışma süreci ve onourimpram.com bilgi notu.",
-      "size_bytes": 532822,
-      "git_blob_sha": "4389abc3394e4629eca0b518d2ec71edccc52e41"
+      "size_bytes": 268695,
+      "git_blob_sha": "b743679367b834ff5e53be0369584ea3d7c12e73",
+      "alt_text": "Yeni yıla daha sakin girmek için: bireysel psikolojik danışma süreci ve onourimpram.com bilgi notu."
     }
   ]
 }

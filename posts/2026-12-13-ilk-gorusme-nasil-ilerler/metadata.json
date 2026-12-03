@@ -4,7 +4,7 @@
   "platform": "instagram",
   "format": "carousel",
   "public_repository": "OnourImpram/photos",
-  "scheduled_local": "2026-12-13 20:30 Europe/Istanbul",
+  "scheduled_local": "2026-12-10 20:30",
   "caption": "caption.md",
   "slides": [
     {
@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Koyu çam editoryal kapak: Psikolojik danışmada ilk görüşme nasıl ilerler başlığı.",
-      "size_bytes": 580837,
-      "git_blob_sha": "67b882909a1efb90ce8c011776b15b99b59c423f"
+      "size_bytes": 395840,
+      "git_blob_sha": "af450186474b508c88ebecc48a60d46f2099a827",
+      "alt_text": "Derin gece mavisi editoryal kapak: Psikolojik danışmada ilk görüşme nasıl ilerler başlığı, karşılıklı iki ahşap koltuk ve defter çizimi."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Başlarken herkesin aklındaki soru: ilk görüşmenin tanıma ve çerçeve kurma günü olduğunu anlatan kutu.",
-      "size_bytes": 525165,
-      "git_blob_sha": "b63ec8aee8d29facc6fd3a971d45e5fa81a8f507"
+      "size_bytes": 288055,
+      "git_blob_sha": "fcc036c82f123f95d356ea313a6fc49473db6378",
+      "alt_text": "Başlarken herkesin aklındaki soru: ilk görüşmenin tanıma ve çerçeve kurma günü olduğunu anlatan kutu."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "İlk görüşmede neler konuşulur: ana düğüm, değişim beklentisi ve gizlilik düzeni listesi.",
-      "size_bytes": 475590,
-      "git_blob_sha": "1de6338aba5d284bc6115ced58a80c2cb59644b7"
+      "size_bytes": 274579,
+      "git_blob_sha": "fe0a2cb0c4ed2b26ebf73574f5c3c52637f3b79b",
+      "alt_text": "İlk görüşmede neler konuşulur: ana düğüm, değişim beklentisi ve gizlilik düzeni listesi."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "İki rolün net sınırı: başvuran kişi ve klinik psikolog sorumluluklarını gösteren iki sütun.",
-      "size_bytes": 470590,
-      "git_blob_sha": "95ce2e306c6f2be9ed0917ac38c2ccdc3f4d43ca"
+      "size_bytes": 254170,
+      "git_blob_sha": "1fb50a3e81951b0b7d656274400b8bb343435dbf",
+      "alt_text": "İki rolün net sınırı: başvuran kişi ve klinik psikolog sorumluluklarını gösteren iki sütun."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "İlk görüşmenin bırakacağı zemin: Nereden başlayacağımı tam bilmiyorum başlangıç cümlesi.",
-      "size_bytes": 536414,
-      "git_blob_sha": "26cc0206badbaebc7aa3d9a231ca2b141c04846c"
+      "size_bytes": 295855,
+      "git_blob_sha": "9ab15a5850bac8d867a1a4ddbc9d989bc6b48093",
+      "alt_text": "İlk görüşmenin bırakacağı zemin: Nereden başlayacağımı tam bilmiyorum başlangıç cümlesi."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Ön görüşme adımı nasıl başlar: İstanbul ve çevrim içi süreç ile onourimpram.com bilgi notu.",
-      "size_bytes": 534297,
-      "git_blob_sha": "d72516b8ff7965b0280a9e6164b2d6567bebe8ec"
+      "size_bytes": 269466,
+      "git_blob_sha": "356c8f2bcd64626b82768800a32027eb91899acf",
+      "alt_text": "Ön görüşme adımı nasıl başlar: İstanbul ve çevrim içi süreç ile onourimpram.com bilgi notu."
     }
   ]
 }

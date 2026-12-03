@@ -4,7 +4,7 @@
   "platform": "instagram",
   "format": "carousel",
   "public_repository": "OnourImpram/photos",
-  "scheduled_local": "2026-12-10 20:30 Europe/Istanbul",
+  "scheduled_local": "2026-12-08 20:30",
   "caption": "caption.md",
   "slides": [
     {
@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Konuşma balonlu kapak: solda Fark etmez sen seç, sağda Benim için önemliydi balonu.",
-      "size_bytes": 526269,
-      "git_blob_sha": "53afc99dab42d73b3b89943eb92a2280fafacda2"
+      "size_bytes": 758115,
+      "git_blob_sha": "1527d48b51d30983276bc1f080e5a89f951e5371",
+      "alt_text": "Editoryal diyalog kapağı: Söylenmeyen tercihin sessiz birikimi başlığı, söylenen ve içeride kalan not kartları ile zeytin dallı iki tabak çizimi."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Küçük şeylerde geri çekilmek: kendi hayatında misafir gibi hissetmeyi anlatan alıntı kartı.",
-      "size_bytes": 532146,
-      "git_blob_sha": "f1dc9ae87cac1079aedbaa5b08023b7333e197d2"
+      "size_bytes": 774002,
+      "git_blob_sha": "f2a389f23afb86c70ec0ab03fa73e8474661060e",
+      "alt_text": "Küçük şeylerde geri çekilmek: kendi hayatında misafir gibi hissetmeyi anlatan alıntı kartı."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "İki kavramın ince farkı: gerçek esneklik ile kendini silme arasındaki farkı gösteren kartlar.",
-      "size_bytes": 496474,
-      "git_blob_sha": "e9bac033b507c75b15cae65c985463feb457a141"
+      "size_bytes": 745422,
+      "git_blob_sha": "dea8c7d6fb0e046e02bcc8f2126c1fe672eca7f0",
+      "alt_text": "İki kavramın ince farkı: gerçek esneklik ile kendini silme arasındaki farkı gösteren kartlar."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "İki tarafın aynı andaki resmi: geri çekilen tarafın yorgunluğu ile karşı tarafın şaşkınlığı.",
-      "size_bytes": 478918,
-      "git_blob_sha": "fccf483241ea8e057507e2e4d7a9f4f582fe0abe"
+      "size_bytes": 733806,
+      "git_blob_sha": "f9219b8cfd23431bc13e46532c89301f702b693c",
+      "alt_text": "İki tarafın aynı andaki resmi: geri çekilen tarafın yorgunluğu ile karşı tarafın şaşkınlığı."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Küçük tercihle alan açmak: Bugün benim içimden şunu yapmak geçiyor ödünç cümle kartı.",
-      "size_bytes": 525136,
-      "git_blob_sha": "326411be261620e6699dc83512d858e96168ae8e"
+      "size_bytes": 736027,
+      "git_blob_sha": "366d2edc089302f02ea6f7ca1e02230c1a24fb4f",
+      "alt_text": "Küçük tercihle alan açmak: Bugün benim içimden şunu yapmak geçiyor ödünç cümle kartı."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Bugün ilk kez ne istediğinizi söyleyin: ertelenen son seçimi soran yansıtıcı kapanış.",
-      "size_bytes": 521898,
-      "git_blob_sha": "24cf8f9ddc96383ec0a5a2b940df5cb60eac6c33"
+      "size_bytes": 745534,
+      "git_blob_sha": "8ecd66bf45c628a182b8ef9b11c99106ce9c9003",
+      "alt_text": "Bugün ilk kez ne istediğinizi söyleyin: ertelenen son seçimi soran yansıtıcı kapanış."
     }
   ]
 }

@@ -4,7 +4,7 @@
   "platform": "instagram",
   "format": "carousel",
   "public_repository": "OnourImpram/photos",
-  "scheduled_local": "2026-12-20 20:30 Europe/Istanbul",
+  "scheduled_local": "2026-12-17 20:30",
   "caption": "caption.md",
   "slides": [
     {
@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Karşılaştırma kapağı: Erteleme tembellik mi duygu yükü mü, kendini suçlama ve öz-anlayış sütunları.",
-      "size_bytes": 503800,
-      "git_blob_sha": "83eb848948ec24c3bfb649d4934454777260b8b9"
+      "size_bytes": 472188,
+      "git_blob_sha": "871596179c63e6a34943c3129ab17ee0f9fd7212",
+      "alt_text": "İki sütunlu editoryal diptik kapak: Erteleme tembellik mi duygu yükü mü başlığı, kendini suçlama ve öz-anlayış sütunları ile keten dosya çizimi."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Zaman sorunu yerine duygu yükü: takvim boşken bile açılmayan dosyanın kaygıyı tetiklemesini anlatan kart.",
-      "size_bytes": 539063,
-      "git_blob_sha": "4ca1ea14ea577669809775ec97344923f4ab03aa"
+      "size_bytes": 747324,
+      "git_blob_sha": "e94b7f7327fccbcb466c3ca206215220d9c6d94f",
+      "alt_text": "Zaman sorunu yerine duygu yükü: takvim boşken bile açılmayan dosyanın kaygıyı tetiklemesini anlatan kart."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Sert özeleştiri döngüyü besler: kendini hırpalamanın kaçınma dürtüsünü canlı tutmasını anlatan kutu.",
-      "size_bytes": 513665,
-      "git_blob_sha": "e39fa55dc9298e76d13c3a7bb4f04d13f28cf4e5"
+      "size_bytes": 736253,
+      "git_blob_sha": "13e8e2af05a1ca9a9ec2e05ca9fa50c446524987",
+      "alt_text": "Sert özeleştiri döngüyü besler: kendini hırpalamanın kaçınma dürtüsünü canlı tutmasını anlatan kutu."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "119 üniversite öğrencisini izleyen çalışma özeti: çok erteleyenlerde kendini affetmenin ikinci sınavda daha az erteleme ile birlikte görülmesi.",
-      "size_bytes": 565146,
-      "git_blob_sha": "d50c67c230f026ff46c77c4ae7f99154162653f7"
+      "size_bytes": 796516,
+      "git_blob_sha": "ce1471163cd0a0fa198890c8e360a67673ece45f",
+      "alt_text": "119 üniversite öğrencisini izleyen çalışma özeti: çok erteleyenlerde kendini affetmenin ikinci sınavda daha az erteleme ile birlikte görülmesi."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Hareketi başlatan küçük adım: Kendimi hırpalamayı bırakıyorum, ilk beş dakikadan başlıyorum cümlesi.",
-      "size_bytes": 520749,
-      "git_blob_sha": "9b0796c3431093a095fd362bc517e1c41fb5c568"
+      "size_bytes": 728907,
+      "git_blob_sha": "45a6c6283167a156df6ac287566ac2934ad80635",
+      "alt_text": "Hareketi başlatan küçük adım: Kendimi hırpalamayı bırakıyorum, ilk beş dakikadan başlıyorum cümlesi."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Bugün kaçındığınız duygu ne: açılmayan işteki rahatsız edici duyguyu soran kapanış.",
-      "size_bytes": 518420,
-      "git_blob_sha": "e3fdb485f34f211306522839a2d7535bbb6f656c"
+      "size_bytes": 737536,
+      "git_blob_sha": "42b6c645f69a53c1c121e262813d01288e78ea0d",
+      "alt_text": "Bugün kaçındığınız duygu ne: açılmayan işteki rahatsız edici duyguyu soran kapanış."
     }
   ]
 }

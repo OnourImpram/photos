@@ -4,7 +4,7 @@
   "platform": "instagram",
   "format": "carousel",
   "public_repository": "OnourImpram/photos",
-  "scheduled_local": "2026-12-08 20:30 Europe/Istanbul",
+  "scheduled_local": "2026-12-06 20:30",
   "caption": "caption.md",
   "slides": [
     {
@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Krem zemin üzerinde iri serif harflerle: Eve geldin. Aklın hâlâ toplantıda mı? Editoryal kapak.",
-      "size_bytes": 500552,
-      "git_blob_sha": "2d9a57401826ccf15f7ce4a0167041d0cae3b55d"
+      "size_bytes": 819278,
+      "git_blob_sha": "8a3210fb48505d74ffea7946048e217c70ad0b11",
+      "alt_text": "Açık botanik fildişi editoryal kapak: Eve geldin, aklın hâlâ toplantıda mı başlığı, dizüstü bilgisayar ve sıcak çay fincanı çizimi."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "İki kartlı karşılaştırma: beden masa başında, zihin ise yarım kalan e-postada dönüp duruyor.",
-      "size_bytes": 518473,
-      "git_blob_sha": "8ff77a76e14c3a5522b63e81c3d486fb0e5bc56e"
+      "size_bytes": 759072,
+      "git_blob_sha": "1fa3fd667e7f498abac6b5cbd5601e3957fbec8f",
+      "alt_text": "İki kartlı karşılaştırma: beden masa başında, zihin ise yarım kalan e-postada dönüp duruyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "İş bittiğinde zihinsel kopuş: toparlanmanın düşüncenin işten ayrıldığı anda başladığını anlatan kutu.",
-      "size_bytes": 518970,
-      "git_blob_sha": "5a338b91b49595c39216af529786cd57393dead3"
+      "size_bytes": 738186,
+      "git_blob_sha": "75d80a3c147b14a3e5223bd2ab4a309b08018b34",
+      "alt_text": "İş bittiğinde zihinsel kopuş: toparlanmanın düşüncenin işten ayrıldığı anda başladığını anlatan kutu."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "86 yayını birleştiren meta-analiz özeti: öz-bildirimlerde daha az tükenme ve akşam işiyle kopuşun düşmesi.",
-      "size_bytes": 559555,
-      "git_blob_sha": "7af6589de30d9f7d527adec43abbb5497fc75722"
+      "size_bytes": 795640,
+      "git_blob_sha": "ef9ecc8dd7b3786a5d355ddbfb2dd94375c8a7c8",
+      "alt_text": "86 yayını birleştiren meta-analiz özeti: öz-bildirimlerde daha az tükenme ve akşam işiyle kopuşun düşmesi."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Günü kapatmak için somut bir eşik: Bugünün mesaisi burada bitti, kalanı yarın sabahın işi cümlesi.",
-      "size_bytes": 524922,
-      "git_blob_sha": "5f27ebda336b611a5ecb2d873db1f0435a5362ae"
+      "size_bytes": 727978,
+      "git_blob_sha": "902614fa01f678494cc5991d9052a6c9694842dd",
+      "alt_text": "Günü kapatmak için somut bir eşik: Bugünün mesaisi burada bitti, kalanı yarın sabahın işi cümlesi."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Bu akşam masadan zihninizi de kaldırın: akşamları açık kalan iş belirsizliğini soran kapanış.",
-      "size_bytes": 531441,
-      "git_blob_sha": "89e8a18c2e7551024b3cd3db20e918bd7975c4a5"
+      "size_bytes": 749446,
+      "git_blob_sha": "bfadb191313e5183678ba9552964eb8219b2741e",
+      "alt_text": "Bu akşam masadan zihninizi de kaldırın: akşamları açık kalan iş belirsizliğini soran kapanış."
     }
   ]
 }

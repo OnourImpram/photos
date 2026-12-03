@@ -4,7 +4,7 @@
   "platform": "instagram",
   "format": "carousel",
   "public_repository": "OnourImpram/photos",
-  "scheduled_local": "2026-12-05 20:30 Europe/Istanbul",
+  "scheduled_local": "2026-12-03 20:30",
   "caption": "caption.md",
   "slides": [
     {
@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Koyu çam zemin üzerinde iri serif harflerle: Herkes bana yaslanıyor. Ben kime yaslanıyorum? Editoryal kapak.",
-      "size_bytes": 586812,
-      "git_blob_sha": "d88d76fc24682ac0fb99f7aa0e16504975beed6f"
+      "size_bytes": 465988,
+      "git_blob_sha": "69e20c48b3231d6122da889b165959eb30a6c4c4",
+      "alt_text": "Derin gece mavisi editoryal kapak: Herkes bana yaslanıyor, ben kime yaslanıyorum başlığı ve taş kemer kilit taşı çizimi."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Güçlü görünmenin alışkanlığı: kriz anlarında aranan kişi olmanın akşam yalnızlığındaki karşılığını anlatan alıntı kartı.",
-      "size_bytes": 527349,
-      "git_blob_sha": "50bab8625c4d6e90c2d9d40d9a93420319a79feb"
+      "size_bytes": 293527,
+      "git_blob_sha": "1fd7cb949a904d9fe5e0bcf808fb64e3e223893e",
+      "alt_text": "Güçlü görünmenin alışkanlığı: kriz anlarında aranan kişi olmanın akşam yalnızlığındaki karşılığını anlatan alıntı kartı."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Bu rol üç adımda yerleşir: erken sorumluluk, yardım istemeyi yük sayma ve çevrenin yorulmadığını sanması.",
-      "size_bytes": 469263,
-      "git_blob_sha": "bf8e2a9cc618a6e62e6e80fbc516841fd5d8d97f"
+      "size_bytes": 263041,
+      "git_blob_sha": "549e60060e24b382b0f017745cf8ce057dee41d9",
+      "alt_text": "Bu rol üç adımda yerleşir: erken sorumluluk, yardım istemeyi yük sayma ve çevrenin yorulmadığını sanması."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Aynı kişinin iki yüzü: dışarıdan görünen soğukkanlı yönetici rolü ile içeride kalan yetişkin.",
-      "size_bytes": 478927,
-      "git_blob_sha": "e7e38e8d2f177f0624e384c682fd2a50dec0c99c"
+      "size_bytes": 260044,
+      "git_blob_sha": "b677ccb5abb8c9d713c1d1687c93c3d448674499",
+      "alt_text": "Aynı kişinin iki yüzü: dışarıdan görünen soğukkanlı yönetici rolü ile içeride kalan yetişkin."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Yükü paylaşmaya tek cümleyle başlamak: Şu an çözümü bilmiyorum, biraz birlikte düşünelim mi ödünç cümlesi.",
-      "size_bytes": 525283,
-      "git_blob_sha": "c59926df5f3768eebfd25d85d7efc475d6c73986"
+      "size_bytes": 291369,
+      "git_blob_sha": "127f289514b00161eaa99263cbd1a7618b519347",
+      "alt_text": "Yükü paylaşmaya tek cümleyle başlamak: Şu an çözümü bilmiyorum, biraz birlikte düşünelim mi ödünç cümlesi."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Sırtınızdaki ağırlığı tek başınıza taşıyamıyorsanız: bireysel psikolojik danışma ve ön görüşme formu bilgi notu.",
-      "size_bytes": 550954,
-      "git_blob_sha": "6e891e1c919528d79590d6cf3a9df4f721df0d7e"
+      "size_bytes": 285150,
+      "git_blob_sha": "b742072ca356e77039b21074ab0c6ff98be995a4",
+      "alt_text": "Sırtınızdaki ağırlığı tek başınıza taşıyamıyorsanız: bireysel psikolojik danışma ve ön görüşme formu bilgi notu."
     }
   ]
 }

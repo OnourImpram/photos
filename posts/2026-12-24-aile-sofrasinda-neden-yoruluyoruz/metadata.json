@@ -4,7 +4,7 @@
   "platform": "instagram",
   "format": "carousel",
   "public_repository": "OnourImpram/photos",
-  "scheduled_local": "2026-12-24 20:30 Europe/Istanbul",
+  "scheduled_local": "2026-12-22 20:30",
   "caption": "caption.md",
   "slides": [
     {
@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Krem kapak: Aile sofrasında neden yine çocuk gibi hissediyorum başlığı.",
-      "size_bytes": 517774,
-      "git_blob_sha": "284dc10e682c92883d3f68103e6ef0aeca8b9c8c"
+      "size_bytes": 865642,
+      "git_blob_sha": "b4395bb7f511222aaf59f0343b3c241c7a914474",
+      "alt_text": "Açık botanik fildişi editoryal kapak: Aile sofrasında neden yine çocuk gibi hissediyorum başlığı, keten peçete, tabak ve ince mum çizimi."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Yaş ilerlese de masa hafızası kalır: dışarıda yetkin yetişkinin aile sofrasında eski haline dönmesini anlatan kart.",
-      "size_bytes": 545961,
-      "git_blob_sha": "0378e6692d94318e015f64d4c9be3fc4e02cb25e"
+      "size_bytes": 751629,
+      "git_blob_sha": "67478f5c3e508bb7a3da6c7a3bf4a96d127558f1",
+      "alt_text": "Yaş ilerlese de masa hafızası kalır: dışarıda yetkin yetişkinin aile sofrasında eski haline dönmesini anlatan kart."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Eski rolün üç tanıdık biçimi: arabulucu, sessiz izleyici ve savunmaya geçen çocuk rolleri.",
-      "size_bytes": 467187,
-      "git_blob_sha": "fdc3b46fff40e25a49d042ac7efc64621cf3d729"
+      "size_bytes": 729790,
+      "git_blob_sha": "2cf88ac4b88c461a12df90d34a5fbd6292dbff85",
+      "alt_text": "Eski rolün üç tanıdık biçimi: arabulucu, sessiz izleyici ve savunmaya geçen çocuk rolleri."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Aynı sofrada iki olası duruş: eski refleks ile sakin sınırda kalan yetişkin duruşu.",
-      "size_bytes": 483280,
-      "git_blob_sha": "82afdef3f26608287f01c5b7f65856194efff9ca"
+      "size_bytes": 729407,
+      "git_blob_sha": "b06fc04ddfc5986b96702a16ab7ea58d3cd391b5",
+      "alt_text": "Aynı sofrada iki olası duruş: eski refleks ile sakin sınırda kalan yetişkin duruşu."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Tartışmayı büyütmeden alanı korumak: Bunu düşündüğünüzü biliyorum, bugünlük konuyu kapatalım ödünç cümlesi.",
-      "size_bytes": 526041,
-      "git_blob_sha": "c600dd8b8cd384acdfcda0fc0ef6f8c58e065f2b"
+      "size_bytes": 742057,
+      "git_blob_sha": "e658224ccc69abebffa218f70ee17a5a1cdaca0e",
+      "alt_text": "Tartışmayı büyütmeden alanı korumak: Bunu düşündüğünüzü biliyorum, bugünlük konuyu kapatalım ödünç cümlesi."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Sofraya yetişkin halinizle oturun: eski rolü tetikleyen cümleyi önceden tanımayı soran kapanış.",
-      "size_bytes": 522359,
-      "git_blob_sha": "13a48ea3ef34c536ab06f6ca51645e8233a3a94d"
+      "size_bytes": 744226,
+      "git_blob_sha": "7a74c97ce4e2b149ad40a963c281818b55258336",
+      "alt_text": "Sofraya yetişkin halinizle oturun: eski rolü tetikleyen cümleyi önceden tanımayı soran kapanış."
     }
   ]
 }

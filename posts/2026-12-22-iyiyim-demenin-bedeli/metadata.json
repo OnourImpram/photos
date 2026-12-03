@@ -4,7 +4,7 @@
   "platform": "instagram",
   "format": "carousel",
   "public_repository": "OnourImpram/photos",
-  "scheduled_local": "2026-12-22 20:30 Europe/Istanbul",
+  "scheduled_local": "2026-12-20 20:30",
   "caption": "caption.md",
   "slides": [
     {
@@ -12,54 +12,54 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Koyu çam kapak: İyiyim diyorum, peki neden bu kadar yoruluyorum başlığı.",
-      "size_bytes": 594352,
-      "git_blob_sha": "2b4ba9e9c2e511a60f40963c94ef7118290a3179"
+      "size_bytes": 426595,
+      "git_blob_sha": "a5963b3de2df04af4aa96ce3826d1f0f5a9e4813",
+      "alt_text": "Derin gece mavisi editoryal kapak: İyiyim diyorum, peki neden bu kadar yoruluyorum başlığı ve altın çizgiyle onarılmış koyu seramik kâse çizimi."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Her şey yolunda görünürken: akşam kapıyı kapatınca basit kararların ağırlaşmasını anlatan alıntı kartı.",
-      "size_bytes": 514542,
-      "git_blob_sha": "f3ca9be7b60f4edcf5650e0fd04cbfbb6173a270"
+      "size_bytes": 284759,
+      "git_blob_sha": "2b528068f23791cabd94a005d0d1b29affb50374",
+      "alt_text": "Her şey yolunda görünürken: akşam kapıyı kapatınca basit kararların ağırlaşmasını anlatan alıntı kartı."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Otomatik yanıtın arka bedeli: iyiyim kalkanının uzun vadede bedende bitkinlik bırakmasını anlatan kutu.",
-      "size_bytes": 505987,
-      "git_blob_sha": "f188fd4c1b122de9ab4e08acfaecee83de7e2a4b"
+      "size_bytes": 280163,
+      "git_blob_sha": "a8bb839b24836ec67e39496b88aab252bccebabb",
+      "alt_text": "Otomatik yanıtın arka bedeli: iyiyim kalkanının uzun vadede bedende bitkinlik bırakmasını anlatan kutu."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "İki farklı yorgunluk türü: uykuyla geçen fiziksel yorgunluk ve tatille geçmeyen içsel tükenme.",
-      "size_bytes": 482466,
-      "git_blob_sha": "b8e589a4cd2373fe80918214b78c01f281d516ae"
+      "size_bytes": 260921,
+      "git_blob_sha": "1381b1a9814446f185fb2bf4ae13e85e65d0221f",
+      "alt_text": "İki farklı yorgunluk türü: uykuyla geçen fiziksel yorgunluk ve tatille geçmeyen içsel tükenme."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Kendine karşı dürüst bir ara cümle: İşler yürüyor fakat bu aralar tek başıma taşımakta zorlanıyorum kartı.",
-      "size_bytes": 524128,
-      "git_blob_sha": "07e3a40c52f14188a272a6fc8ace64ab40220371"
+      "size_bytes": 289151,
+      "git_blob_sha": "cfaa178c9c68f0abfccb8c3384154c29a9e4913b",
+      "alt_text": "Kendine karşı dürüst bir ara cümle: İşler yürüyor fakat bu aralar tek başıma taşımakta zorlanıyorum kartı."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "alt_text": "Yorgunluğu yalnız omuzlamayın: bireysel psikolojik danışma süreci ve onourimpram.com bağlantısı.",
-      "size_bytes": 544317,
-      "git_blob_sha": "a9b91dfd289e05eb9362e6072dc357ae4b869b2e"
+      "size_bytes": 276206,
+      "git_blob_sha": "e8ca8e06f2bccde28d6cfd8a0dcb9e742d165d7d",
+      "alt_text": "Yorgunluğu yalnız omuzlamayın: bireysel psikolojik danışma süreci ve onourimpram.com bağlantısı."
     }
   ]
 }

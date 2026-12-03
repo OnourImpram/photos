@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-27-yapay-zeka-ve-insan-zihni",
+  "account": "@kecipsikologu",
+  "platform": "instagram",
+  "format": "carousel",
+  "public_repository": "OnourImpram/photos",
+  "scheduled_local": "2026-12-27 20:30 Europe/Istanbul",
+  "caption": "caption.md",
+  "slides": [
+    {
+      "order": 1,
+      "file": "slides/01.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Krem kapak: Yapay zekâ yanıtlıyor, peki neden sakinleşmiyoruz başlığı.",
+      "size_bytes": 510455,
+      "git_blob_sha": "9434d8db75a840a30e1640cd7af701eb453fd1cd"
+    },
+    {
+      "order": 2,
+      "file": "slides/02.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Gece yarısı gelen hızlı rahatlama: ertesi gün geri dönen kaygı karşısında ekranın yetmemesini anlatan alıntı kartı.",
+      "size_bytes": 524842,
+      "git_blob_sha": "88e9fe3e289107baab718c62d5381fe1a92af65b"
+    },
+    {
+      "order": 3,
+      "file": "slides/03.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Duyulmak ile yatıştırılmak farklıdır: gerçek insan ilişkisinde sınır ve belirsizliği anlatan vurgu kutusu.",
+      "size_bytes": 517738,
+      "git_blob_sha": "aad919f30910593e78a9fe0bf527189d18424632"
+    },
+    {
+      "order": 4,
+      "file": "slides/04.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "12 birincil raporu kapsayan literatür özeti: uyumlu yanıt ve kişiselleştirmenin bağ algısı doğurması ile gerçek insan bağlanması farkı.",
+      "size_bytes": 569549,
+      "git_blob_sha": "591c1b44a19d3bb7424a8807d39aa7caa6b11523"
+    },
+    {
+      "order": 5,
+      "file": "slides/05.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Ekranın karşısında kendi sınırımız: Hızlı bir cevap değil, gerçek bir insanla konuşmaya ihtiyacım var cümlesi.",
+      "size_bytes": 517070,
+      "git_blob_sha": "29f75a2d58df60e14f89330ba9256112b67125d3"
+    },
+    {
+      "order": 6,
+      "file": "slides/06.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Gerçek temasın yeri ayrıdır: Üretken Yapay Zekâ ve Ruh Sağlığı kitabı ve onourimpram.com bilgi notu.",
+      "size_bytes": 530633,
+      "git_blob_sha": "786e12604a397da5ce3f843934b69ada2db45054"
+    }
+  ]
+}

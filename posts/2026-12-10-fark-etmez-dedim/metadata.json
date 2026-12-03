@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-10-fark-etmez-dedim",
+  "account": "@kecipsikologu",
+  "platform": "instagram",
+  "format": "carousel",
+  "public_repository": "OnourImpram/photos",
+  "scheduled_local": "2026-12-10 20:30 Europe/Istanbul",
+  "caption": "caption.md",
+  "slides": [
+    {
+      "order": 1,
+      "file": "slides/01.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Konuşma balonlu kapak: solda Fark etmez sen seç, sağda Benim için önemliydi balonu.",
+      "size_bytes": 526269,
+      "git_blob_sha": "53afc99dab42d73b3b89943eb92a2280fafacda2"
+    },
+    {
+      "order": 2,
+      "file": "slides/02.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Küçük şeylerde geri çekilmek: kendi hayatında misafir gibi hissetmeyi anlatan alıntı kartı.",
+      "size_bytes": 532146,
+      "git_blob_sha": "f1dc9ae87cac1079aedbaa5b08023b7333e197d2"
+    },
+    {
+      "order": 3,
+      "file": "slides/03.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "İki kavramın ince farkı: gerçek esneklik ile kendini silme arasındaki farkı gösteren kartlar.",
+      "size_bytes": 496474,
+      "git_blob_sha": "e9bac033b507c75b15cae65c985463feb457a141"
+    },
+    {
+      "order": 4,
+      "file": "slides/04.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "İki tarafın aynı andaki resmi: geri çekilen tarafın yorgunluğu ile karşı tarafın şaşkınlığı.",
+      "size_bytes": 478918,
+      "git_blob_sha": "fccf483241ea8e057507e2e4d7a9f4f582fe0abe"
+    },
+    {
+      "order": 5,
+      "file": "slides/05.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Küçük tercihle alan açmak: Bugün benim içimden şunu yapmak geçiyor ödünç cümle kartı.",
+      "size_bytes": 525136,
+      "git_blob_sha": "326411be261620e6699dc83512d858e96168ae8e"
+    },
+    {
+      "order": 6,
+      "file": "slides/06.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Bugün ilk kez ne istediğinizi söyleyin: ertelenen son seçimi soran yansıtıcı kapanış.",
+      "size_bytes": 521898,
+      "git_blob_sha": "24cf8f9ddc96383ec0a5a2b940df5cb60eac6c33"
+    }
+  ]
+}

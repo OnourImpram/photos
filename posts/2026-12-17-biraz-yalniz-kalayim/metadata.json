@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-17-biraz-yalniz-kalayim",
+  "account": "@kecipsikologu",
+  "platform": "instagram",
+  "format": "carousel",
+  "public_repository": "OnourImpram/photos",
+  "scheduled_local": "2026-12-17 20:30 Europe/Istanbul",
+  "caption": "caption.md",
+  "slides": [
+    {
+      "order": 1,
+      "file": "slides/01.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Konuşma balonlu kapak: solda Bu akşam biraz yalnız kalayım, sağda Benden soğuyor musun balonu.",
+      "size_bytes": 528954,
+      "git_blob_sha": "4ff85a0e0f40e966e8b962ee0186a1649ab625e1"
+    },
+    {
+      "order": 2,
+      "file": "slides/02.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Alan istemek neden tehdit sanılır: sessizliğin eski kaygıyla yorumlanmasını anlatan kart.",
+      "size_bytes": 536355,
+      "git_blob_sha": "634c40e1ffe178a1d6c953d66465ea2882cb96eb"
+    },
+    {
+      "order": 3,
+      "file": "slides/03.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Yalnızlık ihtiyacı ilişkiyi besler: sağlıklı sınırın yakınlığı nasıl koruduğunu anlatan kutu.",
+      "size_bytes": 499085,
+      "git_blob_sha": "bb21347e4373c397e4d71eef22258707c6f6eec6"
+    },
+    {
+      "order": 4,
+      "file": "slides/04.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "İki tarafın haklı ihtiyacı: sessizlik arayan ile bağın yerinde durduğunu duymak isteyen kişi.",
+      "size_bytes": 480324,
+      "git_blob_sha": "3d1012a997fb85d68a52e951ab23829835dd9616"
+    },
+    {
+      "order": 5,
+      "file": "slides/05.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Kaygıyı yatıştıran çerçeve: Bir saat sonra çay içmeye geleceğim ödünç cümle kartı.",
+      "size_bytes": 539318,
+      "git_blob_sha": "a6101b672568c085ef965a126e8b116b9f33df22"
+    },
+    {
+      "order": 6,
+      "file": "slides/06.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Sınır çizgisi sizi de yoruyorsa: bireysel psikolojik danışma ve onourimpram.com bağlantısı.",
+      "size_bytes": 538850,
+      "git_blob_sha": "a6481c2a087530efba03c87b6cc5c39b94a439d6"
+    }
+  ]
+}

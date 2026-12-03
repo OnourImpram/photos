@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-05-herkes-bana-yaslaniyor",
+  "account": "@kecipsikologu",
+  "platform": "instagram",
+  "format": "carousel",
+  "public_repository": "OnourImpram/photos",
+  "scheduled_local": "2026-12-05 20:30 Europe/Istanbul",
+  "caption": "caption.md",
+  "slides": [
+    {
+      "order": 1,
+      "file": "slides/01.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Koyu çam zemin üzerinde iri serif harflerle: Herkes bana yaslanıyor. Ben kime yaslanıyorum? Editoryal kapak.",
+      "size_bytes": 586812,
+      "git_blob_sha": "d88d76fc24682ac0fb99f7aa0e16504975beed6f"
+    },
+    {
+      "order": 2,
+      "file": "slides/02.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Güçlü görünmenin alışkanlığı: kriz anlarında aranan kişi olmanın akşam yalnızlığındaki karşılığını anlatan alıntı kartı.",
+      "size_bytes": 527349,
+      "git_blob_sha": "50bab8625c4d6e90c2d9d40d9a93420319a79feb"
+    },
+    {
+      "order": 3,
+      "file": "slides/03.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Bu rol üç adımda yerleşir: erken sorumluluk, yardım istemeyi yük sayma ve çevrenin yorulmadığını sanması.",
+      "size_bytes": 469263,
+      "git_blob_sha": "bf8e2a9cc618a6e62e6e80fbc516841fd5d8d97f"
+    },
+    {
+      "order": 4,
+      "file": "slides/04.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Aynı kişinin iki yüzü: dışarıdan görünen soğukkanlı yönetici rolü ile içeride kalan yetişkin.",
+      "size_bytes": 478927,
+      "git_blob_sha": "e7e38e8d2f177f0624e384c682fd2a50dec0c99c"
+    },
+    {
+      "order": 5,
+      "file": "slides/05.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Yükü paylaşmaya tek cümleyle başlamak: Şu an çözümü bilmiyorum, biraz birlikte düşünelim mi ödünç cümlesi.",
+      "size_bytes": 525283,
+      "git_blob_sha": "c59926df5f3768eebfd25d85d7efc475d6c73986"
+    },
+    {
+      "order": 6,
+      "file": "slides/06.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Sırtınızdaki ağırlığı tek başınıza taşıyamıyorsanız: bireysel psikolojik danışma ve ön görüşme formu bilgi notu.",
+      "size_bytes": 550954,
+      "git_blob_sha": "6e891e1c919528d79590d6cf3a9df4f721df0d7e"
+    }
+  ]
+}

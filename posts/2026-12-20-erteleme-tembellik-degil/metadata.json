@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-20-erteleme-tembellik-degil",
+  "account": "@kecipsikologu",
+  "platform": "instagram",
+  "format": "carousel",
+  "public_repository": "OnourImpram/photos",
+  "scheduled_local": "2026-12-20 20:30 Europe/Istanbul",
+  "caption": "caption.md",
+  "slides": [
+    {
+      "order": 1,
+      "file": "slides/01.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Karşılaştırma kapağı: Erteleme tembellik mi duygu yükü mü, kendini suçlama ve öz-anlayış sütunları.",
+      "size_bytes": 503800,
+      "git_blob_sha": "83eb848948ec24c3bfb649d4934454777260b8b9"
+    },
+    {
+      "order": 2,
+      "file": "slides/02.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Zaman sorunu yerine duygu yükü: takvim boşken bile açılmayan dosyanın kaygıyı tetiklemesini anlatan kart.",
+      "size_bytes": 539063,
+      "git_blob_sha": "4ca1ea14ea577669809775ec97344923f4ab03aa"
+    },
+    {
+      "order": 3,
+      "file": "slides/03.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Sert özeleştiri döngüyü besler: kendini hırpalamanın kaçınma dürtüsünü canlı tutmasını anlatan kutu.",
+      "size_bytes": 513665,
+      "git_blob_sha": "e39fa55dc9298e76d13c3a7bb4f04d13f28cf4e5"
+    },
+    {
+      "order": 4,
+      "file": "slides/04.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "119 üniversite öğrencisini izleyen çalışma özeti: çok erteleyenlerde kendini affetmenin ikinci sınavda daha az erteleme ile birlikte görülmesi.",
+      "size_bytes": 565146,
+      "git_blob_sha": "d50c67c230f026ff46c77c4ae7f99154162653f7"
+    },
+    {
+      "order": 5,
+      "file": "slides/05.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Hareketi başlatan küçük adım: Kendimi hırpalamayı bırakıyorum, ilk beş dakikadan başlıyorum cümlesi.",
+      "size_bytes": 520749,
+      "git_blob_sha": "9b0796c3431093a095fd362bc517e1c41fb5c568"
+    },
+    {
+      "order": 6,
+      "file": "slides/06.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Bugün kaçındığınız duygu ne: açılmayan işteki rahatsız edici duyguyu soran kapanış.",
+      "size_bytes": 518420,
+      "git_blob_sha": "e3fdb485f34f211306522839a2d7535bbb6f656c"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-15-dinlenirken-sucluluk",
+  "account": "@kecipsikologu",
+  "platform": "instagram",
+  "format": "carousel",
+  "public_repository": "OnourImpram/photos",
+  "scheduled_local": "2026-12-15 20:30 Europe/Istanbul",
+  "caption": "caption.md",
+  "slides": [
+    {
+      "order": 1,
+      "file": "slides/01.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Krem editoryal kapak: Boş durduğumda neden huzursuz oluyorum başlığı.",
+      "size_bytes": 500776,
+      "git_blob_sha": "4c251d44c69987450f385ea6f064e9d301753481"
+    },
+    {
+      "order": 2,
+      "file": "slides/02.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Durunca açılan gizli gerginlik: hafta sonu işler bittiğinde gelen tedirginliği anlatan kart.",
+      "size_bytes": 544883,
+      "git_blob_sha": "1b7a5c06824675786081d475c94f9af87c7bb7a2"
+    },
+    {
+      "order": 3,
+      "file": "slides/03.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Meşguliyet kalkan olduğunda: hareket durunca yüzeye çıkan yorgunluğu anlatan alıntı kartı.",
+      "size_bytes": 525956,
+      "git_blob_sha": "2faa5a06089602b74ba062b50e981b95273f00fa"
+    },
+    {
+      "order": 4,
+      "file": "slides/04.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "İki kartlı okuma: günü boşa harcadım düşüncesi ve yorgunluğu bugün bırakıyorum bakışı.",
+      "size_bytes": 489705,
+      "git_blob_sha": "fcfe49e0c1e6046da91a3a5322f249feec76565d"
+    },
+    {
+      "order": 5,
+      "file": "slides/05.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Suçluluksuz durmayı denemek: Şu an hiçbir şey üretmiyor olmam değersiz olduğum anlamına gelmiyor cümlesi.",
+      "size_bytes": 538769,
+      "git_blob_sha": "060b64378007983cf4e66aa16064e96cd7f301a1"
+    },
+    {
+      "order": 6,
+      "file": "slides/06.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Dinlenmek de günün parçasıdır: amaçsız kalındığında beliren iç sesi soran kapanış.",
+      "size_bytes": 526862,
+      "git_blob_sha": "518cfb937102071db4be9706d503cadccde7b472"
+    }
+  ]
+}

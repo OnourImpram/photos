@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-29-karar-verememenin-yuku",
+  "account": "@kecipsikologu",
+  "platform": "instagram",
+  "format": "carousel",
+  "public_repository": "OnourImpram/photos",
+  "scheduled_local": "2026-12-29 20:30 Europe/Istanbul",
+  "caption": "caption.md",
+  "slides": [
+    {
+      "order": 1,
+      "file": "slides/01.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Konuşma balonlu kapak: Karar vermeyi neden erteliyoruz, solda Ya yanlış seçersem, sağda Bekle az daha araştır.",
+      "size_bytes": 527030,
+      "git_blob_sha": "ad0fa4e7eafa9e23aaf9bf89821a966a91b18783"
+    },
+    {
+      "order": 2,
+      "file": "slides/02.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Beklemek de bir seçimdir: sıfır risk ararken seçmemenin sonuca dönüşmesini anlatan kart.",
+      "size_bytes": 527246,
+      "git_blob_sha": "d11c0ad595ccb98b65f72b588420fa4b2420e6e6"
+    },
+    {
+      "order": 3,
+      "file": "slides/03.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Kesin güvence neden çıkmaz: belirsizliğe tahammülün seçimi askıda tutmasını anlatan kutu.",
+      "size_bytes": 509444,
+      "git_blob_sha": "c53090576c7c9139d013ceb52c450eb2a3dee174"
+    },
+    {
+      "order": 4,
+      "file": "slides/04.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "İki zihinsel alışkanlık: risk sıfırlama beklentisi ile eldeki bilgilerle yetişkin seçimi.",
+      "size_bytes": 484616,
+      "git_blob_sha": "80adf695ce2a48d42da4eef842ffcefdc48204ad"
+    },
+    {
+      "order": 5,
+      "file": "slides/05.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Askıdaki düğümü toprağa indirmek: Yüzde yüz emin olmam gerekmiyor ödünç cümle kartı.",
+      "size_bytes": 521845,
+      "git_blob_sha": "58e8cff008324b9aca84eca8cc5b8e90353cbadc"
+    },
+    {
+      "order": 6,
+      "file": "slides/06.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Bekleyen karar bugün hafifleyebilir: belirsizliği kabul etme cesaretini soran kapanış.",
+      "size_bytes": 527937,
+      "git_blob_sha": "e34547016843670b735b96038d5fc4bbf92b4212"
+    }
+  ]
+}

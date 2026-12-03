@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-31-yeni-yil-listesi-yerine",
+  "account": "@kecipsikologu",
+  "platform": "instagram",
+  "format": "carousel",
+  "public_repository": "OnourImpram/photos",
+  "scheduled_local": "2026-12-31 20:30 Europe/Istanbul",
+  "caption": "caption.md",
+  "slides": [
+    {
+      "order": 1,
+      "file": "slides/01.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Koyu çam kapak: Yeni yıl listesi yapmadan önce tek bir soru başlığı.",
+      "size_bytes": 561975,
+      "git_blob_sha": "1eb4a0e873a2a6558b3c463a82bf5dcdef0dfefa"
+    },
+    {
+      "order": 2,
+      "file": "slides/02.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Uzun hedef listeleri neden şubatta söner: eski yük yerindeyken eklenen hedeflerin baskısını anlatan kart.",
+      "size_bytes": 548227,
+      "git_blob_sha": "31a672d91ec07ee78b43d2f4df4ae85d30556e0f"
+    },
+    {
+      "order": 3,
+      "file": "slides/03.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Ekleme değil çıkarma sorusu: neyi başarmalıyım yerine neyi bırakıyorum sorusunu öne çıkaran kutu.",
+      "size_bytes": 510239,
+      "git_blob_sha": "5c97d4136a5f30d91922e5792e03021c01785e80"
+    },
+    {
+      "order": 4,
+      "file": "slides/04.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Yıl sonunun iki farklı defteri: baskı defteri ile nelerin tükettiğini ayırt eden öğrenme defteri.",
+      "size_bytes": 484331,
+      "git_blob_sha": "c6063acf6da8103a2a9b2b244efb51bdbb16aa83"
+    },
+    {
+      "order": 5,
+      "file": "slides/05.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Yeni yıla taşınacak cümle: Her yere yetişmek yerine gerçekten önemli olana alan açacağım notu.",
+      "size_bytes": 506176,
+      "git_blob_sha": "d242a2c9e38492dcb4680e9b626185ca4f7dd689"
+    },
+    {
+      "order": 6,
+      "file": "slides/06.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Yeni yıla daha sakin girmek için: bireysel psikolojik danışma süreci ve onourimpram.com bilgi notu.",
+      "size_bytes": 532822,
+      "git_blob_sha": "4389abc3394e4629eca0b518d2ec71edccc52e41"
+    }
+  ]
+}

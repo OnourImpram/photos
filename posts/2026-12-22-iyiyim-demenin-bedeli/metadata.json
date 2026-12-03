@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-22-iyiyim-demenin-bedeli",
+  "account": "@kecipsikologu",
+  "platform": "instagram",
+  "format": "carousel",
+  "public_repository": "OnourImpram/photos",
+  "scheduled_local": "2026-12-22 20:30 Europe/Istanbul",
+  "caption": "caption.md",
+  "slides": [
+    {
+      "order": 1,
+      "file": "slides/01.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Koyu çam kapak: İyiyim diyorum, peki neden bu kadar yoruluyorum başlığı.",
+      "size_bytes": 594352,
+      "git_blob_sha": "2b4ba9e9c2e511a60f40963c94ef7118290a3179"
+    },
+    {
+      "order": 2,
+      "file": "slides/02.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Her şey yolunda görünürken: akşam kapıyı kapatınca basit kararların ağırlaşmasını anlatan alıntı kartı.",
+      "size_bytes": 514542,
+      "git_blob_sha": "f3ca9be7b60f4edcf5650e0fd04cbfbb6173a270"
+    },
+    {
+      "order": 3,
+      "file": "slides/03.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Otomatik yanıtın arka bedeli: iyiyim kalkanının uzun vadede bedende bitkinlik bırakmasını anlatan kutu.",
+      "size_bytes": 505987,
+      "git_blob_sha": "f188fd4c1b122de9ab4e08acfaecee83de7e2a4b"
+    },
+    {
+      "order": 4,
+      "file": "slides/04.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "İki farklı yorgunluk türü: uykuyla geçen fiziksel yorgunluk ve tatille geçmeyen içsel tükenme.",
+      "size_bytes": 482466,
+      "git_blob_sha": "b8e589a4cd2373fe80918214b78c01f281d516ae"
+    },
+    {
+      "order": 5,
+      "file": "slides/05.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Kendine karşı dürüst bir ara cümle: İşler yürüyor fakat bu aralar tek başıma taşımakta zorlanıyorum kartı.",
+      "size_bytes": 524128,
+      "git_blob_sha": "07e3a40c52f14188a272a6fc8ace64ab40220371"
+    },
+    {
+      "order": 6,
+      "file": "slides/06.png",
+      "width": 1080,
+      "height": 1350,
+      "alt_text": "Yorgunluğu yalnız omuzlamayın: bireysel psikolojik danışma süreci ve onourimpram.com bağlantısı.",
+      "size_bytes": 544317,
+      "git_blob_sha": "a9b91dfd289e05eb9362e6072dc357ae4b869b2e"
+    }
+  ]
+}

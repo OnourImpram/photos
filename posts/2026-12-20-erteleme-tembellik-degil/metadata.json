@@ -39,8 +39,8 @@
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 644577,
-      "git_blob_sha": "4d3c0918ec1371b00fe47a1527a679ee72c26315",
+      "size_bytes": 648247,
+      "git_blob_sha": "251714db92530e234705cd7f31414591d5bc8032",
       "alt_text": "İki sınav arasında ne değişti diyagramında Wohl, Pychyl ve Bennett çalışmasının aracı süreci ve sınırı çiziliyor."
     },
     {
@@ -57,9 +57,9 @@
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 527451,
-      "git_blob_sha": "611deef76b7f8bcff63ac9e61ca4dba48553231e",
-      "alt_text": "Kusursuz bekleyişi bırakmak kapanışında ilk küçük adım vurgusu ve onourimpram.com inceleme daveti bulunuyor."
+      "size_bytes": 522242,
+      "git_blob_sha": "056458a1cdb9a439a9c4ff1a63773548d16c2427",
+      "alt_text": "Kusursuz bekleyişi bırakmak kapanışında ilk küçük adım vurgusu ve onourimpram.com okuma daveti bulunuyor."
     }
   ]
 }

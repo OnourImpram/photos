@@ -4,6 +4,6 @@ Yıl sonu akşamları aile evinin kapısından girdiğimizde yalnız bugünkü y
 
 Aileyle sağlıklı bir mesafe kurmak onları hayatımızdan çıkarmak anlamına gelmez. Bizi tam hayal ettiğimiz gibi anlamayacaklarının ince yasını kabul ettiğimizde, ikna yarışı kendiliğinden biter. O gün hem kendi sınırımızda durmayı hem de sofradaki yerimizi korumayı başarırız.
 
-Aile ilişkileri ve bireysel psikolojik danışma üzerine yazıları onourimpram.com'dan okuyabilirsiniz.
+Yıl sonu buluşması öncesinde bu notu saklayıp yeniden okuyabilirsiniz.
 
 #psikoloji #ailesınırları #sınırlar #iletişim #aileilişkileri

@@ -4,7 +4,7 @@ Bu sürekli erişilebilirlik zamanla zihnin alışkanlığını değiştirir. İ
 
 Wendsche ve Lohmann-Haislah (2017) 86 yayını, 91 örneklemi ve 38.124 katılımcıyı birleştirdi. İş dışında zihinsel mesafe koyabilen çalışanlarda tükenme daha düşük, uyku daha iyi çıktı. Ne var ki iş saatleri dışında işle ilgilenmeyi sürdürenlerde bu zihinsel kopuş daha düşük kaldı. Bulguların çoğunluğu tek zamanlı kesitsel öz-bildirime dayanıyordu. Uykudaki etki de çalışmadan çalışmaya ciddi oynaklık gösterdi (I² = %94,55, %95 öngörü aralığı [-0,09, 0,61]).
 
-Ev ile iş arasındaki eski sınır dışarıdan kendiliğinden kurulmaz. O eşiği akşamın bir saatinde kendi elimizle çizmemiz gerekir. Bireysel psikolojik danışma için ön görüşme formunu onourimpram.com'dan doldurabilirsiniz.
+Ev ile iş arasındaki eski sınır dışarıdan kendiliğinden kurulmaz. O eşiği akşamın bir saatinde kendi elimizle çizmemiz gerekir. Zihinsel yorgunluk ve psikolojik danışma üzerine diğer psikoeğitim notlarını onourimpram.com'dan okuyabilirsiniz.
 
 Kaynak:
 Frontiers in Psychology (2017): https://doi.org/10.3389/fpsyg.2016.02072

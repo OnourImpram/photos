@@ -4,6 +4,6 @@ Başkalarının yükünü sırtlamak bazen şefkatten gelir, bazen de kendi kır
 
 Gerçek yakınlık, bir tarafın hep taşıdığı ötekinin hep taşındığı yerde kurulmaz. Bir akşam hiçbir çözüm istemeden, yalnızca "bugün biraz yoruldum" diyebildiğimizde bağ nefes alır.
 
-Bireysel psikolojik danışma için ön görüşme formunu onourimpram.com'dan doldurabilirsiniz.
+Bireysel psikolojik danışma çerçevesini onourimpram.com'dan inceleyebilirsiniz.
 
 #psikoloji #psikolojikdanışma #bireyseldanışma #ilişkiler #ruhsağlığı

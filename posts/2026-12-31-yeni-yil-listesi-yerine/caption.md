@@ -2,8 +2,8 @@ Aralık ayının son gecesinde insanın eline çoğu kez boş bir defter ve kesk
 
 Oysa yakından bakıldığında o uzun listelerin altında çoğu kez yeni bir heyecan yerine bugünkü hâlimizden duyduğumuz sessiz bir bıkkınlık yatar. Kendimizden kaçarak kurduğumuz her hedef, birkaç hafta sonra aynı omuzlara yeni bir suçluluk bindirir. Bırakmak istediğimiz o alışkanlık yıl boyunca bir boşluğu ya da korkuyu taşıdı. Neyi koruduğunu anlamadan onu hayatımızdan kovmaya çalışmak, düğümü daha da sıkılaştırır.
 
-Fakat yeni yıla başka türlü de girilebilir. Geride kalan on iki ayın gerçek kayıplarına, sızılarına ve seni ayakta tutan küçük direncine dürüstçe tanıklık etmek yeter. Kendinden kurtulmaya çalışmadan, yükünü biraz hafifletmeye niyet edebilirsin.
+Fakat yeni yıla başka türlü de girilebilir. Uzun bir hedef listesi yazmadan önce boş bir sayfaya şu üç soruyu cevaplamak yeter. Birincisi: bu yıl beni en çok hangi yük yordu? İkincisi: bırakmak istediğim alışkanlık bana yıl boyu neyi taşıttı? Üçüncüsü: bütün bunlara rağmen beni ayakta tutan ne oldu?
 
-Bireysel psikolojik danışma süreci için ön görüşme formunu onourimpram.com'dan doldurabilirsiniz.
+Bu üç soruyu yeni yıl gecesi boş bir sayfaya not edip saklayabilirsiniz.
 
 #yeniyıl #psikoloji #özfarkındalık #bireyseldanışma #psikolojikdanışma

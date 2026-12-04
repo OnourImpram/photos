@@ -21,45 +21,45 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 282848,
-      "git_blob_sha": "42df03f07c4e8045acb5bd6a3046ac259a5b31b4",
-      "alt_text": "Kapının eşiğinde duraksarken sayfasında ilk görüşme öncesindeki ikili korku ve acıların yarışmadığı vurgulanıyor."
+      "size_bytes": 277904,
+      "git_blob_sha": "e74c18086f72fea8ef3cd9445c5c485dae05d2a3",
+      "alt_text": "Başvuru eşiğinde duraksarken sayfasında başvuru öncesindeki ikili korku ve acıların yarışmadığı vurgulanıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 243675,
-      "git_blob_sha": "02308a7f11c510ef1d732d64d7043aa2cefa04c8",
-      "alt_text": "İlk seansta neye kulak veririm başlığı altında kendi hızıyla anlatma, bütün hayat hikâyesi ve ortak çalışma çerçevesi üç katmanda sıralanıyor."
+      "size_bytes": 243958,
+      "git_blob_sha": "29fc7b5762fd7ccfb716eae75eb5843de9ca327d",
+      "alt_text": "Süreç hangi sırayla ilerler başlığı altında yazılı ön görüşme formu, uygunluk ve koşul paylaşımı ile ilk oturum üç katmanda sıralanıyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 182362,
-      "git_blob_sha": "ce2c4777c3ee634f3d22ff840a4504d9547a2c58",
-      "alt_text": "Birlikte kurduğumuz zemin başlıklı iki sütunlu defterde danışanın taşıdığı ile terapi odasının çerçevesi yan yana veriliyor."
+      "size_bytes": 183130,
+      "git_blob_sha": "b6f06513e6340d0892050124c6cbb62c43b7b072",
+      "alt_text": "İki adımın ayrı görevi başlıklı iki sütunlu defterde ön görüşme formu ile ilk oturumun farkı yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 224940,
-      "git_blob_sha": "bdec33a623ede9a84cf53db7abe1ec8bfca89ebc",
-      "alt_text": "Başlamak için tek cümle yeter sayfasında nereden başlayacağımı ben de bilmiyorum başlangıç cümlesi yer alıyor."
+      "size_bytes": 218559,
+      "git_blob_sha": "0aad4952df8cccbd951ccfa73c1bdb7b58754aaa",
+      "alt_text": "İlk oturumda tek cümle yeter sayfasında nereden başlayacağımı ben de bilmiyorum başlangıç cümlesi yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 230964,
-      "git_blob_sha": "4d256db0a46ffc1a9747ce7dfefabb983a67adbc",
-      "alt_text": "İlk adımı kendi hızında atmak kapanışında yüz yüze ve çevrim içi bireysel psikolojik danışma ile onourimpram.com ön görüşme daveti bulunuyor."
+      "size_bytes": 232156,
+      "git_blob_sha": "963d6138736bd6dd4f90248b36631b6fba963035",
+      "alt_text": "İlk adımı kendi hızında atmak kapanışında yüz yüze ve çevrim içi bireysel psikolojik danışma çerçevesi ile onourimpram.com inceleme daveti bulunuyor."
     }
   ]
 }

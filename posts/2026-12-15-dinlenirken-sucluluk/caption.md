@@ -4,6 +4,6 @@ Fakat koşturmanın bütün sebebi dışarıdaki tempo değildir. Bazen insan ke
 
 Dinlenmeyi erteledikçe bedenimiz kadar kalbimiz de katılaşır. Bir cumartesi akşamı hiçbir listeyi tamamlamadan, yalnızca bir fincan çayla sessizliğe biraz yer vermek cesaret işidir. O yirmi dakikanın sonunda dünya dağılmaz. Biz ilk kez kendimizi duymaya başlarız.
 
-Bireysel psikolojik danışma hakkında bilgi almak ve ön görüşme formunu doldurmak için onourimpram.com'u ziyaret edebilirsiniz.
+Bu hafta sonu hiçbir listeyi tamamlamadan yirmi dakika durmayı deneyebilirsiniz.
 
 #psikoloji #dinlenme #suçluluk #yavaşlamak #psikolojikdanışma

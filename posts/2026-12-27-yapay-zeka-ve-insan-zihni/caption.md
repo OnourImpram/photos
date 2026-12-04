@@ -4,6 +4,6 @@ Yapay zekâ sistemleri insanı şaşırtacak kadar akıcı ve kibar yanıtlar ü
 
 Yakın zamanda yayımladığımız bir derleme çalışması da benzer bir çerçeve sunuyor. İncelediğimiz yayınlarda insanlar sohbet sistemleriyle kurdukları etkileşimde bir yakınlık ve anlam hissi tarif edebiliyordu. Fakat bu alan henüz çok yeni, incelenen çalışmalar da çoğunlukla tek seferlik kesitsel örneklemlere dayanıyor. Dolayısıyla yapay zekâ kullanımının gerçek bir insan bağlanmasına ya da klinik bir davranışsal bağımlılığa dönüştüğü henüz kanıtlanmış değil.
 
-Üretken Yapay Zekâ ve Ruh Sağlığı kitabımda da altını çizdiğim gibi, araçlar yenilense de klinik sorumluluk insanda kalır. Araştırma notlarıma ve kitap sayfasına profildeki onourimpram.com bağlantısından ulaşabilirsiniz.
+Üretken Yapay Zekâ ve Ruh Sağlığı kitabımda da altını çizdiğim gibi, araçlar yenilense de klinik sorumluluk insanda kalır. Araştırma notlarıma ve kitap sayfama profilimdeki onourimpram.com bağlantısından ulaşabilirsiniz.
 
 #yapayzeka #ruhsağlığı #klinikpsikoloji #psikolojikdanışma #psikoeğitim

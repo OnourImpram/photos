@@ -4,6 +4,6 @@ Dikkat çekici olan, bu cümleyi yalnız karşımızdakini geçiştirmek için k
 
 Elbette uyku bozukluğunun, çene ağrısının ya da kas gerginliğinin tek bir açıklaması yoktur ve tıbbi nedenler her zaman ayrıca değerlendirilir. Yine de uzun süren stres ve duygusal yük, pek çok insanda günlük tahammül eşiğini ve bedenini etkileyebilir. Kendi hâlimize dürüstçe bakmak için dibe vurmayı beklemek gerekmez. Acılar yarışmaz ve yaşadığımız yorgunluk ciddiye alınmayı hak eder.
 
-Bireysel psikolojik danışma çerçevesini profildeki onourimpram.com bağlantısından inceleyebilirsiniz.
+Eğer siz de uzun süredir benzer bir yorgunluk taşıyor ve yardım almaya ihtiyaç duyduğunuzu düşünüyorsanız, profilimdeki onourimpram.com bağlantısını inceleyebilir ve bireysel psikolojik danışma için randevu talep edebilirsiniz.
 
 #psikoloji #duygusalyorgunluk #bireyseldanışma #psikolojikdanışma #ruhsağlığı

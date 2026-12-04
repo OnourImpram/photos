@@ -4,6 +4,6 @@ Bir süre sonra bildirim gelmesine bile gerek kalmıyor. İnsan kendi kendine ya
 
 İşten zihinsel olarak uzaklaşabilmeyi inceleyen kapsamlı bir araştırma derlemesi de benzer bir tablo çiziyor. Mesai bitince zihnen işten kopabilen çalışanlarda tükenmişlik daha düşük, uyku kalitesi daha iyi çıkıyor. İş saatleri dışında işle ilgilenmeyi sürdürenlerde ise bu zihinsel mesafe belirgin biçimde azalıyor. Elbette bu bulguların büyük bölümü tek seferlik öz-bildirimlere dayanıyor ve uyku tarafında gruptan gruba ciddi farklar görülüyor.
 
-İş ile ev arasındaki sınır artık kendiliğinden çizilmiyor. Akşamın bir saatinde masadan gerçekten kalkmayı bilerek seçmemiz gerekiyor. Zihinsel yorgunluk üzerine diğer psikoeğitim notlarını profildeki onourimpram.com bağlantısından okuyabilirsiniz.
+İş ile ev arasındaki sınır artık kendiliğinden çizilmiyor. Akşamın bir saatinde masadan kalkıp yarının ilk adımını bir kâğıda not etmek, bu döngüyü kırmanın somut ilk adımıdır. Zihinsel yorgunluk üzerine diğer psikoeğitim notlarımı profilimdeki onourimpram.com bağlantısından okuyabilirsiniz.
 
 #psikoloji #tükenmişlik #zihinselyorgunluk #işyaşamdengesi #psikolojikdanışma

@@ -4,6 +4,6 @@ Elbette sevdiğimiz biri için bazen gönülden geri adım atmak doğaldır. Kim
 
 Bu soru gelmediğinde kırgınlık tek bir büyük olaydan doğmaz. Onlarca küçük akşamın birikiminden büyür. Üstelik tercihini uzun süre geri plana atan insan, zamanla kendi isteğini fark etmekte ya da dile getirmekte bile zorlanabilir.
 
-Yakınlık, bir tarafın sürekli geri çekilmesiyle korunmaz. İki insanın küçük konularda bile açık konuşabildiği yerde sağlıklı kalır. Bu notu saklayıp bir sonraki akşam planında yeniden okuyabilirsiniz.
+Yakınlık, bir tarafın sürekli geri çekilmesiyle korunmaz. Küçük bir akşam planında bile kendi fikrimizi açıkça söyleyebilmek, bu alışkanlığı değiştirmenin ilk adımıdır. Bu notu saklayıp bir sonraki akşam planında yeniden okuyabilirsiniz.
 
 #psikoloji #ilişkiler #sınırlar #iletişim #psikolojikdanışma

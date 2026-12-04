@@ -4,6 +4,6 @@ Oysa pek çok ertelemenin arkasında işin zorluğundan çok uyandırdığı duy
 
 Üniversite öğrencilerini iki sınav arasında izleyen bir araştırma da bunu doğruluyor. İlk sınav öncesi yoğun erteleyen öğrenciler arasında kendini affedebilenler, sonraki sınavda daha az erteleme bildiriyordu. Bu fark, kendini affetmenin olumsuz duyguları hafifletmesiyle bağlantılıydı. İlk sınavda zaten az erteleyenlerde ise benzer bir değişim ortaya çıkmadı.
 
-Elbette her ertelemenin tek nedeni başarısızlık korkusu değildir. Dikkat ve yürütücü işlev güçlükleri, depresif yorgunluk, görev belirsizliği ya da aşırı iş yükü de masadan uzaklaştırabilir. Yine de suçluluğun büyüttüğü ertelemede sertlik yerine dürüst bir yumuşaklık masaya yeniden oturmayı mümkün kılar. Psikoeğitim kitapçıkları ve araştırma notları için profildeki onourimpram.com bağlantısını inceleyebilirsiniz.
+Elbette her ertelemenin tek nedeni başarısızlık korkusu değildir. Dikkat ve yürütücü işlev güçlükleri, depresif yorgunluk, görev belirsizliği ya da aşırı iş yükü de masadan uzaklaştırabilir. Yine de suçluluğun büyüttüğü ertelemede sertlik yerine dürüst bir yumuşaklık masaya yeniden oturmayı mümkün kılar. Psikoeğitim kitapçıkları ve araştırma notlarım için profilimdeki onourimpram.com bağlantısını inceleyebilirsiniz.
 
 #psikoloji #erteleme #kendiniaffetme #duygudüzenleme #psikolojikdanışma

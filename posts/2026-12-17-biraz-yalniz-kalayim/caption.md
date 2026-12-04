@@ -4,6 +4,6 @@ Aynı evin içinde birbirini seven iki insan, bazen yalnız farklı korkuları y
 
 İyi ilişkilerde kimse ötekinin bütün gününe kesintisiz eşlik etmek zorunda değildir. Aradaki güveni diri tutan şey, hiç yalnız kalmamak yerine ne zaman geri döneceğini açıkça söyleyebilmektir. Bir saat sonra çaya döneceğini bilmek, kapalı kapının önündeki belirsizliği dağıtır.
 
-Bu yazıyı aynı evi paylaştığınız bir yakınınızla paylaşabilirsiniz.
+Bu paylaşım karşılıklı saygı ve güvenin sürdüğü ilişkiler için geçerlidir. Kontrol, tehdit ya da şiddetin bulunduğu bir ilişkide mesele iletişim zamanlaması değildir. Bu yazıyı aynı evi paylaştığınız bir yakınınızla paylaşabilirsiniz.
 
 #psikoloji #ilişkiler #bağlanma #sınırlar #psikolojikdanışma

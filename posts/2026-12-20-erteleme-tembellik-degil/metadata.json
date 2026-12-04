@@ -39,9 +39,9 @@
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 648247,
-      "git_blob_sha": "251714db92530e234705cd7f31414591d5bc8032",
-      "alt_text": "İki sınav arasında ne değişti diyagramında Wohl, Pychyl ve Bennett çalışmasının aracı süreci ve sınırı çiziliyor."
+      "size_bytes": 651911,
+      "git_blob_sha": "574e26b2e89b125427dcc614093d68d55bb145e1",
+      "alt_text": "İki sınav arasında ne değişti ilişki diyagramında Wohl, Pychyl ve Bennett çalışmasının aracı ilişkisi, gözlemsel izlem niteliği ve alt grup sınırı çiziliyor."
     },
     {
       "order": 5,
@@ -57,8 +57,8 @@
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 522242,
-      "git_blob_sha": "056458a1cdb9a439a9c4ff1a63773548d16c2427",
+      "size_bytes": 529392,
+      "git_blob_sha": "3db487795fefd080c9240cea0c7e0e70b46d5b9e",
       "alt_text": "Kusursuz bekleyişi bırakmak kapanışında ilk küçük adım vurgusu ve onourimpram.com okuma daveti bulunuyor."
     }
   ]

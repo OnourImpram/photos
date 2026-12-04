@@ -21,35 +21,35 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 553680,
-      "git_blob_sha": "133047209d4a0072e43472e97be53922d33a5e02",
-      "alt_text": "Nezaketin altına saklanan fatura başlıklı sayfada fark etmez demenin gizli bir borç defteri açması ve ilişki içinde mesafe oluşturması üç katmanda işleniyor."
+      "size_bytes": 594972,
+      "git_blob_sha": "4ab25e57f5eb501c58e17def8df9df52054b20d5",
+      "alt_text": "Fark etmez dedikçe birikenler sayfasında küçük tercihleri sürekli ertelemenin ilişkide soğukluğa dönüşmesi üç katmanda işleniyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 616709,
-      "git_blob_sha": "4f126090df727a173455fc2ae8f39987e058a112",
-      "alt_text": "Söylemeden anlaşılma beklentisi sayfasında sevginin zihin okumadığı ve isteğini saklayan insanın kendi tercihini zamanla duyamadığı anlatılıyor."
+      "size_bytes": 638362,
+      "git_blob_sha": "9778cdc7b9779ecfa8a61aa719261ce8973e500f",
+      "alt_text": "Söylemeden anlaşılma beklentisi sayfasında isteğini geri plana atan insanın zamanla kendi tercihini fark etmekte zorlanması anlatılıyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 524305,
-      "git_blob_sha": "7a360b1bdcee08b7ea4fd844841945d7b41c3b33",
-      "alt_text": "Aynı cümlenin ardındaki boşluk başlıklı iki sütunlu defterde içerideki beklenti ile dışarıdaki sessizlik yan yana veriliyor."
+      "size_bytes": 517235,
+      "git_blob_sha": "6c6c76e2f5ac427051b611163118ba15e71c55fa",
+      "alt_text": "Aynı cümlenin iki tarafı başlıklı iki sütunlu kartta söyleyemeyen taraf ile karşıdaki tarafın bakışı yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 546568,
-      "git_blob_sha": "41591882da2c14971dc43393b31a5ee0ad6d59d9",
+      "size_bytes": 556662,
+      "git_blob_sha": "1ead7cbd402b8a8944d1f8eea6d55085c80d4c0c",
       "alt_text": "Sıradan bir akşamda açık konuşmak sayfasında bu akşam evde kalmak bana daha iyi gelecek cümlesi yer alıyor."
     },
     {
@@ -57,9 +57,9 @@
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 547673,
-      "git_blob_sha": "02fa6eb229f78d02322165e5fd162f18cc2efaf5",
-      "alt_text": "Küçük seçimde duyulmak kapanışında haftalık hatırlama sorusu ve notu saklama daveti bulunuyor."
+      "size_bytes": 549665,
+      "git_blob_sha": "20351e447d0112c12143da96ceb07a8486fdfc7e",
+      "alt_text": "Küçük bir seçimde görünür olmak kapanışında haftalık hatırlama sorusu ve notu saklama daveti bulunuyor."
     }
   ]
 }

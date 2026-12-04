@@ -21,45 +21,45 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 272536,
-      "git_blob_sha": "bc5010e5755d3151ad8b539cfa84864dd3fef9a6",
-      "alt_text": "İşler yürürken susturulan iç ses sayfasında yüksek işlevselliğin kendi yorgunluğuna tanıklığı nasıl ertelediği anlatılıyor."
+      "size_bytes": 295258,
+      "git_blob_sha": "1e5cc596982504fa5edfb94938def40361927220",
+      "alt_text": "İşler yürürken susturulan yorgunluk sayfasında günlük düzen akarken yorgunluğunu kabul edememe hâli anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 271817,
-      "git_blob_sha": "22899286f6b732dece2d47a1ecdf3a933e7639dc",
-      "alt_text": "İyi değilim demekten neden çekiniriz başlığı altında uzun süren duygusal yükün uyku, kas gerginliği ve sabırda kendini hissettirebilmesi üç katmanda işleniyor."
+      "size_bytes": 268078,
+      "git_blob_sha": "e0a588b26f0ad3f12611eb9c98724587a800fc96",
+      "alt_text": "İyi değilim demek neden zor başlığı altında uzun süren duygusal yükün uyku, kas gerginliği ve sabırda kendini hissettirebilmesi üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 192395,
-      "git_blob_sha": "9c285d4783ef4665864ced0f96c569db79b0761b",
-      "alt_text": "Düzen yürürken beden ne söyler defterinde yürüyen vitrin ile itiraz eden beden iki sütunda karşılaştırılıyor."
+      "size_bytes": 203499,
+      "git_blob_sha": "8010c95fdef5a54a39844f311e75969ab6569375",
+      "alt_text": "Dışarıdaki düzen, içerideki yorgunluk kartında dışarıdan sağlam görünmek ile sabah dinlenmeden uyanmak yan yana karşılaştırılıyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 250980,
-      "git_blob_sha": "a3f4c82fb85d89d9cb43ddc9f5ffb1ea94d707d6",
-      "alt_text": "Acılar yarışmaz sayfasında kendi yorgunluğunu geçersiz saymama ve beden alarm vermeden kendini duyma vurgusu yer alıyor."
+      "size_bytes": 252127,
+      "git_blob_sha": "1523cbba854b3d24edc473c52d04d8f28886d0a7",
+      "alt_text": "Acılar yarışmaz sayfasında kendi yorgunluğunu küçültmemek ve tıkanmadan kendine bakmak vurgulanıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 256079,
-      "git_blob_sha": "9a562f7866f836b89d7a3ae2aae5b5ccf657c3a8",
-      "alt_text": "Yorgunluğuna ilk kez tanık olmak kapanışında yansıma sorusu ve onourimpram.com danışma çerçevesi daveti bulunuyor."
+      "size_bytes": 247616,
+      "git_blob_sha": "a8772fc793292ed39b1921c503730a057c7a777b",
+      "alt_text": "Kendi hâline dürüstçe bakmak kapanışında yansıma sorusu ve profildeki onourimpram.com danışma çerçevesi daveti bulunuyor."
     }
   ]
 }

@@ -21,45 +21,45 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 590579,
-      "git_blob_sha": "bdc023df5b5d15a6dbadeae3fe77119d8a8ab07d",
-      "alt_text": "Kapalı dosyanın sessiz koruması sayfasında dosyanın kapalı kaldıkça kusursuz hayali nasıl koruduğu anlatılıyor."
+      "size_bytes": 622252,
+      "git_blob_sha": "61dc5be59462def7fe1b93b5181ee751e8acf4e5",
+      "alt_text": "O dosya neden bir türlü açılmaz sayfasında dosyanın kapalı kalmasının huzursuzluktan uzak durma işlevi anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 542201,
-      "git_blob_sha": "152bce8750b0e71ad54aa3d1cad3f4f8bd847a00",
-      "alt_text": "Kendine kızmak neden işe yaramaz başlığı altında utancın kaçınmayı nasıl beslediği üç katmanda işleniyor."
+      "size_bytes": 554321,
+      "git_blob_sha": "c55d7561aeb2e7290e9b588841efc59130a3cc88",
+      "alt_text": "Kendine kızmak neden işe yaramaz başlığı altında suçluluk hissinin ertesi gün kaçınmayı nasıl büyüttüğü üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 651911,
-      "git_blob_sha": "574e26b2e89b125427dcc614093d68d55bb145e1",
-      "alt_text": "İki sınav arasında ne değişti ilişki diyagramında Wohl, Pychyl ve Bennett çalışmasının aracı ilişkisi, gözlemsel izlem niteliği ve alt grup sınırı çiziliyor."
+      "size_bytes": 651963,
+      "git_blob_sha": "c54ff5e202fb459a3f0d1bd5412641bd2329de0f",
+      "alt_text": "İki sınav arasında ne görüldü ilişki diyagramında Wohl, Pychyl ve Bennett çalışmasının aracı ilişkisi, gözlemsel izlem niteliği ve alt grup sınırı çiziliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 587580,
-      "git_blob_sha": "74b224d3bc1f86f1fe24830f8778b09888dbfe96",
-      "alt_text": "Kendini affetmek gevşemek midir sayfasında kendini affetmenin sorumluluğu kaldırmadan utancı çekişi ve yansıma sorusu yer alıyor."
+      "size_bytes": 586708,
+      "git_blob_sha": "5ebe388d91fd442cd9c45b188cfd56bd0ea6e0b0",
+      "alt_text": "Kendini affetmek boş vermek midir sayfasında kendini affetmenin sorumluluktan kaçmadan suçluluğu azaltması ve yansıma sorusu yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 529392,
-      "git_blob_sha": "3db487795fefd080c9240cea0c7e0e70b46d5b9e",
-      "alt_text": "Kusursuz bekleyişi bırakmak kapanışında ilk küçük adım vurgusu ve onourimpram.com okuma daveti bulunuyor."
+      "size_bytes": 525061,
+      "git_blob_sha": "9d606ebd2874e9db4de4d03ef5f639e411658707",
+      "alt_text": "Kusursuz bekleyişi bırakmak kapanışında küçük başlangıç adımı ve profildeki onourimpram.com okuma daveti bulunuyor."
     }
   ]
 }

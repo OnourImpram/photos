@@ -1,6 +1,6 @@
-Aralık ayının son gecesinde insanın eline çoğu kez boş bir defter ve keskin bir kalem geçer. Daha erken kalkacağım, daha düzenli yaşayacağım, şu alışkanlığı yarından itibaren bırakacağım. Bu cümleler kulağa umutlu gelir.
+Aralık ayının son gecesinde insanın eline çoğu zaman boş bir defter geçer. Daha erken kalkacağım, daha düzenli yaşayacağım, şu alışkanlığı yarından itibaren bırakacağım. Bu cümleler yazarken kulağa umutlu gelir.
 
-Oysa yakından bakıldığında o uzun listelerin altında çoğu kez yeni bir heyecan yerine bugünkü hâlimizden duyduğumuz sessiz bir bıkkınlık yatar. Kendimizden kaçarak kurduğumuz her hedef, birkaç hafta sonra aynı omuzlara yeni bir suçluluk bindirir. Bırakmak istediğimiz pek çok alışkanlık yıl boyunca kısa vadeli bir rahatlama ya da koruma getirdi. İşlevlerini anlamadan onları hayatımızdan kovmaya çalışmak, düğümü daha da sıkılaştırır.
+Oysa yakından bakıldığında o uzun listelerin altında çoğu zaman yeni bir heyecandan çok, bugünkü hâlimizden duyduğumuz sessiz bir bıkkınlık vardır. Kendimizden kaçarak kurduğumuz hedefler birkaç hafta sonra yeni bir suçluluk duygusuna dönüşür. Bırakmak istediğimiz pek çok alışkanlık yıl boyunca kısa vadeli bir rahatlama ya da kolaylık getirdi. İşlevlerini anlamadan onları bir anda hayatımızdan çıkarmaya çalışmak çoğu zaman işe yaramaz.
 
 Fakat yeni yıla başka türlü de girilebilir. Uzun bir hedef listesi yazmadan önce boş bir sayfaya şu üç soruyu cevaplamak yeter. Birincisi: bu yıl beni en çok hangi yük yordu? İkincisi: bırakmak istediğim bu alışkanlık kısa vadede bana ne getirdi, uzun vadede benden ne götürdü? Üçüncüsü: bütün bunlara rağmen beni ayakta tutan ne oldu?
 

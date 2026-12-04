@@ -1,8 +1,8 @@
-Bir sofrada herkesin dönüp baktığı, en soğukkanlı kalan, en az şikâyet eden insan olmak dışarıdan bakıldığında kıskanılacak bir sağlamlık gibi görünür. "Sen güçlüsün, halledersin" sözü övgü niyetiyle söylenir. Fakat yıllar geçtikçe o övgü, insana yorulma ve dağılma hakkı bırakmayan dar bir kalıba dönüşür.
+Bir ailede ya da arkadaş grubunda hep en sakin kalan, en az şikâyet eden kişi olmak dışarıdan bakıldığında güzel bir özellik gibi görünür. "Sen güçlüsün, halledersin" cümlesi çoğu zaman iyi niyetle söylenir. Fakat yıllar geçtikçe bu beklenti, insanın yorulduğunu ya da yardıma ihtiyaç duyduğunu söylemesini zorlaştırır.
 
-Başkalarının yükünü sırtlamak bazen şefkatten gelir, bazen de kendi kırılganlığımızla baş başa kalmamanın en saygın yoludur. Çünkü birine gerçekten yaslanmak cesaret ister. Ya taşıyamazsa, ya ağırlığım fazla gelirse, ya o an yalnız kalırsam sorusu kapıda bekler. Bu yüzden en ağır günde bile telefonun öteki ucunda başkasını teselli ederken buluruz kendimizi.
+Başkalarının sorununu çözmek bazen gerçekten yardım etmek istemekten gelir, bazen de kendi kırılganlığımızı göstermekten kaçınmanın en kolay yoludur. Birine derdini açmak kolay değildir. "Ya fazla gelirsem, ya karşımdaki ne yapacağını bilemezse?" düşüncesi insanı geri tutar. O yüzden en zor günümüzde bile telefonda başkasını teselli ederken buluruz kendimizi.
 
-Gerçek yakınlık, bir tarafın hep taşıdığı ötekinin hep taşındığı yerde kurulmaz. Bir akşam hiçbir çözüm istemeden, yalnızca "bugün biraz yoruldum" diyebildiğimizde bağ nefes alır.
+Oysa yakın bir ilişkide bir taraf hep dinleyen, diğer taraf hep anlatan olduğunda bir süre sonra yalnızlık başlar. Bir akşam çözüm beklemeden, yalnızca "Bugün biraz yoruldum" diyebilmek bile bu dengeyi değiştirmeye yeter.
 
 Bireysel psikolojik danışma çerçevesini profildeki onourimpram.com bağlantısından inceleyebilirsiniz.
 

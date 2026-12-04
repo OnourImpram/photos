@@ -21,45 +21,45 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 616061,
-      "git_blob_sha": "1d77b805c25c145a598d2493eafa042e11c61a5a",
-      "alt_text": "Kapanan kapıda başlayan döngü sayfasında birinin kendini koruma refleksinin ötekinin en büyük korkusunu nasıl gerçeğe çevirdiği anlatılıyor."
+      "size_bytes": 633052,
+      "git_blob_sha": "106e4b9f1dad0a15b0da379c6abba89acf4f6259",
+      "alt_text": "Aynı evde büyüyen yanlış anlama sayfasında geri çekilme ile üzerine gitme döngüsü anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 581248,
-      "git_blob_sha": "60d32c76a314c47ffe675adeb778d414a05cfb03",
-      "alt_text": "Kapı kapandığında ne olur başlığı altında soluklanma ihtiyacı, açıklanmayan sessizlik ve eşikte çarpışan iki haklı ihtiyaç üç katmanda işleniyor."
+      "size_bytes": 573262,
+      "git_blob_sha": "3fcc3c9975fa11856561958369feb6249d23a6ea",
+      "alt_text": "İki taraf ne yaşıyor başlığı altında sakinleşme ihtiyacı, belirsizliğin büyüttüğü kaygı ve iki ayrı ihtiyaç üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 530151,
-      "git_blob_sha": "0fe20cf160e053eb60171536e16b4c41cb0c572c",
-      "alt_text": "Kapının iki yanındaki gerçek başlıklı iki sütunlu defterde odaya çekilenin koruduğu ile dışarıda kalanın korktuğu yan yana veriliyor."
+      "size_bytes": 526017,
+      "git_blob_sha": "95aa54a041e6f74c62f86c41d5a259f2e5b14af0",
+      "alt_text": "Kapının iki yanındaki ihtiyaç kartında odaya çekilen taraf ile dışarıda bekleyen tarafın beklentileri yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 574476,
-      "git_blob_sha": "af7ea805265fe85bdcc53318c3e30dfe83d9f6cd",
-      "alt_text": "Dönüş saatini baştan söylemek sayfasında bir saat dinlenip çay için döneceğini paylaşan sıcak günlük cümle yer alıyor."
+      "size_bytes": 568327,
+      "git_blob_sha": "dd3a00cc2990cc9a87d26f0beb93b4c2d5051182",
+      "alt_text": "Ne zaman döneceğini baştan söylemek sayfasında bir saat dinlenip çay için döneceğini söyleyen günlük cümle yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 524927,
-      "git_blob_sha": "a3f604462ea6aed0e662857ccdec1c6e31c430a2",
-      "alt_text": "Yakınlık ile kendi alanımız kapanışında dönüş saatini söyleme vurgusu ve notu bir yakınla paylaşma daveti bulunuyor."
+      "size_bytes": 534203,
+      "git_blob_sha": "6d579d003449b5c1b88cbcda39c9698e1499d8fe",
+      "alt_text": "Yakınlık ile kendi zamanımız kapanışında dönüş zamanını açıkça söyleme önerisi ve notu paylaşma daveti bulunuyor."
     }
   ]
 }

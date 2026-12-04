@@ -21,18 +21,18 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 254285,
-      "git_blob_sha": "73f7bf8ff967544bc7275582e5bc20a4b2b740b6",
-      "alt_text": "Derdini ekrana emanet etmek sayfasında insanın değişmediği, yalnız derdini anlattığı yerin değiştiği ve makinenin acıyı taşıyamayacağı anlatılıyor."
+      "size_bytes": 248906,
+      "git_blob_sha": "a5647bf31374ee0ecd39a693b73a434454165248",
+      "alt_text": "Derdini ekrana yazmak sayfasında insanın değişmediği, yalnız derdini anlattığı yerin değiştiği ve makinenin acıyı taşıyamayacağı anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 229546,
-      "git_blob_sha": "aec1dcbee4e16f4e243e0389b7d574a88fa1cda6",
-      "alt_text": "Pürüzsüz uyum neden iyileştirmez başlığı altında sürtünmesiz ekran onayı ile gerçek insan ilişkisinin riski üç katmanda işleniyor."
+      "size_bytes": 251271,
+      "git_blob_sha": "14fd73cccfcd50a6a6bab228cad9bd1964822884",
+      "alt_text": "Her şeye onay veren ekran neden yetmez başlığı altında pürüzsüz ekran uyumu ile gerçek insan ilişkisinin farkı üç katmanda işleniyor."
     },
     {
       "order": 4,
@@ -41,25 +41,25 @@
       "height": 1350,
       "size_bytes": 360438,
       "git_blob_sha": "54403ae93d183196129fde8a74314c2e8af512db",
-      "alt_text": "Araştırmalar şu an neyi gösteriyor diyagramında Impram ve arkadaşları derlemesinin gözlemi ve kanıt sınırı gösteriliyor."
+      "alt_text": "Araştırmalar şu an neyi gösteriyor ilişki diyagramında Impram ve arkadaşları derlemesinin gözlemi ve kanıt sınırı gösteriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 267731,
-      "git_blob_sha": "07682091d620aca1cf5e090b42a5b962a6ac36da",
-      "alt_text": "İnsanı iyileştiren risk sayfasında bizi reddetme özgürlüğü olan gerçek bir insanın yanımızda kalmayı seçmesi vurgulanıyor."
+      "size_bytes": 288724,
+      "git_blob_sha": "0e80c4c10b10885b26394343f132c23735169dd3",
+      "alt_text": "İnsanı iyileştiren gerçek temas sayfasında bizi reddetme özgürlüğü olan gerçek bir insanın yanımızda kalmayı seçmesi vurgulanıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 211149,
-      "git_blob_sha": "58372e84c95fdb05a43b91ad308693315c100c43",
-      "alt_text": "Sorumluluğu insan taşır kapanışında Üretken Yapay Zekâ ve Ruh Sağlığı kitabı ve onourimpram.com okuma daveti bulunuyor."
+      "size_bytes": 222313,
+      "git_blob_sha": "aacba26131ee7cd66eec348105e52580fcb2cf4e",
+      "alt_text": "Sorumluluğu insan taşır kapanışında Üretken Yapay Zekâ ve Ruh Sağlığı kitabı ve profildeki onourimpram.com bağlantısı bulunuyor."
     }
   ]
 }

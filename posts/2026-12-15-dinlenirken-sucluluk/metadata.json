@@ -21,45 +21,45 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 562839,
-      "git_blob_sha": "9022f7dc215c63b449df518ba63592aafa098ce9",
-      "alt_text": "Cumartesi öğleden sonra başlayan telaş sayfasında sessizlik özlenirken ev durulduğunda başlayan daralma üç katmanda işleniyor."
+      "size_bytes": 572236,
+      "git_blob_sha": "469dcb110cfe322700b8028999b884b4e936a1e3",
+      "alt_text": "Cumartesi öğleden sonra başlayan telaş sayfasında boş kalınca artan huzursuzluk ve acil iş arama hâli üç katmanda işleniyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 609407,
-      "git_blob_sha": "c4a51f0bd61a9be7ebd62cbd511639cfd1c87d37",
-      "alt_text": "Meşguliyetin örttüğü kapı başlıklı sayfada hızın altına süpürülen yas ve yalnızlığın gürültü kesilince kapıya dayanması anlatılıyor."
+      "size_bytes": 628599,
+      "git_blob_sha": "119e562738f01b889e5187e6c5ec8bb6a29ccacc",
+      "alt_text": "Sürekli meşgul olmak ne işe yarar sayfasında hem yetişmeyen işler hem de sessizlikte beliren duygular anlatılıyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 521127,
-      "git_blob_sha": "321e7dff1d9dd89c2665517933cd54507b21b4cc",
-      "alt_text": "Hız kesilince duyulanlar başlıklı iki sütunlu defterde koştururken susanlar ile sessizlikte kapıyı çalanlar yan yana veriliyor."
+      "size_bytes": 532048,
+      "git_blob_sha": "4ced1dbaba1bf95881e485ddf618f3884db029d6",
+      "alt_text": "Tempo düştüğünde fark edilenler kartında koştururken geri planda kalanlar ile sessizlikte akla gelenler yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 602073,
-      "git_blob_sha": "1297a24b401a79502f6b69e11d8c63af8ecc3a54",
-      "alt_text": "Gürültüyü kısmaya razı olmak sayfasında telefonsuz yirmi dakika oturmanın ve yavaşlayarak kendine tanıklık etmenin anlamı vurgulanıyor."
+      "size_bytes": 611660,
+      "git_blob_sha": "567336eaa4ddfce5ee0c4952e36d3eb039c2fe51",
+      "alt_text": "Bir süre hedefsiz kalabilmek sayfasında telefona bakmadan yirmi dakika oturmak ve insanın değerinin yalnız işlerle ölçülmediği vurgulanıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 552029,
-      "git_blob_sha": "31013c7fc3610dca100df32128152da0a9bd88ea",
-      "alt_text": "Durabilmek de yaşamanın parçası kapanışında sessizlikteki soruya dair yansıma ve yirmi dakika durma daveti bulunuyor."
+      "size_bytes": 547598,
+      "git_blob_sha": "e258552da66bfc8dcea37d4fb41ae7f5cc4c65bf",
+      "alt_text": "Durabilmek de günün parçası kapanışında sessizlikteki düşüncelere dair soru ve yirmi dakika durma daveti bulunuyor."
     }
   ]
 }

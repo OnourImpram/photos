@@ -1,8 +1,8 @@
-Yıl sonu akşamları aile evinin kapısından girdiğimizde yalnız bugünkü yaşımızla girmeyiz. Yanımızda eski kırgınlıklar, yarım kalmış cümleler ve yıllardır sırtımızda taşıdığımız görünmez beklentiler de içeri adım atar. Çaylar tazelenirken sorulan tek bir soru, bütün bir haftanın sakinliğini birkaç saniyede dağıtabilir.
+Yıl sonu akşamları aile evinin kapısından girdiğimizde yalnız bugünkü yaşımızla girmeyiz. Eski kırgınlıklar, yarım kalmış konuşmalar ve yıllardır süren beklentiler de bizimle gelir. Çay içerken sorulan tek bir soru, bütün haftanın sakinliğini birkaç saniyede dağıtabilir.
 
-Çünkü büyümek tek başına ayrı bir ev açmakla tamamlanmaz. Bazen kendi ayakları üzerinde duran bir yetişkin bile anne babasının gözünde hâlâ onay arar. Onlar başka bir zamandan konuşur, biz ise bugünkü hâlimizi kanıtlamak için sesimizi yükseltiriz. Sonunda masada iki neslin sevgisi yerine yorgun bir savunma kalır.
+Çünkü büyümek yalnızca ayrı bir eve çıkmakla tamamlanmaz. Kendi ayakları üzerinde duran pek çok yetişkin bile anne babasının gözünde hâlâ onay arar. Onlar kendi bildikleri dönemden konuşur, biz ise bugünkü tercihlerimizi kanıtlamak için uzun açıklamalara gireriz. Sonunda masada sohbet yerine yorucu bir savunma kalır.
 
-Sağlıklı mesafe her zaman aynı masada kalmayı ya da zarar veren bir ilişkiyi sürdürmeyi gerektirmez. Fakat bağımızı korumak istediğimiz bazı aile ilişkilerinde tam hayal ettiğimiz gibi anlaşılmayacağımızın ince yasını kabul ettiğimizde, ikna yarışı kendiliğinden biter. O gün hem kendi sınırımızda durmayı hem de sofradaki yerimizi korumayı başarırız.
+Sağlıklı mesafe her zaman aynı masada kalmayı ya da zarar veren bir ilişkiyi sürdürmeyi gerektirmez. Fakat bağımızı korumak istediğimiz bazı aile ilişkilerinde tam hayal ettiğimiz gibi anlaşılmayacağımızı kabullendiğimizde, ikna yarışı yavaş yavaş biter. O gün hem kendi sınırımızda durmayı hem de sofradaki yerimizi korumayı öğreniriz.
 
 Yıl sonu buluşması öncesinde bu notu saklayıp yeniden okuyabilirsiniz.
 

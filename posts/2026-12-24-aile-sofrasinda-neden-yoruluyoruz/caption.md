@@ -1,6 +1,6 @@
-Gün içinde onca işi soğukkanlılıkla yönetirken aile sofrasında neden bir anda geriliriz?
+Gün içinde kendi hayatını soğukkanlılıkla yöneten bir yetişkin, aile sofrasında neden bir anda gerilir?
 
-Bunun olgunlaşmamakla ilgisi yoktur. Aile içi ilişkiler zihnimize yıllar önceki rolleri bir anda hatırlatır. İyi niyetle sorulan bir soru bile bir anda on beş yaşımızdaki savunmayı uyandırabilir.
+Bunun olgunlaşmamış olmakla ilgisi yoktur. Aile içi ilişkiler, zihnimize yıllar önce üstlendiğimiz rolleri çok hızlı hatırlatır. İyi niyetle yöneltilen tek bir soru bile bir anda on beş yaşımızdaki savunmayı uyandırabilir.
 
 Her yorumu o akşam düzeltmek ya da herkesi ikna etmek zorunda kalmadığımızda, masada kalıp akşamı korumamız mümkün olur.
 

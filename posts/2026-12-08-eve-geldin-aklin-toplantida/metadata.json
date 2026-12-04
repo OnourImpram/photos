@@ -21,26 +21,26 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 602963,
-      "git_blob_sha": "ca57fb7c0fe769705de0855f23d7c8a566411655",
-      "alt_text": "Ekran kapandı, zihin açık kaldı başlıklı sayfada evdeki sofra ile akşam devam eden iş düşüncesi arasındaki yorgunluk anlatılıyor."
+      "size_bytes": 614740,
+      "git_blob_sha": "06a76cb01ae16953f1e4ef0b8c38ad53c381119f",
+      "alt_text": "Bilgisayar kapandı, zihin açık kaldı başlıklı sayfada akşam sofrasındaki sakinlik ile devam eden iş düşüncesi arasındaki yorgunluk anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 546492,
-      "git_blob_sha": "6b096f98c4c5e2c9d790b7bcbe1d8f1ea22ff976",
-      "alt_text": "İş bittikten sonra zihin neden durmaz başlığı altında üç katmanda yarım kalan işlerin gece nöbeti ve zihinsel mesafe ihtiyacı işleniyor."
+      "size_bytes": 558012,
+      "git_blob_sha": "1d7e24559145b579bf9fa124609893cfe532dfaa",
+      "alt_text": "Mesai bitince zihin neden susmaz başlığı altında yarım kalan işlerin sinir sistemini nasıl tetikte tuttuğu üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 656865,
-      "git_blob_sha": "9a3a58d50527c94f8932f72522dfb0679f459fe7",
+      "size_bytes": 644700,
+      "git_blob_sha": "d72b2735a916832529837a82a6face4ae9cf4248",
       "alt_text": "Araştırmalar ne söylüyor başlıklı diyagramda Wendsche ve Lohmann-Haislah meta-analizinin bulgu ve sınırları şema halinde gösteriliyor."
     },
     {
@@ -48,17 +48,17 @@
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 531933,
-      "git_blob_sha": "59b9b17cef6e6e7c9de8959da2bac7f9aec55966",
-      "alt_text": "Akşamı ayırmak için ufak bir eşik sayfasında masadan kalkarken yarının işini kâğıda bırakmayı öneren kapanış cümlesi yer alıyor."
+      "size_bytes": 538090,
+      "git_blob_sha": "38d4d5c4ed9de7f7aee1e514961c661136241644",
+      "alt_text": "Akşamı ayırmak için somut bir eşik sayfasında yarının ilk işini kâğıda bırakmayı öneren kapanış cümlesi yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 555006,
-      "git_blob_sha": "31795e0c2f5f9035c6c71a767a958851fff50eab",
+      "size_bytes": 561528,
+      "git_blob_sha": "7d87f57f75e042ad7c2f14f44e722bf928520178",
       "alt_text": "Sofraya zihnimizi de getirebilmek kapanışında yansıma sorusu ve onourimpram.com ziyaret daveti bulunuyor."
     }
   ]

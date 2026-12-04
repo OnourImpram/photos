@@ -1,10 +1,10 @@
-Bilgisayar kapağını indirdiğimizde mesai gerçekten bitmiş sayılıyor mu?
+Bilgisayarın kapağını indirdiğimizde mesai gerçekten bitmiş sayılıyor mu?
 
-Akşam sofraya otursak da zihnimiz çoğu kez yarım kalan bir mesajı ya da ertesi günün gerginliğini döndürüp durur. Bedenin dinlendiği yerde aklın nöbette kalması uykuyu da böler.
+Bedenimiz akşam sofrasına otursa da zihnimiz çoğu kez yarım kalan bir cümleyi ya da ertesi günün gerginliğini döndürüp durur. Sinir sisteminin nöbette kaldığı bir akşamda uyku da yeterince onarıcı olmaz.
 
-86 yayını inceleyen bir meta-analiz, iş dışında zihinsel mesafe koyabilen çalışanlarda tükenmenin daha düşük, uykunun daha iyi olduğunu gösterdi. Ne var ki iş saatleri dışında çalışmayı sürdürenlerde kopuş zayıfladı. Veriler çoğunlukla çalışanların tek zamanlı kendi bildirimlerine dayanıyordu ve uyku sonuçları çalışmadan çalışmaya belirgin biçimde değişiyordu.
+86 yayını bir araya getiren bir meta-analiz, iş dışında zihinsel mesafe koyabilen çalışanlarda tükenmenin daha düşük, uykunun daha iyi olduğunu gösterdi. Ne var ki iş saatleri dışında işle meşgul olmayı sürdürenlerde bu kopuş zayıfladı. Veriler çoğunlukla çalışanların tek zamanlı öz-bildirimlerine dayanıyordu ve uyku üzerindeki sonuç çalışmadan çalışmaya belirgin biçimde değişiyordu.
 
-Masadan kalkarken yarının ilk maddesini kâğıda bırakmak, zihne artık durabileceği işaretini verir. Ön görüşme formunu onourimpram.com'dan doldurup randevu talep edebilirsiniz.
+Masadan kalkarken yarının ilk maddesini kâğıda bırakmak zihnimize durabileceğini haber verir. Ön görüşme formunu onourimpram.com'dan doldurup randevu talep edebilirsiniz.
 
 Kaynak:
 Frontiers in Psychology (2017): https://doi.org/10.3389/fpsyg.2016.02072

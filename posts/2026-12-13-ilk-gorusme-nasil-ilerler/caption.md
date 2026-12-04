@@ -1,8 +1,8 @@
-Psikolojik danışmaya başlamanın en zor anı genellikle randevu talebini göndermektir.
+Psikolojik danışmaya başlamanın en zor eşiği çoğu kez ilk randevu talebini göndermektir.
 
-Çerçevesini bilmediğimiz bir odaya adım atarken tereddüt etmemiz çok anlaşılırdır. İçeride nasıl konuşulacağını, kelimelerin düzenli olup olmayacağını önceden kestirmek isteriz.
+Çerçevesini bilmediğimiz bir odaya girerken tereddüt etmemiz çok anlaşılırdır. Kelimeleri sıraya koyup koyamayacağımızı, karşımızdaki uzmanın bizi gerçekten duyup duymayacağını önceden kestirmek isteriz.
 
-İlk görüşme kendimizi sınava çektiğimiz bir buluşma sayılmaz. Temponun, gizliliğin ve birlikte nasıl yol alacağımızın sakinlikle konuşulduğu ilk duraktır.
+Oysa ilk görüşme kendimizi sınava çektiğimiz bir buluşma sayılmaz. Güvenin, gizliliğin ve birlikte hangi hızda yol alacağımızın sakinlikle konuşulduğu ilk duraktır.
 
 Çalışma çerçevemizi onourimpram.com'dan inceleyip ön görüşme formunu doldurabilirsiniz.
 

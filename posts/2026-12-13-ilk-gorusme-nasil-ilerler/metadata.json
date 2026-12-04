@@ -12,8 +12,8 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 452264,
-      "git_blob_sha": "44414a12dae73977572c070283ff26d9aa36ccd4",
+      "size_bytes": 452317,
+      "git_blob_sha": "2fd34d267d642f1ea361ee1595c25d64a9df509a",
       "alt_text": "Koyu antrasit zemin üzerinde karşılıklı iki açık meşe koltuk, alçak sehpa ve kapalı keten defter çizimli kapak."
     },
     {
@@ -30,8 +30,8 @@
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 264615,
-      "git_blob_sha": "1a6af806080b3af97ed2b3330a83d69d129888a1",
+      "size_bytes": 266209,
+      "git_blob_sha": "523f527ffcb80ee43375822d25510ae584779618",
       "alt_text": "Süreç hangi sırayla ilerler başlığı altında yazılı ön görüşme formu, uygunluk ve koşul paylaşımı ile ilk oturum üç katmanda sıralanıyor."
     },
     {
@@ -39,8 +39,8 @@
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 182334,
-      "git_blob_sha": "f60a4643452572f0f3a0628fc584ca41c3582224",
+      "size_bytes": 185925,
+      "git_blob_sha": "7f4a8460b5b44f6037f2dac393f01029976d73a3",
       "alt_text": "İki adımın farkı başlıklı iki sütunlu kartta ön görüşme formu ile ilk oturumun görevleri yan yana veriliyor."
     },
     {
@@ -57,9 +57,9 @@
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 246028,
-      "git_blob_sha": "5a21a81b973ef2f220c541dbc55dec8739e46304",
-      "alt_text": "İlk adımı kendi hızında atmak kapanışında yüz yüze ve çevrim içi bireysel psikolojik danışma çerçevesi ile profildeki onourimpram.com bağlantısı bulunuyor."
+      "size_bytes": 249188,
+      "git_blob_sha": "ac96b770787d1a4af0a3b2543b6b135075ff5422",
+      "alt_text": "İlk adımı kendi hızınızda atmak kapanışında yüz yüze ve çevrim içi bireysel psikolojik danışma çerçevesi ile profildeki onourimpram.com bağlantısı bulunuyor."
     }
   ]
 }

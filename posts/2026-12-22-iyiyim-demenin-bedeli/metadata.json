@@ -12,8 +12,8 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 194124,
-      "git_blob_sha": "6c110526f7f7d6c69c926bf9329233df6673bbe2",
+      "size_bytes": 192513,
+      "git_blob_sha": "d29302777a0fa3b2fa8f9322f1d4edc794542c09",
       "alt_text": "Koyu antrasit zemin üzerinde yalnızca tipografi ve adaçayı köprü çizgisiyle İyiyim diyorum, peki neden bu kadar yoruluyorum anıtsal kapağı."
     },
     {
@@ -21,8 +21,8 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 295258,
-      "git_blob_sha": "1e5cc596982504fa5edfb94938def40361927220",
+      "size_bytes": 322816,
+      "git_blob_sha": "f4c7db745ed39b0e0073cab9a19842255a818c29",
       "alt_text": "İşler yürürken susturulan yorgunluk sayfasında günlük düzen akarken yorgunluğunu kabul edememe hâli anlatılıyor."
     },
     {
@@ -30,17 +30,17 @@
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 268078,
-      "git_blob_sha": "e0a588b26f0ad3f12611eb9c98724587a800fc96",
-      "alt_text": "İyi değilim demek neden zor başlığı altında uzun süren duygusal yükün uyku, kas gerginliği ve sabırda kendini hissettirebilmesi üç katmanda işleniyor."
+      "size_bytes": 258579,
+      "git_blob_sha": "2651984f4529f3428ae95b176e402c6a7836627d",
+      "alt_text": "İyi değilim demek neden zor başlığı altında yüksek işlevsellik ve uzun süren duygusal yükün uyku ile tahammül üzerindeki etkileri üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 203499,
-      "git_blob_sha": "8010c95fdef5a54a39844f311e75969ab6569375",
+      "size_bytes": 204861,
+      "git_blob_sha": "805e72510370834ad5840c1f63a330a535ffe456",
       "alt_text": "Dışarıdaki düzen, içerideki yorgunluk kartında dışarıdan sağlam görünmek ile sabah dinlenmeden uyanmak yan yana karşılaştırılıyor."
     },
     {
@@ -48,18 +48,18 @@
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 252127,
-      "git_blob_sha": "1523cbba854b3d24edc473c52d04d8f28886d0a7",
-      "alt_text": "Acılar yarışmaz sayfasında kendi yorgunluğunu küçültmemek ve tıkanmadan kendine bakmak vurgulanıyor."
+      "size_bytes": 259603,
+      "git_blob_sha": "92b56cc90e2bcf098dc102fd24f3c133cff25e0e",
+      "alt_text": "Acılar yarışmaz sayfasında kendi yorgunluğunu küçültmemek ve tıkanmadan kendine kulak vermek vurgulanıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 247616,
-      "git_blob_sha": "a8772fc793292ed39b1921c503730a057c7a777b",
-      "alt_text": "Kendi hâline dürüstçe bakmak kapanışında yansıma sorusu ve profildeki onourimpram.com danışma çerçevesi daveti bulunuyor."
+      "size_bytes": 268206,
+      "git_blob_sha": "4669360cd594b9dfde18a371ada53907e554d2d8",
+      "alt_text": "Kendi hâlimize dürüstçe bakmak kapanışında yansıma sorusu ve profildeki onourimpram.com danışma çerçevesi daveti bulunuyor."
     }
   ]
 }

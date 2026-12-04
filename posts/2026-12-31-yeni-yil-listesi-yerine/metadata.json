@@ -12,8 +12,8 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 521225,
-      "git_blob_sha": "dcbb3dfe495d3cd32c660be430a5c49d7f8e4f86",
+      "size_bytes": 529173,
+      "git_blob_sha": "d07f984d6c1704c3543764146361b3ebee47291b",
       "alt_text": "Sıcak kireçtaşı zemin üzerinde yalnızca tipografi ve sol köprü çizgisiyle Yeni yıl listesi yapmadan önce tek bir soru anıtsal kapağı."
     },
     {
@@ -21,26 +21,26 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 579784,
-      "git_blob_sha": "b4a22746734001d70bde6ded1473b3a3d602bf1c",
-      "alt_text": "31 Aralık listeleri neden çabuk biter sayfasında kendinden memnuniyetsizlikle yazılan hedeflerin suçluluğa dönüşmesi üç katmanda işleniyor."
+      "size_bytes": 606991,
+      "git_blob_sha": "dedf3ef65f8899a9f7a6f40902941de940d34cd4",
+      "alt_text": "31 Aralık listeleri neden çabuk biter sayfasında kendinden bıkkınlıkla yazılan hedeflerin suçluluğa dönüşmesi üç katmanda işleniyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 625485,
-      "git_blob_sha": "db96ecef2d508ad82199c79ce023b5e24df9ab60",
-      "alt_text": "Bırakmak istediğin alışkanlık ne işe yaradı sayfasında alışkanlığın kısa vadeli işlevini anlamak vurgulanıyor."
+      "size_bytes": 631665,
+      "git_blob_sha": "7a256c12073c206055e62bb31691975a953fc2aa",
+      "alt_text": "Bırakmak istediğimiz alışkanlık ne işe yaradı sayfasında alışkanlığın kısa vadeli işlevini anlamak vurgulanıyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 530353,
-      "git_blob_sha": "27564dd3eea9d63eaa4177323b1a366c5dbf471d",
+      "size_bytes": 530096,
+      "git_blob_sha": "99b588ebd7d3422d122ae68a9bcd8bd5a0d6f2ad",
       "alt_text": "Yeni yıla girerken neye bakıyoruz kartında kendinden kaçan liste ile yıla dürüstçe bakmak yan yana veriliyor."
     },
     {
@@ -48,8 +48,8 @@
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 601808,
-      "git_blob_sha": "fd3590e46aa29036b6b06d3a5b19d56b0aa63112",
+      "size_bytes": 602656,
+      "git_blob_sha": "ceecdc84f0be0e440e892db4fe4e93c4f1a924eb",
       "alt_text": "Geçen yılı görmeden acele etmemek sayfasında zor dönemleri atlatmanın kıymeti ve yıl sonu sorusu yer alıyor."
     },
     {
@@ -57,8 +57,8 @@
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 522372,
-      "git_blob_sha": "76c52b96b20e2d15fa270a76b74b4d471e62f977",
+      "size_bytes": 531433,
+      "git_blob_sha": "40645b78b487c07b10d42aa27e0f3d4a15ea70ba",
       "alt_text": "Acele etmeden yeni yıla kapanışında dürüst bir yıl geçişi notu ve üç soruluk yıl sonu egzersizi daveti bulunuyor."
     }
   ]

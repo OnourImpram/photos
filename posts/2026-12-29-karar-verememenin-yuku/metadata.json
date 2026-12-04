@@ -12,8 +12,8 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 614035,
-      "git_blob_sha": "d1731949bbb2d9a20a7079ff3660694da24eba0e",
+      "size_bytes": 616097,
+      "git_blob_sha": "bdd6dc75cd88a6c0bcf370588767a1ece25a9782",
       "alt_text": "Açık porselen zemin üzerinde kaygı ve koruma sesi sütunlarıyla pusula ve zeytin dalı çizimli diyalog kapağı."
     },
     {
@@ -21,8 +21,8 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 601945,
-      "git_blob_sha": "b7a6ca6ab68221d38e503e507edd2e551cf3ccc4",
+      "size_bytes": 625042,
+      "git_blob_sha": "0d715dcaeef7d2fcf679be4375f6172dd18265d9",
       "alt_text": "Seçmek neden bu kadar zor gelir sayfasında karar vermenin vazgeçme boyutu ve aylarca aynı yerde bekleme hâli anlatılıyor."
     },
     {
@@ -30,17 +30,17 @@
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 541840,
-      "git_blob_sha": "f2f355dd0d50aa44e981269580d84b548a0a0c3e",
-      "alt_text": "İçerideki sesler neden karışır başlığı altında aile beklentisi, hata korkusu ve kendi isteğinin çatışması üç katmanda işleniyor."
+      "size_bytes": 558106,
+      "git_blob_sha": "265a1ea80630445d6bc6727ed347813c61a2b3f4",
+      "alt_text": "İçerideki sesler neden karışır başlığı altında bilgi eksiği ile aile beklentisi, pişmanlık korkusu ve kendi isteğinin çatışması üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 511138,
-      "git_blob_sha": "6326fdba2290fc135c3f9304e76803756a613f9d",
+      "size_bytes": 511231,
+      "git_blob_sha": "611b2e736c082e68600b4420bd08847852026d49",
       "alt_text": "Beklemek ile yola çıkmak kartında kararı askıda tutmak ile bir yolu seçmek yan yana karşılaştırılıyor."
     },
     {
@@ -48,17 +48,17 @@
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 594081,
-      "git_blob_sha": "adc783049a373b97a4ce7e8d6590ad477efa50f6",
-      "alt_text": "Kendi sesini ayırabilmek sayfasında aklındaki sesleri ayırma vurgusu ve doğrudan yansıma sorusu yer alıyor."
+      "size_bytes": 595931,
+      "git_blob_sha": "b999906552c54bc95c12648e178a1288148341db",
+      "alt_text": "Kendi sesini ayırabilmek sayfasında aklımızdaki sesleri ayırma vurgusu ve doğrudan yansıma sorusu yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 506483,
-      "git_blob_sha": "899e7d913d75d5f012bac573adb456438b1082f8",
+      "size_bytes": 513644,
+      "git_blob_sha": "c698afe5ad0ea454756958e2944573b16909ad71",
       "alt_text": "Bekleyen karar yolda netleşir kapanışında ilk adım notu ve profildeki onourimpram.com okuma daveti bulunuyor."
     }
   ]

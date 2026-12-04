@@ -12,8 +12,8 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 483126,
-      "git_blob_sha": "a1d1a36a32490912bbe2ca65400055fcc05f8d12",
+      "size_bytes": 483255,
+      "git_blob_sha": "7f3702653a9e18abf4a45637854f958438e3d98f",
       "alt_text": "Koyu antrasit zemin üzerinde açık renkli taş kemer ve ortasında adaçayı yeşili kilit taşı çizimiyle Herkes bana yaslanıyor, ben kime yaslanıyorum kapağı."
     },
     {
@@ -21,8 +21,8 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 266197,
-      "git_blob_sha": "7f0840b1a7e6d157489ec88f2a24dd437d6dfabb",
+      "size_bytes": 267405,
+      "git_blob_sha": "c6aa8b7fc3191d9f025c07a04d25fef6719b7f11",
       "alt_text": "İlk aranan kişi olmak başlıklı sayfada herkesin zor anında ilk aranan kişi olmanın ama kendi yorgunluğunu açamamanın hikâyesi anlatılıyor."
     },
     {
@@ -30,26 +30,26 @@
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 254592,
-      "git_blob_sha": "99749a1c82b9df1cc7d5e97810fe72a8b8976ea5",
-      "alt_text": "Bu rol nasıl yerleşir başlığı altında çocuklukta fazla sorumluluk almak, yardım istememek ve yakınların buna alışması üç katmanda işleniyor."
+      "size_bytes": 255426,
+      "git_blob_sha": "45e62ac4c9d8da4cfb6115fd23a02fc73f24b39c",
+      "alt_text": "Bu alışkanlık nasıl yerleşir başlığı altında çocuklukta fazla sorumluluk almak, iyi niyetli güçlülük beklentisi ve fazla gelme kaygısı üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 188708,
-      "git_blob_sha": "3ba9c4d1039dcd83c8984cfcd78801b4b6a65525",
-      "alt_text": "Dışarıdaki hâl, içerideki yük başlıklı iki sütunlu kartta dışarıdan sakin görünmek ile akşam yalnız kalınca derdini anlatamamak karşılaştırılıyor."
+      "size_bytes": 212073,
+      "git_blob_sha": "65e175c3ef5a58d32669009d70309ec2779454e6",
+      "alt_text": "Dışarıdaki hâl, içerideki yük başlıklı iki sütunlu kartta dışarıdan soğukkanlı görünmek ile en zor günde bile başkasını teselli etmek karşılaştırılıyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 226885,
-      "git_blob_sha": "056a6d6dbd45c8059755c6e8e7a98b946b19f9e0",
+      "size_bytes": 227870,
+      "git_blob_sha": "7d431fd1ccb9f8b2d0fd54c50dcceaa2854506cb",
       "alt_text": "Çözüm aramadan anlatabilmek sayfasında biraz yanımda oturup dinler misin cümlesi yer alıyor."
     },
     {
@@ -57,9 +57,9 @@
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 265854,
-      "git_blob_sha": "aed84f9dfb04916010445fa13e067709a84d9bf5",
-      "alt_text": "Her şeyi tek başına taşımak zorunda değilsin kapanışında bireysel psikolojik danışma çerçevesi ve profildeki onourimpram.com bağlantısı bulunuyor."
+      "size_bytes": 256606,
+      "git_blob_sha": "6d5588e08818d7488a096dd9fddb22654e5b6918",
+      "alt_text": "Her şeyi tek başına taşımak gerekmez kapanışında bireysel psikolojik danışma çerçevesi ve profildeki onourimpram.com bağlantısı bulunuyor."
     }
   ]
 }

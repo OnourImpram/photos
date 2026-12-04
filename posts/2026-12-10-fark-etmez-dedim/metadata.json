@@ -12,17 +12,17 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 533473,
-      "git_blob_sha": "e779ed4ab5d0ebaca1189d03c82d87eb4d110a56",
-      "alt_text": "Sıcak kireçtaşı zemin üzerinde söylenen ve içeride kalan diyalog sütunları ile zeytin dallı iki seramik tabak çizimli kapak."
+      "size_bytes": 541947,
+      "git_blob_sha": "d25f523c1ed9eea457c485f5647cd3fe83cd85b1",
+      "alt_text": "Sıcak kireçtaşı zemin üzerinde söylenen ve içeride kalan diyalog sütunları ile zeytin dallı iki seramik tabak çizimli Hep fark etmez demek neden yorar kapağı."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 594972,
-      "git_blob_sha": "4ab25e57f5eb501c58e17def8df9df52054b20d5",
+      "size_bytes": 579975,
+      "git_blob_sha": "1aba1763df95759ca78ca67f47672ee91b22154b",
       "alt_text": "Fark etmez dedikçe birikenler sayfasında küçük tercihleri sürekli ertelemenin ilişkide soğukluğa dönüşmesi üç katmanda işleniyor."
     },
     {
@@ -30,8 +30,8 @@
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 638362,
-      "git_blob_sha": "9778cdc7b9779ecfa8a61aa719261ce8973e500f",
+      "size_bytes": 629562,
+      "git_blob_sha": "5aeefc4a798c842c0201e543e1edac8c1a4708da",
       "alt_text": "Söylemeden anlaşılma beklentisi sayfasında isteğini geri plana atan insanın zamanla kendi tercihini fark etmekte zorlanması anlatılıyor."
     },
     {
@@ -39,17 +39,17 @@
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 517235,
-      "git_blob_sha": "6c6c76e2f5ac427051b611163118ba15e71c55fa",
-      "alt_text": "Aynı cümlenin iki tarafı başlıklı iki sütunlu kartta söyleyemeyen taraf ile karşıdaki tarafın bakışı yan yana veriliyor."
+      "size_bytes": 522791,
+      "git_blob_sha": "bd1ab11dbc6290a715ac5bf1dfc9710d4e29663c",
+      "alt_text": "Aynı cümlenin iki tarafı başlıklı iki sütunlu kartta geri çekilen taraf ile karşıdaki tarafın bakışı yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 556662,
-      "git_blob_sha": "1ead7cbd402b8a8944d1f8eea6d55085c80d4c0c",
+      "size_bytes": 554922,
+      "git_blob_sha": "413749c799ff9a59341b7cce75c8d771f9203e65",
       "alt_text": "Sıradan bir akşamda açık konuşmak sayfasında bu akşam evde kalmak bana daha iyi gelecek cümlesi yer alıyor."
     },
     {
@@ -57,8 +57,8 @@
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 549665,
-      "git_blob_sha": "20351e447d0112c12143da96ceb07a8486fdfc7e",
+      "size_bytes": 562157,
+      "git_blob_sha": "1acab1189addaa42857e1e3d137509f20ebabbb4",
       "alt_text": "Küçük bir seçimde görünür olmak kapanışında haftalık hatırlama sorusu ve notu saklama daveti bulunuyor."
     }
   ]

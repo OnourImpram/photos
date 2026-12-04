@@ -12,8 +12,8 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 522593,
-      "git_blob_sha": "4f4d426093437ea4ac3d49345a34c16b63a8ac68",
+      "size_bytes": 520149,
+      "git_blob_sha": "0fd6589c383d22e44fc573ddba8d40ffc605592b",
       "alt_text": "Açık porselen kâğıt üzerinde yalnızca tipografi ve sol köprü çizgisiyle Boş durduğumda neden huzursuz oluyorum anıtsal kapağı."
     },
     {
@@ -21,8 +21,8 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 572236,
-      "git_blob_sha": "469dcb110cfe322700b8028999b884b4e936a1e3",
+      "size_bytes": 571873,
+      "git_blob_sha": "565b533b685044a141932212bf611e6600cad405",
       "alt_text": "Cumartesi öğleden sonra başlayan telaş sayfasında boş kalınca artan huzursuzluk ve acil iş arama hâli üç katmanda işleniyor."
     },
     {
@@ -30,8 +30,8 @@
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 628599,
-      "git_blob_sha": "119e562738f01b889e5187e6c5ec8bb6a29ccacc",
+      "size_bytes": 626679,
+      "git_blob_sha": "5e723af690a1e9e1c5b181d2f095e35f72831b74",
       "alt_text": "Sürekli meşgul olmak ne işe yarar sayfasında hem yetişmeyen işler hem de sessizlikte beliren duygular anlatılıyor."
     },
     {
@@ -39,8 +39,8 @@
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 532048,
-      "git_blob_sha": "4ced1dbaba1bf95881e485ddf618f3884db029d6",
+      "size_bytes": 531820,
+      "git_blob_sha": "a2716f8fa912c3099bd7db2e9a9cfff8197d575b",
       "alt_text": "Tempo düştüğünde fark edilenler kartında koştururken geri planda kalanlar ile sessizlikte akla gelenler yan yana veriliyor."
     },
     {
@@ -48,17 +48,17 @@
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 611660,
-      "git_blob_sha": "567336eaa4ddfce5ee0c4952e36d3eb039c2fe51",
-      "alt_text": "Bir süre hedefsiz kalabilmek sayfasında telefona bakmadan yirmi dakika oturmak ve insanın değerinin yalnız işlerle ölçülmediği vurgulanıyor."
+      "size_bytes": 611404,
+      "git_blob_sha": "dee38e4070063246ff4b42013b494c36b77b6b83",
+      "alt_text": "Bir süre hedefsiz kalabilmek sayfasında yirmi dakika durma denemesi ve insanın değerinin yalnız işlerle ölçülmediği vurgulanıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 547598,
-      "git_blob_sha": "e258552da66bfc8dcea37d4fb41ae7f5cc4c65bf",
+      "size_bytes": 550395,
+      "git_blob_sha": "ce98f204793ceb0725ead6e83c8f6abf05ccb517",
       "alt_text": "Durabilmek de günün parçası kapanışında sessizlikteki düşüncelere dair soru ve yirmi dakika durma daveti bulunuyor."
     }
   ]

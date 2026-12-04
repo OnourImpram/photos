@@ -12,8 +12,8 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 447725,
-      "git_blob_sha": "1ba708346106a97e90699e7c3f745e478fecb22c",
+      "size_bytes": 452264,
+      "git_blob_sha": "44414a12dae73977572c070283ff26d9aa36ccd4",
       "alt_text": "Koyu antrasit zemin üzerinde karşılıklı iki açık meşe koltuk, alçak sehpa ve kapalı keten defter çizimli kapak."
     },
     {
@@ -21,17 +21,17 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 286744,
-      "git_blob_sha": "3c843eeceb662639d2a213449a45305453e37232",
-      "alt_text": "Başvurmadan önceki tereddüt sayfasında başvuru öncesi iki soru ve acıların yarışmadığı vurgulanıyor."
+      "size_bytes": 288508,
+      "git_blob_sha": "9029ef0dcd0d309be716f64334b2cdd74cdf3df1",
+      "alt_text": "Başvurmadan önceki tereddüt sayfasında başvuru öncesi tereddüt ve acıların yarışmadığı vurgulanıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 267037,
-      "git_blob_sha": "919b00b7da221063816884aa9a51d0b886e3d90b",
+      "size_bytes": 264615,
+      "git_blob_sha": "1a6af806080b3af97ed2b3330a83d69d129888a1",
       "alt_text": "Süreç hangi sırayla ilerler başlığı altında yazılı ön görüşme formu, uygunluk ve koşul paylaşımı ile ilk oturum üç katmanda sıralanıyor."
     },
     {
@@ -39,8 +39,8 @@
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 183873,
-      "git_blob_sha": "dd3e12d6f26c791cca421ff138930b7d4bcc9d2f",
+      "size_bytes": 182334,
+      "git_blob_sha": "f60a4643452572f0f3a0628fc584ca41c3582224",
       "alt_text": "İki adımın farkı başlıklı iki sütunlu kartta ön görüşme formu ile ilk oturumun görevleri yan yana veriliyor."
     },
     {
@@ -48,8 +48,8 @@
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 217790,
-      "git_blob_sha": "040ec9baaa2da432cae61a8374cc6fcf5905ca85",
+      "size_bytes": 228479,
+      "git_blob_sha": "8bb6354b6c90f02fc154fffac1015df5c39aa09b",
       "alt_text": "İlk oturumda tek cümle yeter sayfasında nereden başlayacağımı ben de tam bilmiyorum başlangıç cümlesi yer alıyor."
     },
     {
@@ -57,8 +57,8 @@
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 246785,
-      "git_blob_sha": "262fe14f8f6e0bd9cedddf393b6cd6347384796d",
+      "size_bytes": 246028,
+      "git_blob_sha": "5a21a81b973ef2f220c541dbc55dec8739e46304",
       "alt_text": "İlk adımı kendi hızında atmak kapanışında yüz yüze ve çevrim içi bireysel psikolojik danışma çerçevesi ile profildeki onourimpram.com bağlantısı bulunuyor."
     }
   ]

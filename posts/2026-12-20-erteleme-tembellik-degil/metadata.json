@@ -12,8 +12,8 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 598448,
-      "git_blob_sha": "2a6069ecd60b259630ff3acad2d5667157e46ea5",
+      "size_bytes": 599568,
+      "git_blob_sha": "0b483ef287e4d0b6b3b421d3dfeaa60b27862685",
       "alt_text": "Açık porselen zemin üzerinde kendini suçlama ve kendini affetme sütunları ile keten dosya ve çakıl taşı çizimli bölünmüş kapak."
     },
     {
@@ -21,35 +21,35 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 622252,
-      "git_blob_sha": "61dc5be59462def7fe1b93b5181ee751e8acf4e5",
-      "alt_text": "O dosya neden bir türlü açılmaz sayfasında dosyanın kapalı kalmasının huzursuzluktan uzak durma işlevi anlatılıyor."
+      "size_bytes": 638594,
+      "git_blob_sha": "f42ce91ab6738b4b38301b6b641e0c71ad88b110",
+      "alt_text": "O dosya neden bir türlü açılmaz sayfasında dosyanın kapalı kalmasının kusursuz taslağı koruma işlevi anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 554321,
-      "git_blob_sha": "c55d7561aeb2e7290e9b588841efc59130a3cc88",
-      "alt_text": "Kendine kızmak neden işe yaramaz başlığı altında suçluluk hissinin ertesi gün kaçınmayı nasıl büyüttüğü üç katmanda işleniyor."
+      "size_bytes": 568442,
+      "git_blob_sha": "954fd46ea9cd88738464937ce1ba8906996e898e",
+      "alt_text": "Kendine kızmak neden işe yaramaz başlığı altında suçluluk hissi ve ertelemenin diğer nedenleri üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 651963,
-      "git_blob_sha": "c54ff5e202fb459a3f0d1bd5412641bd2329de0f",
-      "alt_text": "İki sınav arasında ne görüldü ilişki diyagramında Wohl, Pychyl ve Bennett çalışmasının aracı ilişkisi, gözlemsel izlem niteliği ve alt grup sınırı çiziliyor."
+      "size_bytes": 649852,
+      "git_blob_sha": "99b19ad7de883f3999e9afcca16d5aa80dceb0a7",
+      "alt_text": "İki sınav arasında ne görüldü ilişki diyagramında kendini affetme, daha düşük olumsuz duygu ve sonraki erteleme ilişkisi ile alt grup sınırı çiziliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 586708,
-      "git_blob_sha": "5ebe388d91fd442cd9c45b188cfd56bd0ea6e0b0",
+      "size_bytes": 592412,
+      "git_blob_sha": "85610e3d02011d438f4d77ab12fbabf8e75001bd",
       "alt_text": "Kendini affetmek boş vermek midir sayfasında kendini affetmenin sorumluluktan kaçmadan suçluluğu azaltması ve yansıma sorusu yer alıyor."
     },
     {
@@ -57,8 +57,8 @@
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 525061,
-      "git_blob_sha": "9d606ebd2874e9db4de4d03ef5f639e411658707",
+      "size_bytes": 532305,
+      "git_blob_sha": "4891b782973ac1dd18a61feae8ca0f769e479d52",
       "alt_text": "Kusursuz bekleyişi bırakmak kapanışında küçük başlangıç adımı ve profildeki onourimpram.com okuma daveti bulunuyor."
     }
   ]

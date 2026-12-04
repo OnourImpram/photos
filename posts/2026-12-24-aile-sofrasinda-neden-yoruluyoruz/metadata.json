@@ -12,8 +12,8 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 708314,
-      "git_blob_sha": "1cfb634ebae3b6afc7b10e6fad69acca37276ef0",
+      "size_bytes": 711621,
+      "git_blob_sha": "0613f491785568aae1c67e7033f5fd00c1d8e89b",
       "alt_text": "Sıcak kireçtaşı zemin üzerinde keten peçete, seramik tabak ve ince mum çizimli Aile sofrasında neden yine çocuk gibi hissediyorum kapağı."
     },
     {
@@ -21,8 +21,8 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 637177,
-      "git_blob_sha": "79715f90abe994ca277fcae92f51594081c57e6d",
+      "size_bytes": 649554,
+      "git_blob_sha": "49f72556c9e9ac4b6a795252cb999a661536d341",
       "alt_text": "Aynı masada değişen hâlimiz sayfasında aile sofrasında gerilimi büyüten şeyin haklı görünme çabası olduğu anlatılıyor."
     },
     {
@@ -30,17 +30,17 @@
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 566444,
-      "git_blob_sha": "2554c8ac071a332f621e9cf19cbee860dc412409",
-      "alt_text": "O sofrada neden çabuk yoruluyoruz başlığı altında onay arayışı, sert tepki ve sessizliğe çekilme üç katmanda işleniyor."
+      "size_bytes": 594471,
+      "git_blob_sha": "0c72e61e98f427e8bd53c479b04d656309ba0b8d",
+      "alt_text": "O sofrada neden çabuk yoruluyoruz başlığı altında onay arayışı, savunma ve sessizliğe çekilme üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 526369,
-      "git_blob_sha": "00f5ee8ff82e6112299e56768ae5b4fc5ca6491e",
+      "size_bytes": 526976,
+      "git_blob_sha": "d49eca3dd63b5c611baa913d1d90ba94b5488c7a",
       "alt_text": "Haklı çıkmak mı, masada kalmak mı kartında ikna etmeye çalışmak ile kendi sınırında kalmak yan yana veriliyor."
     },
     {
@@ -48,8 +48,8 @@
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 640864,
-      "git_blob_sha": "b375dfc51ce8c4d6dc87a18ce5006801e9c9e0dd",
+      "size_bytes": 655728,
+      "git_blob_sha": "4e95b56e80b64e453e4a578104675748d19291c5",
       "alt_text": "Herkesin bizi anlamasını beklememek sayfasında sağlıklı mesafe koymak ve kalmayı seçilen sofrada sınırı korumak vurgulanıyor."
     },
     {
@@ -57,9 +57,9 @@
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 553801,
-      "git_blob_sha": "854ee3e8d5c0e03d8f9493424027fc8b3e310238",
-      "alt_text": "Sofrada kendi yerini korumak kapanışında yansıma sorusu ve yıl sonu öncesinde notu saklama daveti bulunuyor."
+      "size_bytes": 558456,
+      "git_blob_sha": "19c826f5fcf3cbf87549c88886fd575431691bc7",
+      "alt_text": "Sofrada kendi yerimizi korumak kapanışında yansıma sorusu ve yıl sonu öncesinde notu saklama daveti bulunuyor."
     }
   ]
 }

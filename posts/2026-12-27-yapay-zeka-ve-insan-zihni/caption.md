@@ -2,11 +2,8 @@ Eskiden insan derdini bir arkadaşına, bir deftere ya da gecenin sessizliğine 
 
 Yapay zekâ sistemleri insanı şaşırtacak kadar akıcı ve kibar yanıtlar üretebiliyor. Bu pürüzsüz uyum gece vakti ağır bir sıkışmayı kısa süreliğine yatıştırabilir. Fakat bir makine acıyı tarif edebilir, acının sorumluluğunu üstlenemez. Gerçek bir insan yorulabilir, itiraz edebilir, hatta bizi seçmeyebilir. İyileşmenin ağırlığı tam da bu gerçeklikten gelir.
 
-Impram ve ark. (2026), 12 birincil rapor ile 7 bağlamsal kaynağı yeniden sınıflandıran bir eleştirel anlatı derlemesi yayımladı. İncelenen çalışmalar, sohbet sistemleriyle etkileşimde algılanan ilişkisel anlam ve yakınlık deneyimlerini bildirdi. Bu derleme eksiksiz bir sistematik tarama değildir ve kapsam dışında kalmış çalışmalar bulunabilir. Ağırlıkla kesitsel ve kendini seçen örneklemlere dayanan bu kanıt havuzunda nedensellik yönü, karşılıklı insan bağlanması ve klinik davranışsal bağımlılık sendromu henüz kanıtlanmadı.
+Yakın zamanda yayımladığımız bir derleme çalışması da benzer bir çerçeve sunuyor. İncelediğimiz yayınlarda insanlar sohbet sistemleriyle kurdukları etkileşimde bir yakınlık ve anlam hissi tarif edebiliyordu. Fakat bu alan henüz çok yeni, incelenen çalışmalar da çoğunlukla tek seferlik kesitsel örneklemlere dayanıyor. Dolayısıyla yapay zekâ kullanımının gerçek bir insan bağlanmasına ya da klinik bir davranışsal bağımlılığa dönüştüğü henüz kanıtlanmış değil.
 
 Üretken Yapay Zekâ ve Ruh Sağlığı kitabımda da altını çizdiğim gibi, araçlar yenilense de klinik sorumluluk insanda kalır. Araştırma notlarıma ve kitap sayfasına profildeki onourimpram.com bağlantısından ulaşabilirsiniz.
-
-Kaynak:
-Addictive Behaviors Reports (2026), Cilt 24, 100757: https://doi.org/10.1016/j.abrep.2026.100757
 
 #yapayzeka #ruhsağlığı #klinikpsikoloji #psikolojikdanışma #psikoeğitim

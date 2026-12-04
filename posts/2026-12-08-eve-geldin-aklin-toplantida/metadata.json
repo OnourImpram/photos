@@ -12,8 +12,8 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 636061,
-      "git_blob_sha": "b39ef5f9d259c7b754c3dcc7b2c0dd2c65699ca8",
+      "size_bytes": 640796,
+      "git_blob_sha": "35318db4c076a8aec16afd5e94b5e9cf5ee40ec8",
       "alt_text": "Açık porselen kâğıt üzerinde dizüstü bilgisayar ve sıcak çay fincanı çizimiyle Eve geldin, aklın hâlâ toplantıda mı kapağı."
     },
     {
@@ -21,8 +21,8 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 603527,
-      "git_blob_sha": "fa39ec9cdedeac50f33246ea177c41771d7693ba",
+      "size_bytes": 612946,
+      "git_blob_sha": "3f4131b10d5fb2b1e400274e00eca4d931dc1635",
       "alt_text": "Mesai bitti, zihin durmadı sayfasında akşam sofrasında otururken zihnin yarınki toplantıda kalması anlatılıyor."
     },
     {
@@ -30,26 +30,26 @@
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 579044,
-      "git_blob_sha": "65a76db31f7f9df561e9ca0d95e2d8b0314a524e",
-      "alt_text": "Akşam işi neden bırakamayız başlığı altında yarına hazırlıksız yakalanmama isteği ve bölünen dinlenme üç katmanda işleniyor."
+      "size_bytes": 567534,
+      "git_blob_sha": "7efafe453a9f82f04c0993c09ec71f82332e6fe0",
+      "alt_text": "Akşam işi neden bırakamayız başlığı altında yarına hazırlıksız yakalanmama isteği, gece mesajı ve bölünen dinlenme üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 648974,
-      "git_blob_sha": "38653b3f876444f4f965298d4049215f9f8176ee",
-      "alt_text": "Araştırma ne gösterdi başlıklı ilişki şemasında Wendsche ve Lohmann-Haislah 2017 meta-analizinin 86 yayınlık ilişkisi ile uykudaki yüksek oynaklık ve sıfırı kesen öngörü aralığı sınırı gösteriliyor."
+      "size_bytes": 645554,
+      "git_blob_sha": "60c4886b8c3e08f64c8679de237a2f6ff8d67d79",
+      "alt_text": "Araştırmalar ne gösteriyor başlıklı ilişki şemasında iş dışı zihinsel mesafe ile daha düşük tükenme ve daha iyi uyku ilişkisi ile gruptan gruba değişen uyku sonuçları sınırı gösteriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 597066,
-      "git_blob_sha": "8154230f651a25062c280cbd7291438ef49069a4",
+      "size_bytes": 600623,
+      "git_blob_sha": "ce1afd3c99eae754b745f8ef02594a9e12c1710f",
       "alt_text": "Yarını masada bırakabilmek sayfasında yarınki ilk adımı kâğıda yazıp günü kapatmanın önemi vurgulanıyor."
     },
     {
@@ -57,8 +57,8 @@
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 537902,
-      "git_blob_sha": "aeabf380ca3c31af568df35aab04c19b3572b3f9",
+      "size_bytes": 542842,
+      "git_blob_sha": "6e4855f14fd2f7463e1fbaeda022c249103d308e",
       "alt_text": "Akşamı gerçekten evde geçirmek kapanışında somut adım sorusu ve profildeki onourimpram.com okuma daveti bulunuyor."
     }
   ]

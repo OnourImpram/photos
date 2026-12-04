@@ -1,12 +1,12 @@
-Bilgisayarın kapağını indirdiğimizde mesai gerçekten bitmiş sayılıyor mu?
+Eskiden dükkânın kepengi indiğinde ya da ofisin kapısı arkadan kilitlendiğinde iş olduğu yerde kalırdı. Evin eşiği iki mekânı ayırdığı kadar iki ayrı ritmi de birbirinden ayırırdı. Bugün ise çalışma masası cebimizde taşınır. Saat dokuzda düşen tek bir bildirim, bütün günün yorgunluğunu oturma odasının ortasına geri çağırır.
 
-Bedenimiz akşam sofrasına otursa da zihnimiz çoğu kez yarım kalan bir cümleyi ya da ertesi günün gerginliğini döndürüp durur. Sinir sisteminin nöbette kaldığı bir akşamda uyku da yeterince onarıcı olmaz.
+Bu sürekli erişilebilirlik zamanla zihnin alışkanlığını değiştirir. İnsan bir bildirimin gelmesini beklemez. Kendi içinde görünmez bir alarm kurar, ertesi gün aksayabilecek bütün yerleri akşamdan yoklamaya başlar. Dışarıdan bakınca titiz bir hazırlık gibi görünür. Fakat zihin hiç kapanmadığında ertesi sabaha dinlenmiş uyanmayız. Gece boyu süren gerginliğin borcunu yeni güne taşırız.
 
-86 yayını bir araya getiren bir meta-analiz, iş dışında zihinsel mesafe koyabilen çalışanlarda tükenmenin daha düşük, uykunun daha iyi olduğunu gösterdi. Ne var ki iş saatleri dışında işle meşgul olmayı sürdürenlerde bu kopuş zayıfladı. Veriler çoğunlukla çalışanların tek zamanlı öz-bildirimlerine dayanıyordu ve uyku üzerindeki sonuç çalışmadan çalışmaya belirgin biçimde değişiyordu.
+Wendsche ve Lohmann-Haislah (2017) 86 yayını, 91 örneklemi ve 38.124 katılımcıyı birleştirdi. İş dışında zihinsel mesafe koyabilen çalışanlarda tükenme daha düşük, uyku daha iyi çıktı. Ne var ki iş saatleri dışında işle ilgilenmeyi sürdürenlerde bu zihinsel kopuş daha düşük kaldı. Bulguların çoğunluğu tek zamanlı kesitsel öz-bildirime dayanıyordu. Uykudaki etki de çalışmadan çalışmaya ciddi oynaklık gösterdi (I² = %94,55, %95 öngörü aralığı [-0,09, 0,61]).
 
-Masadan kalkarken yarının ilk maddesini kâğıda bırakmak zihnimize durabileceğini haber verir. Ön görüşme formunu onourimpram.com'dan doldurup randevu talep edebilirsiniz.
+Ev ile iş arasındaki eski sınır dışarıdan kendiliğinden kurulmaz. O eşiği akşamın bir saatinde kendi elimizle çizmemiz gerekir. Bireysel psikolojik danışma için ön görüşme formunu onourimpram.com'dan doldurabilirsiniz.
 
 Kaynak:
 Frontiers in Psychology (2017): https://doi.org/10.3389/fpsyg.2016.02072
 
-#psikoloji #tükenmişlik #zihinselyorgunluk #işyaşamdengesi #ruhsağlığı
+#psikoloji #tükenmişlik #zihinselyorgunluk #işyaşamdengesi #psikolojikdanışma

@@ -21,45 +21,45 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 293739,
-      "git_blob_sha": "ad726ce6e728f2affbe3308b2e37024aea387e34",
-      "alt_text": "Kapıyı çalmadan önce akıldan geçenler sayfasında ilk görüşmenin tanışma ve birlikte nasıl çalışacağımızı kurma günü olduğu vurgulanıyor."
+      "size_bytes": 282848,
+      "git_blob_sha": "42df03f07c4e8045acb5bd6a3046ac259a5b31b4",
+      "alt_text": "Kapının eşiğinde duraksarken sayfasında ilk görüşme öncesindeki ikili korku ve acıların yarışmadığı vurgulanıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 226475,
-      "git_blob_sha": "5e24c6d76e6f154aa020aacc1555d72c2b144187",
-      "alt_text": "İlk buluşmada neler konuşulur sayfasında temel sıkıntı, değişim beklentisi ve gizlilik sınırları üç katmanda sıralanıyor."
+      "size_bytes": 243675,
+      "git_blob_sha": "02308a7f11c510ef1d732d64d7043aa2cefa04c8",
+      "alt_text": "İlk seansta neye kulak veririm başlığı altında kendi hızıyla anlatma, bütün hayat hikâyesi ve ortak çalışma çerçevesi üç katmanda sıralanıyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 158871,
-      "git_blob_sha": "7d9853bbaa82337e4f46f7b2372614a3783d1c81",
-      "alt_text": "Odadaki ortak sorumluluk başlıklı iki sütunlu defterde danışan ile klinik psikoloğun rolü yan yana veriliyor."
+      "size_bytes": 182362,
+      "git_blob_sha": "ce2c4777c3ee634f3d22ff840a4504d9547a2c58",
+      "alt_text": "Birlikte kurduğumuz zemin başlıklı iki sütunlu defterde danışanın taşıdığı ile terapi odasının çerçevesi yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 231053,
-      "git_blob_sha": "289d33fb96444c21294bc81248cd0985f6621088",
-      "alt_text": "Düzenli cümleler kurmak gerekmez sayfasında ilk kapıyı açarken söylenebilecek başlangıç cümlesi önerisi yer alıyor."
+      "size_bytes": 224940,
+      "git_blob_sha": "bdec33a623ede9a84cf53db7abe1ec8bfca89ebc",
+      "alt_text": "Başlamak için tek cümle yeter sayfasında nereden başlayacağımı ben de bilmiyorum başlangıç cümlesi yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 226796,
-      "git_blob_sha": "281e50b8b78a3f4430471f7b231f84df49646e46",
-      "alt_text": "İlk adımı kendi hızımızda atmak kapanışında yüz yüze ve çevrim içi bireysel psikolojik danışma ile onourimpram.com ön görüşme daveti bulunuyor."
+      "size_bytes": 230964,
+      "git_blob_sha": "4d256db0a46ffc1a9747ce7dfefabb983a67adbc",
+      "alt_text": "İlk adımı kendi hızında atmak kapanışında yüz yüze ve çevrim içi bireysel psikolojik danışma ile onourimpram.com ön görüşme daveti bulunuyor."
     }
   ]
 }

@@ -21,45 +21,45 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 583890,
-      "git_blob_sha": "490d8b02a8378812df91eb83a0ce7cdf2408af46",
-      "alt_text": "Beklemek de sessiz bir seçimdir sayfasında erteleme sürerken günler geçtikçe adım atmamanın nasıl karar yerine geçtiği anlatılıyor."
+      "size_bytes": 587279,
+      "git_blob_sha": "93fcb8019287920891a123904972446327fb7aed",
+      "alt_text": "Askıda kalmanın gizli tesellisi sayfasında seçmenin veda boyutu ve hiçbir ihtimali kapatmamış olmanın kırılgan ferahlığı anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 552974,
-      "git_blob_sha": "6df84ad55d3cf5ac34a9fdab4f18a522f2122368",
-      "alt_text": "Kesin güvence neden çıkmaz başlığı altında belirsizliğe tahammül ve bilgi toplama sınırı üç katmanda işleniyor."
+      "size_bytes": 543654,
+      "git_blob_sha": "3769fba3d2b99ff517be7a436caabbd62fbb9444",
+      "alt_text": "İçerideki sesler neden birbirine karışır başlığı altında aile beklentisi, korku ve kendi arzumuzun çatışması üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 496533,
-      "git_blob_sha": "445c0530193e8ed00c2c7502933bf1d72c822347",
-      "alt_text": "Seçim yaparken ayrışan tutum defterinde risk sıfırlama ile yetişkin seçimi yan yana veriliyor."
+      "size_bytes": 508648,
+      "git_blob_sha": "7bf12e0edcdef0d2978a473d5262cf079988ca7c",
+      "alt_text": "Eşikte beklemek ile yola çıkmak defterinde askıda tutmanın tesellisi ile seçmenin ağırlığı iki sütunda karşılaştırılıyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 538818,
-      "git_blob_sha": "77dad94b0cae9a40a18395e6c9369fa4b73e119f",
-      "alt_text": "Askıdaki kararı kâğıt üstünde görmek sayfasında geri dönülebilirliği ayıran iki soru ve adım atmayı kolaylaştıran cümle yer alıyor."
+      "size_bytes": 580601,
+      "git_blob_sha": "443bb37228d55afd2f8c6fc2c4f6f2aaf9340c36",
+      "alt_text": "Kendi sesini ayırmak sayfasında içerideki sesleri ayıklama vurgusu ve doğrudan yansıma sorusu yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 548826,
-      "git_blob_sha": "c5a3666d8ddcced0ed25d87b18b740a7aad816a9",
-      "alt_text": "Bekleyen karar bugün hafifler kapanışında yansıma sorusu ve onourimpram.com okuma daveti bulunuyor."
+      "size_bytes": 503461,
+      "git_blob_sha": "76ef89a3222347a7dfdc8561f5242f91378220f8",
+      "alt_text": "Bekleyen karar yolda netleşir kapanışında dürüst ilk adım notu ve onourimpram.com okuma daveti bulunuyor."
     }
   ]
 }

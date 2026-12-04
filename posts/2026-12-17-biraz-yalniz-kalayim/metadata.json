@@ -21,45 +21,45 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 626585,
-      "git_blob_sha": "a369d83789b7d49dc784e3620e87f741dec5ba93",
-      "alt_text": "Sessizlik ne zaman mesafe sanılır sayfasında açıklanmayan geri çekilmenin kaygıyla nasıl dolduğu anlatılıyor."
+      "size_bytes": 613019,
+      "git_blob_sha": "7ad5ce7b01fd092cb5d32f1629207232af109975",
+      "alt_text": "Kapanan kapıda başlayan döngü sayfasında birinin kendini koruma refleksinin ötekinin en büyük korkusunu nasıl gerçeğe çevirdiği anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 594339,
-      "git_blob_sha": "5ae2920c1596f12324f7f5f6e670e2f4ad1db790",
-      "alt_text": "Kendi başımıza durmak bağı nasıl korur başlıklı sayfada sessizlik gereksinimi ve dönüş zamanını söylemenin bağı koruması üç katmanda işleniyor."
+      "size_bytes": 575042,
+      "git_blob_sha": "f940f301f901c3bdf6e49b3e8b3a0866904dd92b",
+      "alt_text": "Kapı kapandığında ne olur başlığı altında soluklanma ihtiyacı, açıklanmayan sessizlik ve eşikte çarpışan iki haklı ihtiyaç üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 522173,
-      "git_blob_sha": "34ef047926688da0bdcad4f91e5c1f7a339ddc88",
-      "alt_text": "Kapının iki yanındaki ihtiyaç başlıklı defterde sessizlik isteyen ile güvende kalmak isteyen tarafın gereksinimi yan yana veriliyor."
+      "size_bytes": 530151,
+      "git_blob_sha": "0fe20cf160e053eb60171536e16b4c41cb0c572c",
+      "alt_text": "Kapının iki yanındaki gerçek başlıklı iki sütunlu defterde odaya çekilenin koruduğu ile dışarıda kalanın korktuğu yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 558919,
-      "git_blob_sha": "84fed994635bd261cb07ff156a6667c4a278da08",
-      "alt_text": "Kaygı büyümeden dönüş saatini söylemek sayfasında bir saat sonra çay için döneceğini paylaşan örnek cümle bulunuyor."
+      "size_bytes": 574476,
+      "git_blob_sha": "af7ea805265fe85bdcc53318c3e30dfe83d9f6cd",
+      "alt_text": "Dönüş saatini baştan söylemek sayfasında bir saat dinlenip çay için döneceğini paylaşan sıcak günlük cümle yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 543429,
-      "git_blob_sha": "7ed484313f2397f9ed43430d93e5e93f41c060c9",
-      "alt_text": "Yakınlık ile bireysel alan kapanışında bireysel psikolojik danışma ve onourimpram.com ön görüşme daveti veriliyor."
+      "size_bytes": 542949,
+      "git_blob_sha": "a97de9a6826ac5ea721eacbbde24da0d8e121d6d",
+      "alt_text": "Yakınlık ile kendi alanımız kapanışında bireysel psikolojik danışma ve onourimpram.com ön görüşme daveti bulunuyor."
     }
   ]
 }

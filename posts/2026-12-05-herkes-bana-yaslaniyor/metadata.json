@@ -21,45 +21,45 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 257772,
-      "git_blob_sha": "b9b7116e65f51a86c2b0366017af466d6c8a4198",
-      "alt_text": "İlk aranan kişi olmak başlıklı sayfada herkesin telaşını omzumuzda taşımamız ile gece ışıklar kapandığında kendi ağırlığımızı kimseye açamadan uyumamız anlatılıyor."
+      "size_bytes": 246665,
+      "git_blob_sha": "b22d6aa8510792520780b87994231877accddf37",
+      "alt_text": "İlk aranan kişi olmak başlıklı sayfada herkesin krizinde ilk aranan kişi olmamız ve biri nasılsın dediğinde konuyu ona çevirmemiz anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 264556,
-      "git_blob_sha": "e6c82181e4af9b95d144dfb21c859967bfe1102e",
-      "alt_text": "Bu rol çocukluktan nasıl kalır başlıklı sayfada erken yaşta evin havasını yumuşatma, yardım istemeyi yük sayma ve güçlü görünmenin yalnızlığı üç katmanda işleniyor."
+      "size_bytes": 236059,
+      "git_blob_sha": "c327a3fa16caf79f8b3152df053511b9b502771f",
+      "alt_text": "Güçlü durmak neyi saklar başlığı altında çocuklukta evin havasını okumak, yardım istememek ve yükünü açamamak üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 182384,
-      "git_blob_sha": "021cad7e6744f2f8b2a6f8725365c3ce24ce7d63",
-      "alt_text": "Gündüzün omzu, gecenin sessizliği başlığı altında gündüz güvenilen dayanak rolü ile gece kendi başımıza bekleyişimiz iki sütunda yan yana veriliyor."
+      "size_bytes": 188526,
+      "git_blob_sha": "9efeec95c0ae009e7678e8ad2157f57ac3d1dc00",
+      "alt_text": "Dışarıdan görünen, içeride korunan başlıklı iki sütunlu defterde görünen omuz ile saklanan korku yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 229914,
-      "git_blob_sha": "498e33caa47b15adee41dbc0caea3437ea85d7c1",
-      "alt_text": "Kırılganlığı saklamadan durabilmek sayfasında çözüm aramadan biraz yanımda oturur musun diyebilmenin duvarı nasıl araladığı aktarılıyor."
+      "size_bytes": 222295,
+      "git_blob_sha": "02a60997d78948d310dca9f0875ad777a6c321ff",
+      "alt_text": "Çözüm istemeden yan yana durabilmek sayfasında biraz yanımda oturur musun diyebilmenin yalnızlığı nasıl kırdığı aktarılıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 265749,
-      "git_blob_sha": "03ca34f58f6dc31425a288e6923731f9e08c181b",
-      "alt_text": "Her yükü tek başına taşımak zorunda değiliz kapanışında bireysel psikolojik danışma ve onourimpram.com ön görüşme daveti yer alıyor."
+      "size_bytes": 255719,
+      "git_blob_sha": "cb71e94b5fa5ba6f7421e1a21419c7e23e2918b5",
+      "alt_text": "Her yükü tek başına taşımak zorunda değilsin kapanışında bireysel psikolojik danışma ve onourimpram.com ön görüşme daveti yer alıyor."
     }
   ]
 }

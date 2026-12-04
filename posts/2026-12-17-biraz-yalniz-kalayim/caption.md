@@ -1,9 +1,9 @@
-Bir akşam kendi odamıza çekilmek istediğimizde neden içimizi ince bir suçluluk kaplar?
+Aynı evin içinde birbirini seven iki insan, bazen yalnız farklı korkuları yüzünden birbirini yaralar. Biri gerilim arttığında dağılmamak ve ağır bir söz söylememek için geri çekilmeyi öğrenmiştir. Öteki ise mesafenin büyüdüğü yerde yalnız kalmaktan korktuğu için hemen konuşup her şeyi netleştirmek ister.
 
-Çünkü sessizliğimizin karşı tarafta soğuma ya da reddedilme gibi duyulmasından çekiniriz. Öte yandan sebebini açıklamadığımız her geri çekilme, yakınımızdaki insanda belirsizlik ve terk edilme kaygısı uyandırabilir.
+İkisi de kendi bildiği yoldan ilişkiyi ayakta tutmaya çalışır. Fakat zamanlamaları tutmadığında iyi niyet bile yanlış duyulur. Odaya çekilen "beni boğuyor" diye biraz daha kapanır, dışarıda bekleyen "benden vazgeçiyor" diye kapıyı biraz daha zorlar.
 
-Sağlıklı sınır kapıyı kapatıp uzaklaşmak sayılmaz. "Bir saat dinlenip çay için döneceğim" demek kendi alanımızı da aradaki bağı da aynı anda korur.
+İyi ilişkilerde kimse ötekinin bütün gününe kesintisiz eşlik etmek zorunda değildir. Aradaki güveni diri tutan şey, hiç yalnız kalmamak yerine ne zaman geri döneceğini açıkça söyleyebilmektir. Bir saat sonra çaya döneceğini bilmek, kapalı kapının önündeki belirsizliği dağıtır.
 
-Bireysel psikolojik danışma için onourimpram.com'dan ön görüşme formunu doldurabilirsiniz.
+Bireysel psikolojik danışma için ön görüşme formunu onourimpram.com'dan doldurabilirsiniz.
 
-#psikoloji #sınırlar #yalnızlık #bağlanma #psikolojikdanışma
+#psikoloji #ilişkiler #bağlanma #sınırlar #psikolojikdanışma

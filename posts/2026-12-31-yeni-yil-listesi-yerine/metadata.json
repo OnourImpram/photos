@@ -21,45 +21,45 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 583621,
-      "git_blob_sha": "4141c45200f6537799cab0c4a8261ccd8c559d12",
-      "alt_text": "Uzun hedef listeleri neden çabuk söner sayfasında taşıdığımız yük yerindeyken eklenen hedeflerin nasıl baskı kurduğu üç katmanda işleniyor."
+      "size_bytes": 572515,
+      "git_blob_sha": "c833edbebd2b46f154b302a0b7629b239f7869ef",
+      "alt_text": "31 Aralık listeleri neden çabuk söner sayfasında kendinden hoşnutsuzlukla kurulan hedeflerin nasıl suçluluğa döndüğü üç katmanda işleniyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 605778,
-      "git_blob_sha": "ac27a442e891610de208be53d1608e26e1e88dd9",
-      "alt_text": "Ekleme yerine çıkarma sorusu başlıklı alıntı sayfasında geride bırakılacak alışkanlığı sorma önerisi yer alıyor."
+      "size_bytes": 619261,
+      "git_blob_sha": "e66c095c493d5fd7b7c866296fdfb89fb75db3d2",
+      "alt_text": "Bırakmak istediğin alışkanlık neyi taşıdı sayfasında alışkanlığın koruyucu işlevini görmenin önemi vurgulanıyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 498512,
-      "git_blob_sha": "bdf6759492fed550c48fcd9faf1a1d909a69bfd0",
-      "alt_text": "Yıl sonunda tutulan muhasebe defterinde baskı defteri ile öğrenme defteri iki sütunda karşılaştırılıyor."
+      "size_bytes": 524973,
+      "git_blob_sha": "54fa628b12d8bf92c8f3b16dfba6bd891631d4f0",
+      "alt_text": "Yeni yıla geçerken tutulan defter sayfasında kendinden kaçan liste ile yıla dürüstçe tanıklık iki sütunda yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 534308,
-      "git_blob_sha": "6b51d3959597d5f396bf91673ef64051cc5443df",
-      "alt_text": "Yeni yıla taşınacak tek yön sayfasında gerçekten önemli olana yer açacağım kapanış cümlesi paylaşılıyor."
+      "size_bytes": 589141,
+      "git_blob_sha": "ea6818adafc26ba8ed481d7a950e110864a5770b",
+      "alt_text": "Yası tutulmamış yıl bitmez sayfasında geride kalan yılı uğurlama ihtiyacı ve yıl sonu yansıma sorusu yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 536670,
-      "git_blob_sha": "db1976f6ed140d78c27e92f0f80b636bccbde69b",
-      "alt_text": "Yeni yıla daha sakin girmek kapanışında bireysel psikolojik danışma ve onourimpram.com ön görüşme daveti bulunuyor."
+      "size_bytes": 527605,
+      "git_blob_sha": "14a90f5c66a82382e88274c2429c5ae80064a22f",
+      "alt_text": "Acele etmeden yeni eşiğe kapanışında dürüst bir yıl geçişi notu ve onourimpram.com ön görüşme daveti bulunuyor."
     }
   ]
 }

@@ -21,45 +21,45 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 632171,
-      "git_blob_sha": "3915318fd35fcd7d1f21107f4313ee791b373757",
-      "alt_text": "Takvim boşken açılmayan o dosya sayfasında ertelenen işin başarısızlık kaygısı ve sıkışmışlık ağırlığı anlatılıyor."
+      "size_bytes": 590579,
+      "git_blob_sha": "bdc023df5b5d15a6dbadeae3fe77119d8a8ab07d",
+      "alt_text": "Kapalı dosyanın sessiz koruması sayfasında dosyanın kapalı kaldıkça kusursuz hayali nasıl koruduğu anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 543219,
-      "git_blob_sha": "2375b8bbbb9038a3eb960442cdca42f1072d8aa5",
-      "alt_text": "Sert özeleştiri kaçınmayı besler başlığı altında kendine yüklenmenin kaçınmayı nasıl güçlendirdiği üç katmanda işleniyor."
+      "size_bytes": 542201,
+      "git_blob_sha": "152bce8750b0e71ad54aa3d1cad3f4f8bd847a00",
+      "alt_text": "Kendine kızmak neden işe yaramaz başlığı altında utancın kaçınmayı nasıl beslediği üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 652226,
-      "git_blob_sha": "f2055957fef0d88c50b117cd5436d8c505c3e532",
-      "alt_text": "Araştırma bu konuda ne buldu başlıklı diyagramda Wohl, Pychyl ve Bennett çalışmasının aracı süreci ve sınırı çiziliyor."
+      "size_bytes": 644577,
+      "git_blob_sha": "4d3c0918ec1371b00fe47a1527a679ee72c26315",
+      "alt_text": "İki sınav arasında ne değişti diyagramında Wohl, Pychyl ve Bennett çalışmasının aracı süreci ve sınırı çiziliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 548801,
-      "git_blob_sha": "4adb03843b8cf6e165d6f1ed09440b21caf10dfe",
-      "alt_text": "Bütün projeyi unutup beş dakika başlamak sayfasında şimdilik yalnız ilk beş dakikayla başlamayı hatırlatan cümle paylaşılıyor."
+      "size_bytes": 587580,
+      "git_blob_sha": "74b224d3bc1f86f1fe24830f8778b09888dbfe96",
+      "alt_text": "Kendini affetmek gevşemek midir sayfasında kendini affetmenin sorumluluğu kaldırmadan utancı çekişi ve yansıma sorusu yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 567064,
-      "git_blob_sha": "d7c992ac1227ef2659cae09bdf86e77a68484fd4",
-      "alt_text": "Kaçınılan işin içindeki duyguyu görmek kapanışında yansıma sorusu ve onourimpram.com inceleme daveti yer alıyor."
+      "size_bytes": 527451,
+      "git_blob_sha": "611deef76b7f8bcff63ac9e61ca4dba48553231e",
+      "alt_text": "Kusursuz bekleyişi bırakmak kapanışında ilk küçük adım vurgusu ve onourimpram.com inceleme daveti bulunuyor."
     }
   ]
 }

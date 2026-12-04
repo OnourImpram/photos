@@ -1,9 +1,9 @@
-Psikolojik danışmaya başlamanın en zor eşiği çoğu kez ilk randevu talebini göndermektir.
+İlk görüşme formunu açıp gönderemeden sayfayı kapatan çok insan tanıyorum. Bir süre ekrana bakar, "Benden daha zor durumda olanlar var, biraz daha idare ederim" diye düşünürler.
 
-Çerçevesini bilmediğimiz bir odaya girerken tereddüt etmemiz çok anlaşılırdır. Kelimeleri sıraya koyup koyamayacağımızı, karşımızdaki uzmanın bizi gerçekten duyup duymayacağını önceden kestirmek isteriz.
+Odada en sık duyduğum tereddüt budur. İnsan kendi acısını başkalarının acısıyla yarıştırır. Fakat acılar yarışmaz. Bir yükü uzun süre tek başına taşıyabilmiş olman, onu ömür boyu yalnız taşımak zorunda olduğun anlamına gelmez.
 
-Oysa ilk görüşme kendimizi sınava çektiğimiz bir buluşma sayılmaz. Güvenin, gizliliğin ve birlikte hangi hızda yol alacağımızın sakinlikle konuşulduğu ilk duraktır.
+Bana derli toplu bir özetle, hazır cevaplarla ya da hiç ağlamadan gelmeni beklemiyorum. Kimse görülmeden değişmeye başlamaz. İlk görüşmede yaptığımız şey seni bir etiketin içine kapatmak yerine, taşıdığın hikâyeye yargısız bir dikkatle birlikte bakmaktır.
 
-Çalışma çerçevemizi onourimpram.com'dan inceleyip ön görüşme formunu doldurabilirsiniz.
+İstanbul'da yüz yüze ya da çevrim içi bireysel psikolojik danışma için çalışma çerçevemi ve ön görüşme formunu onourimpram.com'dan inceleyebilirsiniz.
 
-#psikolojikdanışma #klinikpsikolog #ilkgörüşme #bireyseldanışma #istanbulpsikolog
+#psikolojikdanışma #klinikpsikolog #ilkgörüşme #bireyseldanışma #ruhsağlığı

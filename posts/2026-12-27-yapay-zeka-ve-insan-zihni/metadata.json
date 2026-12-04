@@ -21,45 +21,45 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 259368,
-      "git_blob_sha": "abe5cd3597661a62ec69f8c057b64f78f4bd9a46",
-      "alt_text": "Gece yarısı gelen çabuk rahatlama sayfasında ekran yanıtlarının ertesi sabah aynı kaygıyı çözmediği anlatılıyor."
+      "size_bytes": 254285,
+      "git_blob_sha": "73f7bf8ff967544bc7275582e5bc20a4b2b740b6",
+      "alt_text": "Derdini ekrana emanet etmek sayfasında insanın değişmediği, yalnız derdini anlattığı yerin değiştiği ve makinenin acıyı taşıyamayacağı anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 231223,
-      "git_blob_sha": "a30a56c4cf4d5959545073a5781505232eb5ac67",
-      "alt_text": "Duyulmak yatıştırılmaya benzemez başlığı altında canlı insan ilişkisi ile uyumlu ekran tepkisi üç katmanda ayrılıyor."
+      "size_bytes": 229546,
+      "git_blob_sha": "aec1dcbee4e16f4e243e0389b7d574a88fa1cda6",
+      "alt_text": "Pürüzsüz uyum neden iyileştirmez başlığı altında sürtünmesiz ekran onayı ile gerçek insan ilişkisinin riski üç katmanda işleniyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 324292,
-      "git_blob_sha": "264212f5b7d704886f1cdeeb8d954e166cd266ad",
-      "alt_text": "Bilimsel literatür neyi ayırıyor diyagramında Impram ve arkadaşları derlemesinin gözlem ve kanıt sınırı gösteriliyor."
+      "size_bytes": 325261,
+      "git_blob_sha": "7fd1f6f74ccc78cb754395dc3a9926fa4fc53734",
+      "alt_text": "Araştırmalar şu an neyi gösteriyor diyagramında Impram ve arkadaşları derlemesinin gözlemi ve kanıt sınırı gösteriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 224107,
-      "git_blob_sha": "44594dd35866c29e6622f09e406acd8c1e6522ba",
-      "alt_text": "Ekranın karşısında kendi sınırımız sayfasında gerçek bir insanla konuşma ihtiyacını hatırlatan cümle yer alıyor."
+      "size_bytes": 267731,
+      "git_blob_sha": "07682091d620aca1cf5e090b42a5b962a6ac36da",
+      "alt_text": "İnsanı iyileştiren risk sayfasında bizi reddetme özgürlüğü olan gerçek bir insanın yanımızda kalmayı seçmesi vurgulanıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 218627,
-      "git_blob_sha": "5c442e9265a95d3065db93687d5f278935226223",
-      "alt_text": "Gerçek temasın yeri ayrıdır kapanışında kitap referansı ve onourimpram.com ön görüşme daveti bulunuyor."
+      "size_bytes": 220254,
+      "git_blob_sha": "87b7e8ad971d0bc21df3693dc85b3e45591a7197",
+      "alt_text": "Sorumluluğu insan taşır kapanışında Üretken Yapay Zekâ ve Ruh Sağlığı kitabı ve onourimpram.com ön görüşme daveti bulunuyor."
     }
   ]
 }

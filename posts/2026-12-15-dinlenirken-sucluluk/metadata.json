@@ -21,45 +21,45 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 568486,
-      "git_blob_sha": "3dad18efff0fd7416ed985b561a403115ae9a456",
-      "alt_text": "Hafta sonu gelince büyüyen huzursuzluk sayfasında boşluk özlenirken sessizlikte başlayan tedirginlik üç katmanda işleniyor."
+      "size_bytes": 562839,
+      "git_blob_sha": "9022f7dc215c63b449df518ba63592aafa098ce9",
+      "alt_text": "Cumartesi öğleden sonra başlayan telaş sayfasında sessizlik özlenirken ev durulduğunda başlayan daralma üç katmanda işleniyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 612457,
-      "git_blob_sha": "19b3fef4f4a53a3c929c884d25742f1a55518e8e",
-      "alt_text": "Değerimiz ürettiklerimizle ölçüldüğünde başlıklı alıntı sayfasında koşuşturma kesilince yüzeye çıkan yorgunluk anlatılıyor."
+      "size_bytes": 613443,
+      "git_blob_sha": "af9062d58d3412c6c3ebc3618751c8f92b52f91f",
+      "alt_text": "Meşguliyetin örttüğü kapı başlıklı sayfada hızın altına süpürülen yas ve yalnızlığın gürültü kesilince kapıya dayanması anlatılıyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 491054,
-      "git_blob_sha": "bdcc7c360a138251f700f938d65c5fee5e71bda0",
-      "alt_text": "Aynı pazar akşamına bakış başlıklı defterde yargılayan ses ile gerçekçi bakış yan yana koyuluyor."
+      "size_bytes": 521127,
+      "git_blob_sha": "321e7dff1d9dd89c2665517933cd54507b21b4cc",
+      "alt_text": "Hız kesilince duyulanlar başlıklı iki sütunlu defterde koştururken susanlar ile sessizlikte kapıyı çalanlar yan yana veriliyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 541894,
-      "git_blob_sha": "70c87a7a49ab8c74a6abba683f02865252c86e0d",
-      "alt_text": "Günü değiştirmeden kısa bir eşik sayfasında yirmi dakika çayımızla oturmanın ardından kendimize bir cümle paylaşılıyor."
+      "size_bytes": 602073,
+      "git_blob_sha": "1297a24b401a79502f6b69e11d8c63af8ecc3a54",
+      "alt_text": "Gürültüyü kısmaya razı olmak sayfasında telefonsuz yirmi dakika oturmanın ve yavaşlayarak kendine tanıklık etmenin anlamı vurgulanıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 545357,
-      "git_blob_sha": "b37f476e4d154e4f414d563dbe6b063fca5cf3b1",
-      "alt_text": "Durabilmek de yaşamanın parçası kapanışında yargı sesini fark etmeye yönelik soru ve onourimpram.com okuma daveti bulunuyor."
+      "size_bytes": 562239,
+      "git_blob_sha": "6de08117811a088db1c623d66717615b2a5d3687",
+      "alt_text": "Durabilmek de yaşamanın parçası kapanışında sessizlikteki soruya dair yansıma ve onourimpram.com ziyaret daveti bulunuyor."
     }
   ]
 }

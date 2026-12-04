@@ -1,10 +1,10 @@
-Takvim boşken bile açamadığımız o tek dosya neden bu kadar ağırlaşır?
+Bazen masada bekleyen tek bir iş varken evin bütün dolapları birden düzenleniverir. Önemsiz e-postalar hızla yanıtlanır, masa silinir, kahve yenilenir. Dışarıdan bakınca insan oyalanıyor gibi görünür.
 
-Çünkü erteleme çoğu kez vakti yönetememekten önce, başlanacak işin uyandırdığı sıkışma ve yetersizlik duygusundan uzak durma çabasıdır. Geciktiğimiz için kendimize kızdıkça ekranın başına dönmek daha da güçleşir.
+Oysa o oyalanmanın altında ince bir korku yatar. Dosya kapalı durduğu sürece zihnimizdeki kusursuz ihtimal incinmeden kalır. Açıp ilk satırı yazdığımızda ise eksikliklerimiz görünür olur. Kendimize kızmak bu yüzden bizi masaya döndürmez. Tam tersine, içimizdeki sıkışmayı büyüterek yarınki kaçınmayı besler.
 
-Bir araştırma 119 üniversite öğrencisini iki ara sınav arasında izledi. İlk sınav öncesi yoğun erteleyenlerden kendini affedebilenler, genel olumsuz duyguları yatıştığı için ikinci sınavda daha az erteledi. İlk sınavda az erteleyenlerde ise bu bağlantı anlamlı çıkmadı.
+Wohl, Pychyl ve Bennett (2010), 119 üniversite öğrencisini iki ara sınav boyunca izledi. İlk sınav öncesi yoğun erteleyen öğrenciler arasında kendini affedebilenlerin genel olumsuz duygusu düştü ve bu grup ikinci sınavda daha az erteledi. İlk sınavda düşük düzeyde erteleyenlerde ise benzer bir ilişki görülmedi.
 
-Bugün beklettiğimiz bir dosyayı yalnızca beş dakikalığına açmayı deneyebiliriz. Bireysel psikolojik danışma için onourimpram.com'dan ön görüşme formunu doldurabilirsiniz.
+Bir başlangıcı mümkün kılan şey sertlik yerine dürüst bir yumuşaklıktır. Kendini suçlamayı durdurup işin başına geçmek bazen bütün akşamın ağırlığını değiştirir. Bireysel psikolojik danışma ve ön görüşme formu için onourimpram.com'u inceleyebilirsiniz.
 
 Kaynak:
 Personality and Individual Differences (2010): https://doi.org/10.1016/j.paid.2010.01.029

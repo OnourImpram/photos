@@ -1,9 +1,9 @@
-"İyiyim" yanıtı bazen gerçekten iyi olmaktan önce, uzun bir açıklama yapacak hâlimiz kalmadığında çıkar ağzımızdan.
+Asansör kapısında ya da bir mesajın başında gelen "Nasılsın?" sorusuna çoğumuz durup düşünmeden cevap veririz. Ağızdan önce refleks konuşur: "İyiyim, koşturmaca işte."
 
-İşini ve sorumluluklarını aksatmadan sürdüren bir insan dışarıdan güçlü görünür. Düzenin yürümesi ise içeride biriken yorgunluğu paylaşmaya ihtiyacımız olmadığını göstermez. Bastırılan her duygu bir süre sonra uykuda, dikkatte ve bedende sessiz bir iz bırakır.
+İşin tuhaf yanı, bu cümleyi yalnız karşımızdakini geçiştirmek için kurmayız. Bir yerden sonra kendimizi de ikna etmeye başlarız. Görevler aksamadan biter, sabah masaya oturulur, kimse yarı yolda kalmaz. Bu düzen sürdükçe şikâyete hakkımız yokmuş gibi hissederiz. Oysa yüksek işlevsellik ruhsal iyiliğin tek ölçütü olamaz. İnsan bazen en düzenli göründüğü aylarda içten içe en çok yorulur.
 
-Herkese tek tek anlatmak zorunda kalmadan, yalnız güvendiğimiz bir kişiye gerçeği söylemek bile ilk baskıyı hafifletir.
+Susturulan yorgunluk kendiliğinden erimez. Bir sabah çenemizin ağrısıyla, en küçük aksaklıkta taşan bir öfkeyle ya da ne kadar uyusak da inmeyen bir ağırlıkla kapımızı çalar. Kendi hâlimize dürüstçe bakmak için dibe vurmayı beklemek gerekmez. Acılar yarışmaz ve taşıdığımız yorgunluk görülüp ciddiye alınmayı hak eder.
 
-Bireysel psikolojik danışma hakkında bilgi almak için onourimpram.com'dan ön görüşme formunu doldurabilirsiniz.
+Bireysel psikolojik danışma süreci için ön görüşme formunu onourimpram.com'dan doldurabilirsiniz.
 
 #psikoloji #duygusalyorgunluk #bireyseldanışma #psikolojikdanışma #ruhsağlığı

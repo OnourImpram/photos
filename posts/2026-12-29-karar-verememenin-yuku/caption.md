@@ -1,7 +1,9 @@
-Uzun süren kararsızlığın arkasında çoğu kez bilgi eksikliğinden önce hata yapma ve sonradan pişman olma korkusu durur.
+Bir yol ayrımında haftalarca beklediğimizde kendimize hep aynı şeyi söyleriz: "Biraz daha düşüneyim, henüz yeterince emin olamadım."
 
-Kusursuz kesinlik bekledikçe zihnimiz aynı sorunun etrafında dönüp durur. Oysa yetişkinlikte seçim yapmak sonucu baştan garantiye almaya dayanmaz. Yola çıkınca gerektiğinde yönümüzü düzeltebilmeye dayanır.
+Oysa uzun süren kararsızlığın arkasında çoğu kez bilgi eksikliğinden önce ince bir yas korkusu durur. Çünkü her gerçek seçim bir vedadır. Bir şehre yerleştiğimizde ötekinde kurabileceğimiz hayat geride kalır. Bir işi seçtiğimizde başka bir yolun ihtimali kapanır. Kararsızlık bu yüzden hem acı verir hem de insana garip bir sığınak sunar. Eşikte bekledikçe hiçbir ihtimali henüz kendi elimizle kapatmamış oluruz.
 
-Bugün beklettiğimiz bir kararda geri dönülebilir küçük bir adımla yola çıkmayı deneyebiliriz. Bireysel psikolojik danışma süreci için onourimpram.com'dan ön görüşme talep edebilirsiniz.
+Fakat beklemek de zamanla sessiz bir seçime dönüşür. Üstelik bazen yolu bulamamamızın sebebi kararın zorluğu değildir. İçeride ailenin beklentisi, pişmanlık korkusu ve kendi arzumuz aynı anda konuştuğu için zihin bulanıklaşır. Önce o sesleri birbirinden ayırmak, sonra kusursuz garantiyi beklemeden yürümek gerekir.
 
-#psikoloji #kararsızlık #ruminasyon #belirsizlik #özşefkat
+Bireysel psikolojik danışma süreci için ön görüşme formunu onourimpram.com'dan doldurabilirsiniz.
+
+#psikoloji #kararsızlık #ruminasyon #belirsizlik #psikolojikdanışma

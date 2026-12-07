@@ -12,53 +12,53 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 228004,
-      "git_blob_sha": "44f36a14c4d97eb385cb3e8310983664c9505055",
-      "alt_text": "Koyu antrasit zemin üzerinde kobalt mavi vurgular ve sol köprü çizgisiyle Q1 dergideki yapay zekâ bağımlılığı makalemiz PsyPost'ta kapağı."
+      "size_bytes": 203058,
+      "git_blob_sha": "bc23d3ba9b595d52cd2208e159fde464837c0183",
+      "alt_text": "Koyu antrasit zemin üzerinde kobalt mavi vurgular ve sol köprü çizgisiyle Yapay zekâ bağımlılığı üzerine röportajım PsyPost'ta kapağı."
     },
     {
       "order": 2,
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 356405,
-      "git_blob_sha": "d895bba3c7cb0e1976abcd56e47d9932c4f275e2",
-      "alt_text": "Türkiye'den uluslararası psikoloji gündemine sayfasında başyazarlığı üstlenilen Q1 makalenin Amerika'nın önde gelen popüler psikoloji yayını PsyPost'ta özel röportajla yer alması anlatılıyor."
+      "size_bytes": 339979,
+      "git_blob_sha": "92dff8f4749e43f8d0da6c4fd7f4c5cebc368aad",
+      "alt_text": "Türkiye'den küresel bir tartışmaya sayfasında başyazarlığı üstlenilen Addictive Behaviors Reports makalesinin ve PsyPost özel röportajının anlamı anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 270466,
-      "git_blob_sha": "a18a984aa9caa132812514e580f9fa21bfeaca03",
-      "alt_text": "Röportajdan kısa notlar başlığı altında yapay zekâdaki gelişmeler, kavram karışıklığı ve kanıt sınırı üç maddede özetleniyor."
+      "size_bytes": 269845,
+      "git_blob_sha": "29523f8a3e418008e04137b05d63570f4a4c1546",
+      "alt_text": "Söyleşide neler konuştuk başlığı altında sohbet botlarının yaygınlaşması ile röportajdan kavram kullanımı, bakım robotları ve eski sohbet botlarına dair iki kesit paylaşılıyor."
     },
     {
       "order": 4,
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 217907,
-      "git_blob_sha": "16840393978673be31bf5987472ed34a6a9c2eaf",
-      "alt_text": "İki tabloyu birbirinden ayırmak başlıklı iki sütunlu kartta olağan kullanım ile dikkat gereken hâl yan yana veriliyor."
+      "size_bytes": 217098,
+      "git_blob_sha": "c7a6819a666c241f89aec1bd311b2e578a14b562",
+      "alt_text": "Sınır nerede başlar başlıklı iki sütunlu kartta sıradan bir rahatlama ile durup bakmamız gereken klinik sınır yan yana anlatılıyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 300724,
-      "git_blob_sha": "763471127b8dbc6601101cfd1fdb5f68eee6a95a",
-      "alt_text": "İnsanı hemen etiketlemeden anlamak sayfasında aşırı kullanım risklerini ciddiye alırken dertleşme ihtiyacını hastalık diye damgalamama vurgusu yer alıyor."
+      "size_bytes": 283925,
+      "git_blob_sha": "23a2392083061f3bf91d0a76f0f63a2aa7e1c3b1",
+      "alt_text": "Etiketten önce insanı duymak sayfasında sohbet botlarına sık yönelenlerin zaten yalnızlık yaşayabileceği ihtimali ve aceleci etiketleme yerine ihtiyacı duyma vurgusu yer alıyor."
     },
     {
       "order": 6,
       "file": "slides/06.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 259067,
-      "git_blob_sha": "286c5713775aabfa91f74086880100becce234ac",
+      "size_bytes": 257577,
+      "git_blob_sha": "97841f726615987fbae35af2213f4bbb1d689bb2",
       "alt_text": "Birlikte anlamaya devam kapanışında çalışma arkadaşlarına teşekkür, hikâyedeki PsyPost bağlantısı ve profildeki onourimpram.com üzerinden randevu daveti bulunuyor."
     }
   ]

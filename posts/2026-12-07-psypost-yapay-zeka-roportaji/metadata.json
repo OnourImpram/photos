@@ -12,8 +12,8 @@
       "file": "slides/01.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 203058,
-      "git_blob_sha": "bc23d3ba9b595d52cd2208e159fde464837c0183",
+      "size_bytes": 200961,
+      "git_blob_sha": "53b1d24514b99b26dab170706c1d35308be3050c",
       "alt_text": "Koyu antrasit zemin üzerinde kobalt mavi vurgular ve sol köprü çizgisiyle Yapay zekâ bağımlılığı üzerine röportajım PsyPost'ta kapağı."
     },
     {
@@ -21,17 +21,17 @@
       "file": "slides/02.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 339979,
-      "git_blob_sha": "92dff8f4749e43f8d0da6c4fd7f4c5cebc368aad",
-      "alt_text": "Türkiye'den küresel bir tartışmaya sayfasında başyazarlığı üstlenilen Addictive Behaviors Reports makalesinin ve PsyPost özel röportajının anlamı anlatılıyor."
+      "size_bytes": 342714,
+      "git_blob_sha": "bcb9493ffe2f51a7838c314add997a02021e5455",
+      "alt_text": "Türkiye'den küresel bir tartışmaya sayfasında başyazarlığı üstlenilen Addictive Behaviors Reports makalesinin ve PsyPost özel röportajının değeri anlatılıyor."
     },
     {
       "order": 3,
       "file": "slides/03.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 269845,
-      "git_blob_sha": "29523f8a3e418008e04137b05d63570f4a4c1546",
+      "size_bytes": 275056,
+      "git_blob_sha": "db6ae43d628ecf64ab72308a90fbd87da03c7d1b",
       "alt_text": "Söyleşide neler konuştuk başlığı altında sohbet botlarının yaygınlaşması ile röportajdan kavram kullanımı, bakım robotları ve eski sohbet botlarına dair iki kesit paylaşılıyor."
     },
     {
@@ -39,18 +39,18 @@
       "file": "slides/04.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 217098,
-      "git_blob_sha": "c7a6819a666c241f89aec1bd311b2e578a14b562",
-      "alt_text": "Sınır nerede başlar başlıklı iki sütunlu kartta sıradan bir rahatlama ile durup bakmamız gereken klinik sınır yan yana anlatılıyor."
+      "size_bytes": 218724,
+      "git_blob_sha": "64f4d685c0ce0728f85f167173d99d0b206b033d",
+      "alt_text": "Sınır nerede başlar başlıklı iki sütunlu kartta gündelik bir soluklanma ile durup bakmamız gereken klinik eşik yan yana anlatılıyor."
     },
     {
       "order": 5,
       "file": "slides/05.png",
       "width": 1080,
       "height": 1350,
-      "size_bytes": 283925,
-      "git_blob_sha": "23a2392083061f3bf91d0a76f0f63a2aa7e1c3b1",
-      "alt_text": "Etiketten önce insanı duymak sayfasında sohbet botlarına sık yönelenlerin zaten yalnızlık yaşayabileceği ihtimali ve aceleci etiketleme yerine ihtiyacı duyma vurgusu yer alıyor."
+      "size_bytes": 282051,
+      "git_blob_sha": "af1f05656aac0c50a958b90f906d8eb64bb71329",
+      "alt_text": "Etiketten önce insanı duymak sayfasında sohbet botlarına sık yönelenlerin çoğu kez yalnızlık çekebileceği ihtimali ve aceleci etiketleme yerine eksik kalan ihtiyacı duyma vurgusu yer alıyor."
     },
     {
       "order": 6,
